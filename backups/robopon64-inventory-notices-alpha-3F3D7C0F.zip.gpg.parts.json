@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "c6ea3f6895788fdc003a63bc2a8422dbec4d94f1",
+  "cipher": "AES256",
+  "chunk_bytes": 92274688,
+  "ciphertext": {
+    "filename": "robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg",
+    "bytes": 169401303,
+    "sha256": "6d20df41f75115877ccf57904e98e7376e17a8cf02dd6ff4928ff622c96f3260"
+  },
+  "plaintext": {
+    "filename": "robopon64-inventory-notices-alpha-3F3D7C0F.zip",
+    "bytes": 169401184,
+    "sha256": "dc44949d165d1e09ab95d5f8360831df26e196a7905c2a77b65d7177efd75fe7"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.part001",
+      "bytes": 92274688,
+      "sha256": "1298775ccb34effd598a1157fb91cd29366e32e5fa2e0114f56ba50e5f719538"
+    },
+    {
+      "filename": "robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.part002",
+      "bytes": 77126615,
+      "sha256": "72e1ad66973068f62dba7588a7008a0f8f32682171be6942ddf696ec13f5e1e1"
+    }
+  ]
+}
