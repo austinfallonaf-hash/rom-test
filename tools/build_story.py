@@ -16,7 +16,7 @@ from tools.move_names import validate as validate_move_names
 from tools.graphics import replacement as replace_graphic, validate_loader
 
 
-def build_story(original, menu, story, choices=(), layout=(), *, update_checksum=False, validate_moves=False, graphics=(), graphic_images=None):
+def build_story(original, menu, story, choices=(), layout=(), *, update_checksum=False, validate_moves=False, graphics=(), graphic_images=None, keyboard=None):
     story = tuple(story)
     menu, layout = tuple(menu), tuple(layout)
     require_ui_layout(menu, layout)
@@ -138,6 +138,14 @@ def build_story(original, menu, story, choices=(), layout=(), *, update_checksum
                     raise ValueError('Sprite replacement overlaps another edit')
                 output[offset:end] = content
                 spans.append((offset,end))
+    if keyboard is not None:
+        from tools.name_entry import replacement as replace_keyboard
+        for offset, content in replace_keyboard(original, keyboard, layout):
+            end = offset+len(content)
+            if any(offset < b and a < end for a,b in spans):
+                raise ValueError('Name-entry data overlaps another edit')
+            output[offset:end] = content
+            spans.append((offset,end))
     if update_checksum:
         if output[:0x10] != original[:0x10] or output[0x18:0x1000] != original[0x18:0x1000]:
             raise ValueError('Unexpected header or bootcode change')
@@ -156,6 +164,7 @@ def main():
     p.add_argument('--menu', type=Path, default=Path('translation/save-menu.json'))
     p.add_argument('--story', type=Path, default=Path('translation/intro.json'))
     p.add_argument('--choices', type=Path, help='Optional guarded native Yes/No blocks')
+    p.add_argument('--keyboard', type=Path, help='Optional guarded Latin/Katakana name-editor data')
     p.add_argument('--graphics', type=Path, help='Optional guarded bitmap sprite/caption catalog')
     p.add_argument('--asset-root', type=Path, default=Path('.'), help='Root containing recovered sprite inputs')
     p.add_argument('--layout', type=Path, help='Optional guarded layout instruction words')
@@ -173,7 +182,8 @@ def main():
                                 json.loads(a.story.read_text())['records'],
                                 json.loads(a.choices.read_text())['entries'] if a.choices else [],
                                 json.loads(a.layout.read_text())['entries'] if a.layout else [],
-                                update_checksum=a.update_checksum, validate_moves=a.validate_moves, graphics=graphics, graphic_images=images)
+                                update_checksum=a.update_checksum, validate_moves=a.validate_moves, graphics=graphics, graphic_images=images,
+                                keyboard=json.loads(a.keyboard.read_text()) if a.keyboard else None)
     for path, content in [(a.output, result), (a.patch, patch)]:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(content)

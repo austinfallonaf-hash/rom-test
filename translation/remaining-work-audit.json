@@ -1,0 +1,528 @@
+{
+  "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
+  "audited_current_rom_md5": "B5F92D35BA4F1453AC6D127060877C10",
+  "native_table": {
+    "records": 4115,
+    "english_drafts": 4049,
+    "cut_placeholders_intentionally_untouched": [
+      647,
+      648,
+      650,
+      651,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      667,
+      669,
+      964,
+      1149,
+      1177,
+      1178,
+      1196,
+      1197,
+      1223,
+      1224,
+      1269,
+      1328,
+      1329,
+      1726,
+      1727,
+      1728,
+      1736,
+      1738,
+      1747,
+      1748,
+      1749,
+      1750,
+      1757,
+      2455,
+      2457,
+      2458,
+      2459,
+      2460,
+      2461,
+      2471,
+      2603,
+      2604,
+      2605,
+      2606,
+      2607,
+      2617
+    ],
+    "portrait_only_intentionally_untouched": [
+      1099,
+      1379,
+      1407,
+      1408,
+      1426,
+      1427,
+      1453,
+      1454,
+      1499,
+      1898,
+      1899,
+      1900,
+      1926,
+      1928,
+      1937,
+      1938,
+      1945,
+      2601
+    ],
+    "remaining_text_bearing_records": 0
+  },
+  "catalogued_choice_blocks": 299,
+  "catalogued_ui_entries": 976,
+  "latin_keyboard": {
+    "rows": 5,
+    "columns": 16,
+    "katakana_retained": true,
+    "native_testing": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n",
+    "new_name_persistence_tested": false
+  },
+  "known_image_text": {
+    "translated_captions": 12,
+    "translated_resources": 4,
+    "known_remaining_example": "simulator roster total-power captions",
+    "inventory_complete": false,
+    "other_remaining_examples": [
+      "opening book cover"
+    ]
+  },
+  "untranslated_ui_copy_candidates": [
+    {
+      "offset": "0x16c3e0",
+      "source": "こうげき　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "ATK  %3d",
+        "ATK %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7098",
+      "source": "こうげき　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "ATK  %3d",
+        "ATK %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd8b8",
+      "source": "こうげき　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "ATK  %3d",
+        "ATK %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e71e4",
+      "source": "こうげき　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "ATK  %3d",
+        "ATK %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c3f0",
+      "source": "ぼうぎょ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "DEF  %3d",
+        "DEF %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b70a8",
+      "source": "ぼうぎょ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "DEF  %3d",
+        "DEF %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd8c8",
+      "source": "ぼうぎょ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "DEF  %3d",
+        "DEF %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e71f4",
+      "source": "ぼうぎょ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "DEF  %3d",
+        "DEF %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c400",
+      "source": "すばやさ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "SPD  %3d",
+        "SPD %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b70b8",
+      "source": "すばやさ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "SPD  %3d",
+        "SPD %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd8d8",
+      "source": "すばやさ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "SPD  %3d",
+        "SPD %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e7204",
+      "source": "すばやさ　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "SPD  %3d",
+        "SPD %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x20bf1c",
+      "source": "ＧＢコンバート",
+      "bytes": 15,
+      "known_english_options": [
+        "GB Link"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x99c20",
+      "source": "スターコレクション",
+      "bytes": 19,
+      "known_english_options": [
+        "Stars"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x2281a4",
+      "source": "：けってい",
+      "bytes": 11,
+      "known_english_options": [
+        ": OK"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x228188",
+      "source": "キャラセレクト",
+      "bytes": 15,
+      "known_english_options": [
+        "Select      "
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c420",
+      "source": "いりょく　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "PWR  %3d",
+        "PWR %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b70d8",
+      "source": "いりょく　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "PWR  %3d",
+        "PWR %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd8f8",
+      "source": "いりょく　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "PWR  %3d",
+        "PWR %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e7224",
+      "source": "いりょく　%3d",
+      "bytes": 14,
+      "known_english_options": [
+        "PWR  %3d",
+        "PWR %3d"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c34c",
+      "source": "どれか　すててください",
+      "bytes": 23,
+      "known_english_options": [
+        "Drop one item."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7004",
+      "source": "どれか　すててください",
+      "bytes": 23,
+      "known_english_options": [
+        "Drop one item."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd824",
+      "source": "どれか　すててください",
+      "bytes": 23,
+      "known_english_options": [
+        "Drop one item."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e7150",
+      "source": "どれか　すててください",
+      "bytes": 23,
+      "known_english_options": [
+        "Drop one item."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c364",
+      "source": "もちものが　いっぱいです\\N",
+      "bytes": 27,
+      "known_english_options": [
+        "Inventory full.\\N"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b701c",
+      "source": "もちものが　いっぱいです\\N",
+      "bytes": 27,
+      "known_english_options": [
+        "Inventory full.\\N"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd83c",
+      "source": "もちものが　いっぱいです\\N",
+      "bytes": 27,
+      "known_english_options": [
+        "Inventory full.\\N"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e7168",
+      "source": "もちものが　いっぱいです\\N",
+      "bytes": 27,
+      "known_english_options": [
+        "Inventory full.\\N"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c388",
+      "source": "を\\Nすてますか？",
+      "bytes": 17,
+      "known_english_options": [
+        "\\NDrop it?"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7040",
+      "source": "を\\Nすてますか？",
+      "bytes": 17,
+      "known_english_options": [
+        "\\NDrop it?"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd860",
+      "source": "を\\Nすてますか？",
+      "bytes": 17,
+      "known_english_options": [
+        "\\NDrop it?"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e718c",
+      "source": "を\\Nすてますか？",
+      "bytes": 17,
+      "known_english_options": [
+        "\\NDrop it?"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c3ac",
+      "source": "を\\Nすてました",
+      "bytes": 15,
+      "known_english_options": [
+        "\\NDropped."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7064",
+      "source": "を\\Nすてました",
+      "bytes": 15,
+      "known_english_options": [
+        "\\NDropped."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd884",
+      "source": "を\\Nすてました",
+      "bytes": 15,
+      "known_english_options": [
+        "\\NDropped."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e71b0",
+      "source": "を\\Nすてました",
+      "bytes": 15,
+      "known_english_options": [
+        "\\NDropped."
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c3c0",
+      "source": "てにいれたもの",
+      "bytes": 15,
+      "known_english_options": [
+        "New"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7078",
+      "source": "てにいれたもの",
+      "bytes": 15,
+      "known_english_options": [
+        "New"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd898",
+      "source": "てにいれたもの",
+      "bytes": 15,
+      "known_english_options": [
+        "New"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e71c4",
+      "source": "てにいれたもの",
+      "bytes": 15,
+      "known_english_options": [
+        "New"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x16c3d0",
+      "source": "もっているもの",
+      "bytes": 15,
+      "known_english_options": [
+        "Held"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1b7088",
+      "source": "もっているもの",
+      "bytes": 15,
+      "known_english_options": [
+        "Held"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1cd8a8",
+      "source": "もっているもの",
+      "bytes": 15,
+      "known_english_options": [
+        "Held"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    },
+    {
+      "offset": "0x1e71d4",
+      "source": "もっているもの",
+      "bytes": 15,
+      "known_english_options": [
+        "Held"
+      ],
+      "status": "exact original UI-text copy; caller/usage/width not yet audited"
+    }
+  ],
+  "candidate_count": 44,
+  "default_name_duplicates": {
+    "translated_core_defaults": [
+      "0x893a8",
+      "0x893b4"
+    ],
+    "translated_file_module_defaults": [
+      "0x2213b4",
+      "0x2213c0"
+    ],
+    "names": [
+      "Guria",
+      "Palm"
+    ],
+    "native_status": "File B Palm observed on final ROM; File A Guria/core reset paths build-validated."
+  },
+  "limits": "Exact-copy candidates are not a total remaining-text count: false contexts, embedded suffixes and unused copies may occur. Remaining images/novel strings need an inventory. English drafts and source checks do not establish language polish or full-game runtime coverage. No overall completion percentage asserted."
+}

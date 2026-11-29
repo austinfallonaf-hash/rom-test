@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "inventory-notices-alpha",
+  "milestone": "latin-name-entry-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,21 +9,25 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/inventory-notices-alpha-manifest.json",
-  "release_patch": "releases/inventory-notices-alpha.bps",
-  "playable_rom": "local/inventory-notices-alpha.z64",
+  "release_manifest": "releases/latin-name-entry-alpha-manifest.json",
+  "release_patch": "releases/latin-name-entry-alpha.bps",
+  "playable_rom": "local/latin-name-entry-alpha.z64",
   "catalogs": {
-    "menu": "translation/inventory-notices-menu.json",
+    "menu": "translation/latin-name-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
-    "layout": "translation/interface-layout.json",
-    "graphics": "translation/parts-graphics.json"
+    "layout": "translation/name-entry-layout.json",
+    "graphics": "translation/parts-graphics.json",
+    "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
     "ui_strings": 976,
     "native_choice_blocks": 299,
-    "graphic_captions": 12
+    "graphic_captions": 12,
+    "latin_keyboard_cells": 80,
+    "latin_default_names": 2,
+    "latin_default_name_copies": 4
   },
   "native_save": {
     "path": "local/bed-save-final-saved.eep",
@@ -33,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "3F3D7C0F",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-3F3D7C0F.eep",
+    "rom_md5_prefix": "B5F92D35",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-B5F92D35.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.parts.json",
-  "automated_tests": 167,
-  "next_task": "Audit remaining genuine UI strings and graphical captions. Default new-game names at 0x2213B4/0x2213BC remain Japanese: inspect name-input initialization, byte/glyph limits and saving before changing them; do not alter existing player/bot names. The raw 0x21E4D8 candidate includes padding before already-translated Full at 0x21E4E0; harvest starts at 0x1041B0, not binary-prefixed 0x1041AF. Use translation/inventory-notices-menu.json and unchanged graphics. Preserve 4049 native records,976 UI entries,299 choices,4 graphics programs,107 guards,184 Book allocations, final64 FF bytes. Inventory intro uses conditional prefix+instruction; question/result use unchanged %s%s name+suffix. Preserve leading newline and16-cell name capacity. Comparison stats retain %3d, numeric columns and units: direct signed16 needs6 cells; RAM gear=10*x, app=10*(x+1), needs7. Code proof and458752 exhaustive cases are in local/inventory-notices-evidence. All20 new contexts remain build-only; consult docs/inventory-notices-alpha.md. UI O controls are supported/preserved; no native dialogue-codec change. Cold boot exact ROMs from isolated reference EEPROMs; no old states or unverified bed input. Keep current/preceding snapshots and verified restores. Four older generated canonical ROM copies were verified against manifests/committed BPS and independent Flips reconstruction; recover them from included patches if needed. Preserve hashes/source/canonical/extras before generated-copy cleanup.",
+  "latest_encrypted_backup": "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.parts.json",
+  "automated_tests": 173,
+  "next_task": "Audit the 44 exact-copy UI candidates in translation/remaining-work-audit.json, tracing callers and numeric widths before patching. Inventory bitmap text, beginning with simulator total-power headings and opening book cover. Both core and file-module defaults Guria/Palm and the Latin keyboard are translated. Keep existing saved names as data. Use latin-name-menu, name-entry-layout (110), keyboard config and unchanged parts-graphics. Preserve 4049 native drafts, 976 ordinary UI entries, 299 choices, 4 graphics programs, 184 Book allocations and 64 FF tail. No overall percentage: table completeness excludes images/novel UI/full-game QA. No old savestates. Keep current/preceding snapshots/restores and source/canonical/hash/extras checks before cleanup.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/inventory-notices-alpha",
+  "checkpoint_ref": "refs/tags/latin-name-entry-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "3F3D7C0F",
+    "rom_md5_prefix": "B5F92D35",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -57,11 +61,11 @@
     "pause_menu": "native file A day 2, 500G, player name and Merlin observed",
     "historical_opening_state": "local/fire-blue-story-evidence/opening-502.st0 belongs only to MD5 07EC747C; not loaded",
     "historical_exploratory_save": "An exploratory menu return reached bed and changed only an isolated EEPROM. That copy/log are preserved separately. Reference and default were unchanged; final validation restarted from reference. This occurred on status-graphics-alpha, not this milestone.",
-    "new_inventory_notices": "The exact release ROM cold-boots from an isolated reference EEPROM copy.\nFile A retains day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. The existing Gear canvas displays EQUIPPED/SPARE PARTS,\nCharm and ATK7 / DEF8 / SPD0 / RAM10M correctly, with an empty spare list. No item or\npart is changed. This is a regression check; none of the 20 new notice/overflow/\ncomparison contexts is reached. All 20 remain build/layout-validated. Normal\nexit leaves reference/default/runtime EEPROM hashes identical. No in-game save\nor savestate is used, and no earlier-ROM state is loaded."
+    "latin_name_entry": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n"
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1347,
+  "backup_payload_files_verified": 1432,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -70,7 +74,7 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-training-results-alpha-*",
+      "/backups/robopon64-inventory-notices-alpha-*",
       "/backups/robopon64-inventory-notices-alpha-*"
     ],
     "older_backups": "Omitted working copies remain in local Git and on the canonical GitHub branch; update patterns for the next milestone before staging new parts."
@@ -92,5 +96,6 @@
     "bytes": 134217728,
     "ledger": "local/inventory-notices-evidence/generated-rom-retention.json",
     "cleanup_after": "new verified restore and source/canonical/extras verification of the superseded ship-actions restore; retain original/current/preceding canonical ROMs and all historical patches/ciphertext"
-  }
+  },
+  "remaining_work_audit": "translation/remaining-work-audit.json"
 }

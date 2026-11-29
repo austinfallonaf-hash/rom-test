@@ -54,7 +54,8 @@ def main():
         target, patch = build_story(original, menu, story, choices, layout,
                                     update_checksum=state.get('update_checksum', False),
                                     validate_moves=state.get('validate_move_names', False),
-                                    graphics=graphics, graphic_images=images)
+                                    graphics=graphics, graphic_images=images,
+                                    keyboard=json.loads((ROOT/catalogs['keyboard']).read_text()) if catalogs.get('keyboard') else None)
         check_bytes(target, manifest['files']['target'], 'Rebuilt ROM')
         check_bytes(patch, manifest['files']['patch'], 'Rebuilt patch')
         if patch != (ROOT / state['release_patch']).read_bytes():
@@ -63,6 +64,8 @@ def main():
         if current.exists():
             check_bytes(current.read_bytes(), manifest['files']['target'], 'Local playable ROM')
         print(f'PASS: exact source, {len(story)} native records, {len(menu)} UI strings, {len(choices)} choice blocks')
+        if catalogs.get('keyboard'):
+            print('PASS: guarded Latin keyboard and both default-name pairs')
         if graphics:
             print(f'PASS: {len(graphics)} guarded sprite replacement(s), '
                   f"{sum(len(e['captions']) for e in graphics)} bitmap captions")
