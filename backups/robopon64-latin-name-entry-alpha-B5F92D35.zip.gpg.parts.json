@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "7bdaf648c9ecfa0382b3dc35abb4f33badef6505",
+  "cipher": "AES256",
+  "chunk_bytes": 92274688,
+  "ciphertext": {
+    "filename": "robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg",
+    "bytes": 183531712,
+    "sha256": "fead57f553ec591f8aff7312de043554cf1837c5d50ff767a7160873c6d19cf5"
+  },
+  "plaintext": {
+    "filename": "robopon64-latin-name-entry-alpha-B5F92D35.zip",
+    "bytes": 183531594,
+    "sha256": "948cb3f265cef9cd9681cb729ac4225d815af5e5fa77650b24d6f357560aae4b"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.part001",
+      "bytes": 92274688,
+      "sha256": "00b426cd7375a86fecb3d5027346444143580cac2547c5d72cfebef0ff7b1cb2"
+    },
+    {
+      "filename": "robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.part002",
+      "bytes": 91257024,
+      "sha256": "741e4d5021562ebcf0c5311a36412b302ee264365e7ebe5c6f98ebd0a6d7587e"
+    }
+  ]
+}
