@@ -4,7 +4,12 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `training-results-alpha.bps`: current cumulative partial draft with 4,049 native
+- `inventory-notices-alpha.bps`: current cumulative partial draft with 4,049 native
+  records, 976 UI strings, 299 choices and twelve bitmap captions. Adds 20 inventory
+  overflow/discard/comparison entries and ship notices; two labels normalized.
+  See docs/inventory-notices-alpha.md and its manifest. Apply to the exact original.
+
+- `training-results-alpha.bps`: earlier cumulative partial draft with 4,049 native
   records, 956 UI strings, 299 choices and twelve bitmap captions. Adds 34 chore,
   training, practice and ghost result entries/labels with O controls preserved.
   See docs/training-results-alpha.md and its manifest. Apply to the exact original.
