@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **latin-name-entry-alpha**: 4,049 native records, 976 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/latin-name-entry-alpha.md` for precise runtime coverage.
+Current milestone: **inventory-overlays-alpha**: 4,049 native records, 1,048 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/inventory-overlays-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -19,18 +19,18 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 
 ```sh
 python -m tools.build_story local/original.z64 \
-  --menu translation/latin-name-menu.json --story translation/late-dialogue-text.json \
+  --menu translation/inventory-overlays-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/name-entry-layout.json \
-  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/latin-name-entry-alpha.z64 --patch local/latin-name-entry-alpha.bps
+  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/inventory-overlays-alpha.z64 --patch local/inventory-overlays-alpha.bps
 ```
 
-Apply `releases/latin-name-entry-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `B5F92D35`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/inventory-overlays-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `B0E1E006`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-B5F92D35.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-B0E1E006.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -38,7 +38,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/latin-name-entry-alpha.z64" \
+ROM_PATH="$PWD/local/inventory-overlays-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -74,51 +74,53 @@ from these generated test copies.
 
 ## Next work
 
-Read docs/remaining-work.md and translation/remaining-work-audit.json. The main
-native table has English drafts for every text-bearing record: 4,049 of 4,115,
-with 48 cut placeholders and 18 portrait-only commands intentionally untouched.
-The 44 exact-copy UI candidates are an audit queue, not a complete remaining
-count. Other/shorter UI and image text are not fully inventoried. Simulator
-power headings and the opening book cover are known Japanese images.
+Read docs/remaining-work.md and the machine-readable audit. Four exact-copy UI
+candidates remain: Stars at 0x99C20, GB Link at 0x20BF1C, character-selection strings
+at 0x228188/0x2281A4. This is not a complete remaining count: shorter/novel UI and
+image text still need inventory. Simulator power headings and opening book cover
+remain Japanese. Main-table English drafts cover 4,049 text-bearing records;
+48 cut placeholders and 18 portrait-only records remain untouched. Language
+editing and a full playthrough remain. New Latin-name persistence is untested.
 
-The Latin keyboard replaces Hiragana entry; Katakana remains available. Saved
-names retain their original bytes. Guria/Palm are provisional romanizations;
-both the core and file-module pairs change. File A copies Guria from
-0x2213B4; File B copies Palm from 0x2213C0, using one guarded pointer relocation.
-Each file path clears a 12-byte name buffer before the NUL-terminated copy.
+The four inventory modules now use the same Gear/Apps/Seed/Food, New/Held,
+Drop one item., Inventory full., Drop it? and Dropped. wording. Their shared
+%s%s formatter keeps sixteen cells for the converted name and both suffixes
+start with a newline. Every module's pointer table and encoded branch join
+independently establish its ROM/RAM mapping; do not reuse the resident mapping.
 
-Use the new keyboard catalog as well as the new menu/layout catalogs above.
-There are 110 guarded instruction words, including all three Palm pointer relocations.
-The engine still uses five two-byte glyph slots; Latin keys use the original
-fullwidth font encodings. No name-input code or font map is modified. The shared
-space belongs to both grids and must remain untouched. Portable proof in
-local/name-entry-evidence checks allowed spans and reproduces the previous build.
+Yes/No labels deliberately retain trailing spaces: Yes plus one, No plus four.
+The shared popup copies each label and uses max(strlen)/2 in its width formula.
+Preserve the original 4/6-byte label lengths. Visible text fits the original
+three-glyph maximum. Do not trim these strings or patch the popup code.
 
-Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,
-with no older-ROM states or savestates. New File B opens the Latin grid with
-Palm, accepts a fifth Latin letter, automatically selects OK, and displays
-PalmA in the native password confirmation and registration flow. The existing
-File A still loads day 2, 500G, player name グリアああ and Merlin's original stats,
-Charm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged
-Katakana grid and shows ABC to switch back. Native checks enter/remove a space
-and &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.
-The five-slot field automatically selects OK when filled. The bot rename is
-not committed. No sixth-character rejection is claimed: the next A at full
-length activates OK. Both runs quit normally; reference/default and both
-runtime EEPROMs remain identical. No in-game save is performed. A newly entered
-Latin name's save/quit/cold-reload round trip remains untested. File A's Guria
-default and the resident reset paths are build-validated, not observed here.
+Five direct signed16 values need six decimal cells. Gear RAM is 10*x; app RAM
+is 10*(x+1), requiring seven cells. Preserve %3d, prefixes, numeric columns and
+units. All 1,835,008 source-value/format cases across 28 call sites are checked.
+Code guards and portable proof are under local/inventory-overlays-evidence.
+Only 72 text allocations differ; all 976 prior UI, native records/choices,
+110 guards, bitmap programs, Latin keyboard/defaults, 184 Book allocations,
+checksum and final 64 FF bytes remain exact. All 173 tests pass.
+
+The exact final ROM B0E1E00611D27E22311708B0DF022EB8 cold-boots from an isolated
+reference EEPROM copy. File A retains day 2, 500G, player name グリアああ and
+Merlin's original stats, Charm and Fire v1. The existing Gear canvas displays
+EQUIPPED/SPARE PARTS, Charm and ATK 7 / DEF 8 / SPD 0 / RAM 10M with an empty spare
+list. Only gear-canvas.png is the actual Gear canvas; earlier helper captures
+show the pause/party navigation. No item or part is changed. None of the 72 new
+inventory-module slots is reached: all remain build/layout-validated. Overflow,
+comparison, positive/cancelled discard and their Yes/No popup remain unplayed.
+Normal exit leaves reference/default/runtime EEPROMs identical. No in-game save,
+savestate or earlier-ROM state is used. Saved names remain data. Earlier Latin
+name persistence and other full-game QA remain outstanding.
 
 
-All 173 tests pass in source and clean restore. Preserve all earlier translations,
-four bitmap programs/owners, 184 Book allocations and final 64 FF bytes. Read
-previous milestone notes for unplayed gameplay branches. UI O-control and earlier
-inventory numeric/composed-name proofs remain relevant. No older-ROM savestates.
-
-Current Latin and preceding inventory encrypted snapshots and clean restores
-are kept. The older 1,310-file training restore is checked against source and
-canonical assets; 39 generated extras are preserved before its generated tree is
-removed after the new restore passes. Historical patches and ciphertext remain
-in Git/GitHub. Sparse patterns retain inventory+Latin snapshots. See
-backups/README.md for recovery commands. A full playthrough and language editing
-are still required; English draft coverage is not a finished release.
+Current inventory-overlays and preceding Latin snapshots/restores are retained.
+The superseded 1,347-file inventory restore is source/canonical/hash checked;
+its generated extras are preserved before removing that tree after the new
+restore passes. Historical source/patches/ciphertext remain in Git/GitHub.
+Keep original/current/preceding ROMs and unmatched prototypes. Recovery now
+uses 96 MiB chunks, below GitHub's 100 MiB file limit. Streaming ordered parts
+into GPG avoids a redundant joined ciphertext file; verify every part, whole
+ciphertext, plaintext and restored manifest before cleaning generated copies.
+The passphrase remains outside Git. Sparse patterns must include the current
+and preceding backup slugs, be unique, and match PROJECT_STATE/backups README.

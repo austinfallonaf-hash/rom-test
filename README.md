@@ -5,21 +5,21 @@ For a resumed cloud workspace, start with [RESUME.md](RESUME.md). Run
 to detect a checkout that is behind GitHub and verify the current release/save.
 `PROJECT_STATE.json` identifies the current catalogs and recovery checkpoint.
 
-The current Latin name entry alpha adds uppercase/lowercase letters, digits and
-punctuation to name entry, retains Katakana, and romanizes the two active
-new-game defaults. Coverage remains 4,049 native drafts, 976 ordinary UI entries,
-299 choices and twelve bitmap captions, plus the 80-cell Latin keyboard.
-See [what remains](docs/remaining-work.md) for the untranslated/UI/image backlog
-and the difference between draft coverage and playtesting. Recovery uses two
-verified encrypted parts; see [recovery instructions](backups/README.md).
+The current inventory overlays alpha translates 72 inventory UI entries across
+four separately linked modules: categories, overflow/discard prompts, Yes/No,
+New/Held headers and stat rows. Coverage is 4,049 native drafts, 1,048 ordinary UI
+entries, 299 choices and twelve bitmap captions, plus the Latin keyboard/defaults.
+The new contexts are build/layout-validated; native overflow/discard branches
+remain unplayed. See [what remains](docs/remaining-work.md) and the verified
+[recovery instructions](backups/README.md).
 
 The earlier bed/save build verified an in-game save and cold reload of file A,
 retaining day 2, 500G, the player name and Merlin. Later builds load that native
 save for testing, starting from a cold boot. Old-build emulator savestates are
 not used for validation.
 
-Apply [the cumulative Latin name entry BPS](releases/latin-name-entry-alpha.bps) to the exact
-original ROM. Do not stack earlier patches. See [Latin name entry notes](docs/latin-name-entry-alpha.md) for the new coverage and
+Apply [the cumulative inventory overlays BPS](releases/inventory-overlays-alpha.bps) to the exact
+original ROM. Do not stack earlier patches. See [inventory overlays notes](docs/inventory-overlays-alpha.md) for the new coverage and
 [simulator and gardening notes](docs/simulator-alpha.md)
 for provenance, tested coverage and limitations, and [shop coverage and validation
 notes](docs/shop-alpha.md), [Moon Blue coverage](docs/moon-blue-alpha.md),
@@ -51,16 +51,16 @@ From `/workspace/rom-test`, Python 3.12, standard library only:
 python tools/rom_text.py local/original.z64 --output local/text-candidates.json
 python -m tools.story_text local/original.z64 --output local/story-records.json
 python -m tools.build_story local/original.z64 \
-  --menu translation/latin-name-menu.json --story translation/late-dialogue-text.json \
+  --menu translation/inventory-overlays-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json \
   --layout translation/name-entry-layout.json \
-  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/latin-name-entry-alpha.z64 --patch local/latin-name-entry-alpha.bps
+  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/inventory-overlays-alpha.z64 --patch local/inventory-overlays-alpha.bps
 python -m unittest discover -s tests -v
 ```
 
 The builder checks the entire original hash, each source byte sequence, byte
-budgets, and overlapping edits. It creates `local/latin-name-entry-alpha.z64` and
-`local/latin-name-entry-alpha.bps`, preserving the original. Apply the BPS to the exact
+budgets, and overlapping edits. It creates `local/inventory-overlays-alpha.z64` and
+`local/inventory-overlays-alpha.bps`, preserving the original. Apply the BPS to the exact
 original using a standard BPS patcher. Battle HUD strings lie inside CIC-6102 checksum coverage. The explicit flag
 repairs CRC1/CRC2, preserving bootcode and other header fields. The launcher
 generates an isolated profile preserving the emulator's EEPROM/game settings.
@@ -77,7 +77,7 @@ terminal, run `tools/start-display.sh` (display `:7`, no TCP listener). In anoth
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH=/workspace/rom-test/local/latin-name-entry-alpha.z64 \
+ROM_PATH=/workspace/rom-test/local/inventory-overlays-alpha.z64 \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
