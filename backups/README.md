@@ -35,7 +35,7 @@ git sparse-checkout set --no-cone --stdin <<'PATTERNS'
 !/backups/*
 /backups/README.md
 /backups/robopon64-inventory-notices-alpha-*
-/backups/robopon64-inventory-notices-alpha-*
+/backups/robopon64-latin-name-entry-alpha-*
 PATTERNS
 ```
 

@@ -75,7 +75,7 @@
       "!/backups/*",
       "/backups/README.md",
       "/backups/robopon64-inventory-notices-alpha-*",
-      "/backups/robopon64-inventory-notices-alpha-*"
+      "/backups/robopon64-latin-name-entry-alpha-*"
     ],
     "older_backups": "Omitted working copies remain in local Git and on the canonical GitHub branch; update patterns for the next milestone before staging new parts."
   },
