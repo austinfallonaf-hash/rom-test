@@ -4,7 +4,12 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `inventory-overlays-alpha.bps`: current cumulative partial English draft, adding
+- `interface-copies-alpha.bps`: current cumulative partial draft, adding 31 Star,
+  GB result and selection labels plus three guarded title centering fixes.
+  Coverage: 4,049 native drafts, 1,079 ordinary UI, 299 choices and twelve captions.
+  See docs/interface-copies-alpha.md for native coverage and limits.
+
+- `inventory-overlays-alpha.bps`: earlier cumulative partial English draft, adding
   72 inventory UI entries across four linked modules, including padded Yes/No.
   Coverage: 4,049 native drafts, 1,048 ordinary UI, 299 choices and twelve captions,
   with the Latin keyboard/defaults retained. See docs/inventory-overlays-alpha.md.

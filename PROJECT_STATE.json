@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "inventory-overlays-alpha",
+  "milestone": "interface-copies-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,20 +9,20 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/inventory-overlays-alpha-manifest.json",
-  "release_patch": "releases/inventory-overlays-alpha.bps",
-  "playable_rom": "local/inventory-overlays-alpha.z64",
+  "release_manifest": "releases/interface-copies-alpha-manifest.json",
+  "release_patch": "releases/interface-copies-alpha.bps",
+  "playable_rom": "local/interface-copies-alpha.z64",
   "catalogs": {
-    "menu": "translation/inventory-overlays-menu.json",
+    "menu": "translation/interface-copies-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
-    "layout": "translation/name-entry-layout.json",
+    "layout": "translation/interface-copies-layout.json",
     "graphics": "translation/parts-graphics.json",
     "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1048,
+    "ui_strings": 1079,
     "native_choice_blocks": 299,
     "graphic_captions": 12,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "B0E1E006",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-B0E1E006.eep",
+    "rom_md5_prefix": "09975ECB",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-09975ECB.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.parts.json",
-  "automated_tests": 173,
-  "next_task": "Trace the four remaining exact-copy UI candidates in translation/remaining-work-audit.json (Stars 0x99C20, GB Link 0x20BF1C, character selection 0x228188/0x2281A4), then inventory shorter/novel UI and bitmap text. Simulator power headings and opening book cover remain Japanese. No overall percentage. Use inventory-overlays-menu plus current name-entry layout 110/keyboard and unchanged parts-graphics. Preserve 4049 native records, 1048 ordinary UI, 299 choices, 4 graphics resources, 80 Latin keys/4 default copies, 184 Book allocations and 64 FF tail. All 72 new inventory contexts remain build-only; code proof records four independent mappings, source joins, %s%s name/suffix composition, preserved popup label byte lengths and 1,835,008 numeric cases across 28 call sites. Native item discard/overflow and Latin-name persistence remain untested. Keep reference saves; no older-ROM states. Keep current/preceding snapshots/restores. Verify manifest/source/canonical/unique extras before cleanup. New cipher chunks 96 MiB; stream ordered parts into GPG to avoid redundant full-size copies, with plaintext/ciphertext hashes checked before removing generated duplicates.",
+  "latest_encrypted_backup": "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.parts.json",
+  "automated_tests": 175,
+  "next_task": "Inventory shorter/novel UI and remaining bitmap text; exact-copy scan currently has zero candidates but is not a complete untranslated count. Simulator power headings and opening book cover remain Japanese. Main-table 4049 drafts and 1,079 UI entries need language/playthrough review. New GB conversion/result and versus contexts remain build-only unless explicitly observed; hardware and Latin-name save/reload remain untested. Use interface-copies-menu and interface-copies-layout 128 plus existing keyboard/parts graphics. New titles require six guarded words each; original Japanese centering must remain exact, ASCII counts double before bytes*3. Star rows at 0x99C20 have 20-byte source stride, 18-byte inter-row buffers and 8 visible-cell maximum. Success suffix at 0x20BF0C is built! with leading space and 7 trailing spaces, preserving original 14-byte strlen and 7 visible cells; do not trim it. A/key/:OK fields at 46/58/94 retain widths. Preserve 110 earlier words, all earlier UI/native/choices/graphics, Latin defaults/keys, 184 Book allocations and 64 FF tail. CRC repair is required. Cold-boot exact-ROM profiles and isolated EEPROMs; no old states. Keep current/preceding snapshots/restores. Verify source/canonical/manifests/extras before cleanup. Stream 96 MiB parts through GPG and hash-check generated copies before removal. Native Stars navigation is 1F -> Stars (3F is Bed/Pots/Deck); wait for the pause/ship fade to finish before holding R.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/inventory-overlays-alpha",
+  "checkpoint_ref": "refs/tags/interface-copies-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "B0E1E006",
+    "rom_md5_prefix": "09975ECB",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -62,11 +62,12 @@
     "historical_opening_state": "local/fire-blue-story-evidence/opening-502.st0 belongs only to MD5 07EC747C; not loaded",
     "historical_exploratory_save": "An exploratory menu return reached bed and changed only an isolated EEPROM. That copy/log are preserved separately. Reference and default were unchanged; final validation restarted from reference. This occurred on status-graphics-alpha, not this milestone.",
     "historical_latin_name_entry": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n",
-    "inventory_overlays": "The exact final ROM B0E1E00611D27E22311708B0DF022EB8 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and\nMerlin's original stats, Charm and Fire v1. The existing Gear canvas displays\nEQUIPPED/SPARE PARTS, Charm and ATK 7 / DEF 8 / SPD 0 / RAM 10M with an empty spare\nlist. Only gear-canvas.png is the actual Gear canvas; earlier helper captures\nshow the pause/party navigation. No item or part is changed. None of the 72 new\ninventory-module slots is reached: all remain build/layout-validated. Overflow,\ncomparison, positive/cancelled discard and their Yes/No popup remain unplayed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate or earlier-ROM state is used. Saved names remain data. Earlier Latin\nname persistence and other full-game QA remain outstanding.\n"
+    "historical_inventory_overlays": "The exact final ROM B0E1E00611D27E22311708B0DF022EB8 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and\nMerlin's original stats, Charm and Fire v1. The existing Gear canvas displays\nEQUIPPED/SPARE PARTS, Charm and ATK 7 / DEF 8 / SPD 0 / RAM 10M with an empty spare\nlist. Only gear-canvas.png is the actual Gear canvas; earlier helper captures\nshow the pause/party navigation. No item or part is changed. None of the 72 new\ninventory-module slots is reached: all remain build/layout-validated. Overflow,\ncomparison, positive/cancelled discard and their Yes/No popup remain unplayed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate or earlier-ROM state is used. Saved names remain data. Earlier Latin\nname persistence and other full-game QA remain outstanding.\n",
+    "interface_copies": "The exact ROM 09975ECB71887086337222A04D31E6C4 cold-boots from an isolated native\nreference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin.\nThe reference EEPROM bytes, including the existing stats/items, remain exact. Native ship navigation reaches Stars; selecting\nYes at the existing facility prompt opens Star Collection. The new Stars title\nis centered correctly on its plate. This save's six achievement cards remain\nblank, so their twelve descriptions are not claimed as observed. Only the new\ntitle at 0x99C20 is natively confirmed; the other 30 new labels and GB/selection\ncentering paths remain build-validated. No achievement is awarded or forced.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, GB transfer or bot/name change is used. Hardware,\nnew-name persistence and wider gameplay coverage remain outstanding.\n"
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1470,
+  "backup_payload_files_verified": 1520,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -75,8 +76,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-latin-name-entry-alpha-*",
-      "/backups/robopon64-inventory-overlays-alpha-*"
+      "/backups/robopon64-inventory-overlays-alpha-*",
+      "/backups/robopon64-interface-copies-alpha-*"
     ],
     "older_backups": "Omitted working copies remain in local Git and on the canonical GitHub branch; update patterns for the next milestone before staging new parts."
   },

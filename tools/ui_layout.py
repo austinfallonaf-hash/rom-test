@@ -23,6 +23,15 @@ TITLE_WORDS = {
 }
 
 
+# These linked modules use the same title reader and strlen implementation.
+# Each address is guarded against the original ROM before any word is changed.
+TITLE_COPY_STARTS = {0x99C20: 0x99B40, 0x20BF1C: 0x207CA8, 0x228188: 0x2262CC}
+TITLE_COPY_WORDS = {
+    title: {start + p - 0x10CE3C: words for p, words in TITLE_WORDS.items()}
+    for title, start in TITLE_COPY_STARTS.items()
+}
+
+
 def required_words():
     words = {p: ('3c013f80', '3c013f40') for p in HEIGHT_WEIGHT}
     for i in range(0, len(FACILITY_SOURCE), 4):
@@ -30,6 +39,8 @@ def required_words():
         if source != target:
             words[FACILITY_START+i] = (source.hex(), target.hex())
     words.update(TITLE_WORDS)
+    for group in TITLE_COPY_WORDS.values():
+        words.update(group)
     return words
 
 
@@ -40,6 +51,9 @@ def require_layout(menu, layout):
         needed.update(p for p in required_words() if FACILITY_START <= p < FACILITY_START+40)
     if 0x10D9F8 in menu:
         needed.update(TITLE_WORDS)
+    for title, group in TITLE_COPY_WORDS.items():
+        if title in menu:
+            needed.update(group)
     if 0x10DA7C in menu:
         needed.update(HEIGHT_WEIGHT[::2])
     if 0x10DA8C in menu:

@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "B0E1E00611D27E22311708B0DF022EB8",
+  "audited_current_rom_md5": "09975ECB71887086337222A04D31E6C4",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1048,
+  "catalogued_ui_entries": 1079,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -95,45 +95,8 @@
       "opening book cover"
     ]
   },
-  "untranslated_ui_copy_candidates": [
-    {
-      "offset": "0x20bf1c",
-      "source": "ＧＢコンバート",
-      "bytes": 15,
-      "known_english_options": [
-        "GB Link"
-      ],
-      "status": "exact original UI-text copy; caller/usage/width not yet audited"
-    },
-    {
-      "offset": "0x99c20",
-      "source": "スターコレクション",
-      "bytes": 19,
-      "known_english_options": [
-        "Stars"
-      ],
-      "status": "exact original UI-text copy; caller/usage/width not yet audited"
-    },
-    {
-      "offset": "0x2281a4",
-      "source": "：けってい",
-      "bytes": 11,
-      "known_english_options": [
-        ": OK"
-      ],
-      "status": "exact original UI-text copy; caller/usage/width not yet audited"
-    },
-    {
-      "offset": "0x228188",
-      "source": "キャラセレクト",
-      "bytes": 15,
-      "known_english_options": [
-        "Select      "
-      ],
-      "status": "exact original UI-text copy; caller/usage/width not yet audited"
-    }
-  ],
-  "candidate_count": 4,
+  "untranslated_ui_copy_candidates": [],
+  "candidate_count": 0,
   "default_name_duplicates": {
     "translated_core_defaults": [
       "0x893a8",
@@ -150,5 +113,18 @@
     "native_status": "File B Palm observed on preceding Latin ROM; both default pairs byte-preserved in current ROM. File A Guria/core reset paths remain build-validated."
   },
   "limits": "Exact-copy candidates are not a total remaining-text count: false contexts, embedded suffixes and unused copies may occur. Remaining images/novel strings need an inventory. English drafts and source checks do not establish language polish or full-game runtime coverage. No overall completion percentage asserted.",
-  "completed_inventory_overlay_slots": 72
+  "completed_inventory_overlay_slots": 72,
+  "completed_interface_copy_slots": 31,
+  "interface_copy_native_observed_offsets": [
+    "0x99c20"
+  ],
+  "interface_copy_build_only_count": 30,
+  "interface_copy_native_limits": "Stars heading observed on current ROM; achievement cards blank in reference save. Twelve achievement rows, GB result and versus labels/centering remain build-only.",
+  "known_additional_visible_japanese": [
+    {
+      "context": "main title menu",
+      "text": "scenario-mode/audio captions",
+      "classification": "needs text-vs-bitmap inventory; observed on preliminary CF72955B title capture"
+    }
+  ]
 }

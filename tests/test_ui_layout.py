@@ -1,7 +1,7 @@
 import struct
 import unittest
 from tools.ui_layout import (FACILITY_SOURCE, FACILITY_START, FACILITY_TARGET,
-                             HEIGHT_WEIGHT, TITLE_WORDS, require_layout, required_words)
+                             HEIGHT_WEIGHT, TITLE_WORDS, TITLE_COPY_STARTS, TITLE_COPY_WORDS, require_layout, required_words)
 from tools.build_story import build_story
 
 
@@ -47,21 +47,22 @@ class BookUiLayoutTests(unittest.TestCase):
         self.assertEqual(regs[2]&65535,int.from_bytes(bytes(memory[fp+0x34+i] for i in range(2)),'big'))
         return regs[2]
 
-    def title(self, raw, target):
+    def title(self, raw, target, start=0x10ce3c):
         # Include strlen's real delay slot and model its verified v0/v1-only
         # implementation before the straight-line width/centering block.
         source=bytes.fromhex('2462000c0c01bf080040202100402021000418400062182100601021240300a00062102300021c0000031403')
         code=bytearray(source)
         if target:
-            for p,(_,hexword) in TITLE_WORDS.items():code[p-0x10ce3c:p-0x10ce3c+4]=bytes.fromhex(hexword)
+            group = TITLE_WORDS if start == 0x10ce3c else next(g for t,g in TITLE_COPY_WORDS.items() if TITLE_COPY_STARTS[t] == start)
+            for p,(_,hexword) in group.items():code[p-start:p-start+4]=bytes.fromhex(hexword)
         fp,ctx=0x2000,0x3000;memory={ctx+12+i:b for i,b in enumerate(raw+b'\0')}
         # Execute around jal: the delay slot executes before strlen. strlen
         # leaves a0 and t0 untouched and returns the length in v0.
-        regs=execute(code[:4],0x10ce3c,{3:ctx,30:fp,29:0x1800,31:0x1234},memory)
-        regs=execute(code[8:12],0x10ce44,regs,memory)
+        regs=execute(code[:4],start,{3:ctx,30:fp,29:0x1800,31:0x1234},memory)
+        regs=execute(code[8:12],start+8,regs,memory)
         self.assertEqual(regs[4],ctx+12)
         regs[2]=len(raw);regs[3]=ctx+12+len(raw)
-        regs=execute(code[12:],0x10ce48,regs,memory)
+        regs=execute(code[12:],start+12,regs,memory)
         self.assertEqual(regs[29],0x1800);self.assertEqual(regs[30],fp)
         return regs[2]
 
@@ -86,7 +87,7 @@ class BookUiLayoutTests(unittest.TestCase):
 
     def test_exact_layout_required_for_each_ui_path(self):
         layout=[{'offset':hex(p),'source_hex':a,'target_hex':b} for p,(a,b) in required_words().items()]
-        menu=[{'offset':hex(p)} for p in [0xfb84e,0x10d9f8,0x10da7c,0x10da8c]]
+        menu=[{'offset':hex(p)} for p in [0xfb84e,0x10d9f8,0x10da7c,0x10da8c,*TITLE_COPY_STARTS]]
         require_layout(menu,layout)
         for omitted in range(len(layout)):
             with self.assertRaisesRegex(ValueError,'exact caption'):require_layout(menu,layout[:omitted]+layout[omitted+1:])
@@ -107,6 +108,26 @@ class BookUiLayoutTests(unittest.TestCase):
                 for missing in range(len(layout)):
                     with self.assertRaises(ValueError):
                         require_layout(menu, layout[:missing]+layout[missing+1:])
+
+    def test_each_copied_title_requires_its_own_six_guarded_words(self):
+        for title, group in TITLE_COPY_WORDS.items():
+            layout = [{'offset':hex(p),'source_hex':a,'target_hex':b}
+                      for p,(a,b) in group.items()]
+            menu = [{'offset':hex(title)}]
+            with self.subTest(title=hex(title)):
+                require_layout(menu, layout)
+                for missing in range(len(layout)):
+                    with self.assertRaises(ValueError):
+                        require_layout(menu, layout[:missing]+layout[missing+1:])
+                with self.assertRaises(ValueError): require_layout(menu, [])
+
+    def test_copied_title_instructions_center_ascii_and_preserve_japanese(self):
+        for start in TITLE_COPY_STARTS.values():
+            for n in range(17):
+                self.assertEqual(self.title(b'X'*n,True,start),160-6*n)
+            for text in ['スターコレクション','ＧＢコンバート','キャラセレクト']:
+                raw=text.encode('shift_jis')
+                self.assertEqual(self.title(raw,True,start),self.title(raw,False,start))
 
     def test_older_ui_does_not_require_new_layout(self):
         require_layout([{'offset':'0x221324'}],[])

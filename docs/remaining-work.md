@@ -5,19 +5,19 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,048 ordinary UI entries, 299 choice blocks and 12 bitmap
-captions in four resources. The latest batch translates 72 inventory entries in
-four linked modules, closing 40 longer-copy candidates and 32 short/fullwidth
-labels that the previous scan did not count. The 80-cell Latin keyboard and both
-Guria/Palm default pairs are retained. Existing saved names remain data.
+Separate catalogs cover 1,079 ordinary UI entries, 299 choice blocks and 12 bitmap
+captions in four resources. The latest batch adds 31 Star Collection, GB result
+and character-selection entries, with three guarded title centering fixes.
+The 80-cell Latin keyboard and both Guria/Palm default pairs remain. Existing
+saved names remain data.
 
 ## Translation and discovery backlog
 
-- **Other UI copies:** four exact original Japanese copies remain in this scan:
-  Stars at 0x99C20, GB Link at 0x20BF1C, and character selection/confirmation at
-  0x228188/0x2281A4. Trace their callers, usage and field widths before changing
-  them. The scan excludes shorter and novel text, so four is an audit queue,
-  not the total number of untranslated UI strings.
+- **Other UI:** the earlier four-candidate exact-copy queue is closed. The
+  longer-copy re-scan currently finds zero candidates; it excludes short and
+  novel strings and compressed/image text. A broader inventory is still needed.
+- **Title menu:** Japanese mode/audio captions were observed during boot; classify
+  their storage and add them to the broader UI/image inventory.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
   examples include the simulator's total-power headings and the opening book
   cover. Only 12 captions across four bitmap resources have been replaced.
