@@ -5,17 +5,19 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,079 ordinary UI entries, 299 choice blocks and 12 bitmap
-captions in four resources. The latest batch adds 31 Star Collection, GB result
-and character-selection entries, with three guarded title centering fixes.
-The 80-cell Latin keyboard and both Guria/Palm default pairs remain. Existing
-saved names remain data.
+Separate catalogs cover 1,244 ordinary UI entries, 299 choice blocks and 12 bitmap
+captions in four resources. The latest batch adds 165 battle cries in 55 sets of
+three variants. The 80-cell Latin keyboard and both Guria/Palm default pairs
+remain. Existing saved names remain data.
 
 ## Translation and discovery backlog
 
-- **Other UI:** the earlier four-candidate exact-copy queue is closed. The
-  longer-copy re-scan currently finds zero candidates; it excludes short and
-  novel strings and compressed/image text. A broader inventory is still needed.
+- **Other UI:** a broader kana scan uncovered the battle-cry bank, now translated.
+  Additional unverified candidates include GB/Transfer Pak errors, minigame
+  prompts, collector/shop notices and credits. Some are debug strings or false
+  positives. Readers, boundaries and layout need tracing before translation.
+  The earlier longer exact-copy queue was empty because it excluded novel/short
+  text; neither scan establishes a whole-game remaining count.
 - **Title menu:** Japanese mode/audio captions were observed during boot; classify
   their storage and add them to the broader UI/image inventory.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
@@ -31,7 +33,11 @@ to be tested. The File A Guria default and core reset path are build-validated;
 the File B Palm default was observed on the preceding Latin checkpoint; this
 build preserves those bytes.
 
-The 72 newly translated inventory slots remain build/layout-validated; none was
+The 165 battle cries need native speaker/context review unless explicitly listed
+in this release's evidence; source slot validation does not establish gameplay
+branch coverage.
+
+The 72 earlier inventory slots remain build/layout-validated; none was
 reached natively in this regression check. Their code/format proof does not
 establish runtime drawing or gameplay branch coverage.
 

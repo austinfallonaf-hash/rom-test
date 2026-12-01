@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **interface-copies-alpha**: 4,049 native records, 1,079 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/interface-copies-alpha.md` for precise runtime coverage.
+Current milestone: **battle-cries-alpha**: 4,049 native records, 1,244 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/battle-cries-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -19,18 +19,18 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 
 ```sh
 python -m tools.build_story local/original.z64 \
-  --menu translation/interface-copies-menu.json --story translation/late-dialogue-text.json \
+  --menu translation/battle-cries-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/interface-copies-layout.json \
-  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/interface-copies-alpha.z64 --patch local/interface-copies-alpha.bps
+  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/battle-cries-alpha.z64 --patch local/battle-cries-alpha.bps
 ```
 
-Apply `releases/interface-copies-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `09975ECB`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/battle-cries-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `6AB6A070`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-09975ECB.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-6AB6A070.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -38,7 +38,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/interface-copies-alpha.z64" \
+ROM_PATH="$PWD/local/battle-cries-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -74,61 +74,51 @@ from these generated test copies.
 
 ## Next work
 
-Native Stars navigation is 1F -> Stars, with R held through both selections.
-3F contains Bed/Pots/Deck. Wait for pause/ship fades to finish before navigation.
+The main table has 4,049 English drafts; other UI and image text remains.
+The new battle bank covers 165 cries in 55 sets, three variants per set. Its
+original reader computes group*66+variant*22 and selects ROM 0xC520C/RAM 800E4FAC
+with overlay delta 0x8001FDA0. Each fixed slot is 22 bytes. All targets fit their
+original source+NUL budget and a conservative ten-cell maximum. Preserve the
+zero padding, adjacent map, %s format, reader and control flow. Speaker identities
+are unverified; preserve distinctive catchphrases and review them in context.
 
-The earlier four-candidate exact-copy audit is closed. Its broader re-scan finds
-zero matching longer UI copies, not zero untranslated strings in the game.
-Inventory shorter/novel UI and bitmap text next. Simulator power headings and
-opening book cover remain Japanese. See docs/remaining-work.md. Native-table
-English drafts still cover 4,049 records; placeholders/portrait commands remain
-untouched. Language editing, hardware, new-name persistence and full playthrough
-checks remain. Do not infer a whole-game completion percentage.
-
-This batch adds 31 UI strings and 18 title words: three six-word copies of the
-existing ASCII/Japanese title reader fix. Each title requires its own guards.
-ASCII lengths double before bytes*3; the original Japanese path is unchanged.
-Old menus/layouts must still reproduce their original ROM/BPS. Current catalogs
-use 128 layout words, preserving the original 110-word prefix.
-
-Star Collection's 13 source records have 20-byte stride; twelve achievement rows
-are copied to buffers 18 bytes apart and use fixed positions. Keep visible rows
-at eight cells maximum. The six pairs retain story completion, successful GB
-conversion, 100 battles, Dome S rank, 500 minigame clears and completed Bot Book.
-Thresholds/events and their branches are unchanged. A/key/:OK use the original
-fixed x 46/58/94 positions and fit one/three/four visible cells.
-
-The GB success suffix intentionally reads built! with one leading and seven
-trailing spaces. It retains the original 14-byte strlen and seven visible cells;
-quoted-name formatting, centering and suffix X arithmetic remain original.
-Do not trim those spaces. This suffix is separate from the copied title fix.
-Format-only numeric separators, placeholders and debug labels remain unchanged.
-
-The exact ROM 09975ECB71887086337222A04D31E6C4 cold-boots from an isolated native
-reference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin.
-The reference EEPROM bytes, including the existing stats/items, remain exact. Native ship navigation reaches Stars; selecting
-Yes at the existing facility prompt opens Star Collection. The new Stars title
-is centered correctly on its plate. This save's six achievement cards remain
-blank, so their twelve descriptions are not claimed as observed. Only the new
-title at 0x99C20 is natively confirmed; the other 30 new labels and GB/selection
-centering paths remain build-validated. No achievement is awarded or forced.
+The exact ROM 6AB6A0705B6F4C478716ECE66616016E cold-boots from an isolated
+reference EEPROM copy. File A retains day 2, 500G, player name グリアああ and Merlin
+with HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. These saved
+Japanese names remain unchanged data. Native navigation reaches 2F/Btl Sim;
+accepting the prompt opens Select. A assigns Merlin to the player slot; C-right
+switches focus to COM, where A assigns the opponent. Start reaches the team-card
+startup screen. The next capture is back at the facility with Train your bots,
+then try again! No arena/action frames or new cry text were observed. All 165
+new cries remain build/layout-validated; no speaker mapping or branch coverage
+is claimed. The earlier empty-team Start attempt stayed at selection; B returned
+to the facility before the valid two-team attempt.
 Normal exit leaves reference/default/runtime EEPROMs identical. No in-game save,
-savestate, earlier-ROM state, GB transfer or bot/name change is used. Hardware,
-new-name persistence and wider gameplay coverage remain outstanding.
+savestate, earlier-ROM state, item/name change or real GB transfer is used.
+An earlier same-ROM Rice-plugin cold boot only reached an attract demo and quit
+normally; final evidence uses the project's Glide64mk2 configuration. Full-game
+QA, newly entered Latin-name persistence and hardware checks remain outstanding.
 
 
-All 175 tests pass in source and clean restore, including instruction execution
-for all three title copies, Japanese preservation and missing-guard rejection.
-Only 31 text allocations, 18 words and header CRC differ from inventory-overlays.
-Preserve all 1,048 earlier UI, native records/choices, bitmap programs, Latin
-keyboard/defaults, 184 Book allocations and final 64 FF bytes. The portable proof
-and original caller disassembly are in local/interface-copies-evidence.
+All 175 tests pass, and only 165 original text allocations plus CRC differ from
+the preceding interface-copies ROM. Previous UI, main records, choices, 128 layout
+words, bitmap programs, Latin keyboard/defaults, 184 Book allocations and final 64
+FF bytes remain exact. Portable proof and guarded source reader bytes are in
+local/battle-cries-evidence. Previous catalog combinations still reproduce.
 
-Current interface and preceding inventory-overlays snapshots/restores are kept.
-The superseded 1,432-file Latin restore is source/canonical/manifest checked;
-preserve its generated extras before removing it after the new restore passes.
-Historical patches/ciphertext remain in Git/GitHub. Use 96 MiB chunks and stream
-ordered parts through GPG to avoid redundant full-size staging copies. Verify
-all part/whole-cipher/plaintext/manifest identities before cleanup. Ensure
-sparse patterns uniquely include both current and preceding slugs and match
-PROJECT_STATE/backups README. The recovery passphrase stays outside Git.
+Next discovery targets: GB/Transfer Pak errors, minigame prompts, collector/shop
+text and credits. Title mode/audio captions still need storage tracing; the
+simulator power headings and opening book cover remain Japanese. The broad kana
+scan produces unverified candidates, not a reliable untranslated-string count.
+See docs/remaining-work.md and translation/remaining-work-audit.json. Language
+editing, new Latin-name save/reload, hardware and full playthrough remain.
+
+Keep current battle-cries and preceding interface-copies snapshots/restores.
+Superseded inventory-overlays restore is source/canonical/manifest checked; its
+extras are preserved before cleanup after the new clean restore passes. Stream
+ordered 96 MiB parts through GPG and verify part/cipher/plaintext identities and
+source payload before cleanup. Sparse patterns must uniquely include current/
+preceding slugs and match PROJECT_STATE/backups README. Passphrase stays outside
+Git. Previous title readers/suffix/Star constraints remain in interface notes.
+Native navigation: Stars is 1F -> Stars; simulator is 2F -> Btl Sim. Wait for the
+pause/ship fade to finish before holding R and using floor/destination menus.

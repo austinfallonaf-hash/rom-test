@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `interface-copies-alpha.bps`: current cumulative partial draft, adding 31 Star,
+- `battle-cries-alpha.bps`: current cumulative partial draft, adding 165 battle
+  cries in 55 three-variant sets; 4,049 native drafts, 1,244 UI entries, 299 choices
+  and twelve bitmap captions. See docs/battle-cries-alpha.md for coverage/limits.
+
+- `interface-copies-alpha.bps`: earlier cumulative partial draft, adding 31 Star,
   GB result and selection labels plus three guarded title centering fixes.
   Coverage: 4,049 native drafts, 1,079 ordinary UI, 299 choices and twelve captions.
   See docs/interface-copies-alpha.md for native coverage and limits.
