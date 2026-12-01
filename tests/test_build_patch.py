@@ -1,7 +1,7 @@
 import hashlib
 import unittest
 from unittest.mock import patch
-from tools.build_patch import build
+from tools.build_patch import build, validate_text
 
 
 class PatchTests(unittest.TestCase):
@@ -43,3 +43,26 @@ class PatchTests(unittest.TestCase):
     def test_rejects_overlaps(self):
         with self.assertRaises(ValueError):
             build(self.rom, [self.entry, self.entry])
+
+    def test_long_decimal_timer_keeps_observed_field_widths(self):
+        timer = dict(source='タイム%2ld:%02ld', translation='Time%2ld:%02ld',
+                     format_cells=[2, 2], max_cells=9)
+        validate_text(timer)
+        with self.assertRaises(ValueError):
+            validate_text(dict(timer, max_cells=8))
+
+    def test_long_decimal_requires_exact_modifiers_and_padding(self):
+        for text in ['Time%2d:%02ld', 'Time%2ld:%02d', 'Time%2ld:%2ld']:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                validate_text(dict(source='タイム%2ld:%02ld', translation=text))
+
+    def test_long_decimal_default_covers_signed_32_bit_output(self):
+        entry = dict(source='%ld', translation='%ld', max_cells=11)
+        validate_text(entry)
+        with self.assertRaises(ValueError):
+            validate_text(dict(entry, max_cells=10))
+
+    def test_rejects_other_length_modifiers(self):
+        for spec in ['%lld', '%ls', '%lf', '%Ld', '%2lu', '%hd']:
+            with self.subTest(spec=spec), self.assertRaises(ValueError):
+                validate_text(dict(source=spec, translation=spec))

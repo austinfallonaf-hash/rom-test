@@ -9,7 +9,7 @@ from tools.rom_text import EXPECTED_SHA256
 from tools.n64_checksum import repair6102
 
 
-FORMAT = re.compile(r'%[-+0-9.]*[dsxXf]')
+FORMAT = re.compile(r'%[-+0-9.]*(?:l?d|[sxXf])')
 COLOR = re.compile(re.escape(chr(92)) + r'C[0-9]{3}')
 PAGE_COLOR = re.compile(re.escape(chr(92)) + r'(?:C[0-9]{3}|L)')
 # The UI parser consumes O plus three decimal digits as command 2009 and an
@@ -52,7 +52,10 @@ def validate_text(entry):
         widths = []
         for spec in formats:
             digits = re.search(r'[1-9][0-9]*', spec)
-            widths.append(16 if spec[-1] == 's' else max(6, int(digits[0]) if digits else 0))
+            # N64 long is signed 32-bit; decimal output can include eleven
+            # cells. Narrow observed fields must supply their own bound.
+            minimum = 11 if 'l' in spec else 6
+            widths.append(16 if spec[-1] == 's' else max(minimum, int(digits[0]) if digits else 0))
     widths = [max(n, int(m[0]) if (m := re.search(r'[1-9][0-9]*', spec)) else 0)
               for n, spec in zip(widths, formats)]
     index = 0

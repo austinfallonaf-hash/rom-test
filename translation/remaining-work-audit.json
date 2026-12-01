@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "6AB6A0705B6F4C478716ECE66616016E",
+  "audited_current_rom_md5": "1C2F9715A9E097BBE6EA4919A73AE2A9",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -132,7 +132,7 @@
   "novel_ui_scan": {
     "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
     "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
-    "candidate_count": 226,
+    "candidate_count": 206,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -504,126 +504,6 @@
         "offset": "0x00144D8C",
         "byte_length": 6,
         "source": "フラグ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00174E90",
-        "byte_length": 9,
-        "source": "ノルマ %d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00174ECC",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00174ED8",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0017D8C0",
-        "byte_length": 9,
-        "source": "ノルマ %d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0017D91C",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0017D928",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00186670",
-        "byte_length": 11,
-        "source": "げきつい %d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0018667C",
-        "byte_length": 9,
-        "source": "ノルマ %d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0018668C",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00186698",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001919E0",
-        "byte_length": 6,
-        "source": "ノルマ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001919EC",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001919F8",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0019EC14",
-        "byte_length": 10,
-        "source": "ノルマ %4d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0019EC20",
-        "byte_length": 17,
-        "source": "ダッシュのこり %d",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0019ED08",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0019ED14",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001A5FC8",
-        "byte_length": 11,
-        "source": "タイム 0:00",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001A5FEC",
-        "byte_length": 8,
-        "source": "つづける",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001A5FF8",
-        "byte_length": 6,
-        "source": "やめる",
         "status": "unverified_candidate"
       },
       {
@@ -1491,5 +1371,6 @@
         "status": "unverified_candidate"
       }
     ]
-  }
+  },
+  "completed_minigame_hud_entries": 22
 }

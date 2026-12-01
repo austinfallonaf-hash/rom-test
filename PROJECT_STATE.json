@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "battle-cries-alpha",
+  "milestone": "minigame-hud-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,11 +9,11 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/battle-cries-alpha-manifest.json",
-  "release_patch": "releases/battle-cries-alpha.bps",
-  "playable_rom": "local/battle-cries-alpha.z64",
+  "release_manifest": "releases/minigame-hud-alpha-manifest.json",
+  "release_patch": "releases/minigame-hud-alpha.bps",
+  "playable_rom": "local/minigame-hud-alpha.z64",
   "catalogs": {
-    "menu": "translation/battle-cries-menu.json",
+    "menu": "translation/minigame-hud-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
     "layout": "translation/interface-copies-layout.json",
@@ -22,7 +22,7 @@
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1244,
+    "ui_strings": 1266,
     "native_choice_blocks": 299,
     "graphic_captions": 12,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "6AB6A070",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-6AB6A070.eep",
+    "rom_md5_prefix": "1C2F9715",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-1C2F9715.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.parts.json",
-  "automated_tests": 175,
-  "next_task": "Trace remaining novel/short UI and bitmap text: GB/Transfer Pak error rows, minigame prompts, collector/shop text, credits, title mode/audio captions, simulator total-power headings and opening book cover. Broad kana scan is an unverified discovery queue, not a remaining-string count. Main-table 4049 drafts and 1,244 UI entries need language/playthrough review; all 165 battle cries need native speaker/context review unless explicitly observed. Use battle-cries-menu, interface-copies-layout 128 and existing keyboard/parts graphics. Cry bank 0xC520C..0xC603A has 55*3 fixed 22-byte slots; caller B5754/B5758 addresses RAM 800E4FAC with group*66+variant*22. Keep <=10 cells and original byte budgets, padding and %s format exact. No speaker identities are inferred. Preserve prior UI/native/choices/graphics, all title guards and suffix/Star layout constraints from prior milestone, Latin defaults/keys, 184 Book allocations and 64 FF tail. Cold-boot exact-ROM profiles with isolated native EEPROMs; no older-ROM states. Keep current/preceding snapshots/restores. Verify source/canonical/manifests/extras before cleanup and stream 96 MiB chunks through GPG. New-name persistence, full-game QA and hardware remain outstanding.",
+  "latest_encrypted_backup": "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.parts.json",
+  "automated_tests": 179,
+  "next_task": "Trace GB/Transfer Pak error rows, collector/shop text, credits and remaining bitmap/title captions. The six minigame pause/counter/time banks now add 22 entries; distinguish native-observed offsets from build-only entries. Use minigame-hud-menu, interface-copies-layout 128 and existing keyboard/graphics. Play/End retain the original four/three-glyph pause widths at x 133/138. Goal label x 180 ends 228 before number x 230. Signed16 counter formats preserve specifiers, branch logic and buffer bounds. Timer formats retain %2ld/%02ld, with observed 3000 remaining hundredths -> seconds/remainder and nine cells at x 185; builder supports only additional long-decimal length modifier and defaults to 11 cells when no explicit bound. Existing %d defaults remain six. All 1,244 prior UI including 165 cries, 4,049 drafts, 299 choices, 128 guards,graphics,Latin keys/defaults, 184 Book allocations and 64 FF tail must remain exact. Novel kana queue is unverified, not a whole-game completion count. Language review, Latin-name save/reload, full playthrough and hardware remain. Cold-boot isolated native EEPROMs; no older-ROM states. Keep current/preceding encrypted snapshots and restored trees. Workspace disk is small: use /dev/shm for reproducible ZIP/cipher/decrypt/fresh restore staging, verify then relocate the restored tree to /workspace/work after superseded restore source/canonical/manifest/extras checks. Persistent canonical assets and completed restores stay in workspace; hash-check generated staging before removal.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/battle-cries-alpha",
+  "checkpoint_ref": "refs/tags/minigame-hud-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "6AB6A070",
+    "rom_md5_prefix": "1C2F9715",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -64,11 +64,12 @@
     "historical_latin_name_entry": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n",
     "historical_inventory_overlays": "The exact final ROM B0E1E00611D27E22311708B0DF022EB8 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and\nMerlin's original stats, Charm and Fire v1. The existing Gear canvas displays\nEQUIPPED/SPARE PARTS, Charm and ATK 7 / DEF 8 / SPD 0 / RAM 10M with an empty spare\nlist. Only gear-canvas.png is the actual Gear canvas; earlier helper captures\nshow the pause/party navigation. No item or part is changed. None of the 72 new\ninventory-module slots is reached: all remain build/layout-validated. Overflow,\ncomparison, positive/cancelled discard and their Yes/No popup remain unplayed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate or earlier-ROM state is used. Saved names remain data. Earlier Latin\nname persistence and other full-game QA remain outstanding.\n",
     "historical_interface_copies": "The exact ROM 09975ECB71887086337222A04D31E6C4 cold-boots from an isolated native\nreference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin.\nThe reference EEPROM bytes, including the existing stats/items, remain exact. Native ship navigation reaches Stars; selecting\nYes at the existing facility prompt opens Star Collection. The new Stars title\nis centered correctly on its plate. This save's six achievement cards remain\nblank, so their twelve descriptions are not claimed as observed. Only the new\ntitle at 0x99C20 is natively confirmed; the other 30 new labels and GB/selection\ncentering paths remain build-validated. No achievement is awarded or forced.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, GB transfer or bot/name change is used. Hardware,\nnew-name persistence and wider gameplay coverage remain outstanding.\n",
-    "battle_cries": "The exact ROM 6AB6A0705B6F4C478716ECE66616016E cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and Merlin\nwith HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. These saved\nJapanese names remain unchanged data. Native navigation reaches 2F/Btl Sim;\naccepting the prompt opens Select. A assigns Merlin to the player slot; C-right\nswitches focus to COM, where A assigns the opponent. Start reaches the team-card\nstartup screen. The next capture is back at the facility with Train your bots,\nthen try again! No arena/action frames or new cry text were observed. All 165\nnew cries remain build/layout-validated; no speaker mapping or branch coverage\nis claimed. The earlier empty-team Start attempt stayed at selection; B returned\nto the facility before the valid two-team attempt.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, item/name change or real GB transfer is used.\nAn earlier same-ROM Rice-plugin cold boot only reached an attract demo and quit\nnormally; final evidence uses the project's Glide64mk2 configuration. Full-game\nQA, newly entered Latin-name persistence and hardware checks remain outstanding.\n"
+    "historical_battle_cries": "The exact ROM 6AB6A0705B6F4C478716ECE66616016E cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and Merlin\nwith HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. These saved\nJapanese names remain unchanged data. Native navigation reaches 2F/Btl Sim;\naccepting the prompt opens Select. A assigns Merlin to the player slot; C-right\nswitches focus to COM, where A assigns the opponent. Start reaches the team-card\nstartup screen. The next capture is back at the facility with Train your bots,\nthen try again! No arena/action frames or new cry text were observed. All 165\nnew cries remain build/layout-validated; no speaker mapping or branch coverage\nis claimed. The earlier empty-team Start attempt stayed at selection; B returned\nto the facility before the valid two-team attempt.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, item/name change or real GB transfer is used.\nAn earlier same-ROM Rice-plugin cold boot only reached an attract demo and quit\nnormally; final evidence uses the project's Glide64mk2 configuration. Full-game\nQA, newly entered Latin-name persistence and hardware checks remain outstanding.\n",
+    "minigame_hud": "The exact ROM 1C2F9715A9E097BBE6EA4919A73AE2A9 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, the existing player name\nグリアああ and Merlin with HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm\nand Fire v1. Existing saved Japanese names remain unchanged data. Bot list and\nstatus panels are observed. Attempts to enter the task column return to the\nprofile or leave the bot list displayed; training is not started. No new pause,\nquota, dash, count or timer label is observed. All 22 new offsets remain\nbuild/layout-validated; six-module gameplay coverage is not claimed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, training charge, assignment, item/name change or\nGB transfer is used. Native evidence uses the established Glide64mk2 setup.\nLanguage/context review, new Latin-name persistence, full playthrough and\nhardware checks remain outstanding.\n"
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1559,
+  "backup_payload_files_verified": 1593,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -77,8 +78,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-interface-copies-alpha-*",
-      "/backups/robopon64-battle-cries-alpha-*"
+      "/backups/robopon64-battle-cries-alpha-*",
+      "/backups/robopon64-minigame-hud-alpha-*"
     ],
     "older_backups": "Omitted working copies remain in local Git and on the canonical GitHub branch; update patterns for the next milestone before staging new parts."
   },

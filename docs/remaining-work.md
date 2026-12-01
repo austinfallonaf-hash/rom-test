@@ -5,16 +5,17 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,244 ordinary UI entries, 299 choice blocks and 12 bitmap
-captions in four resources. The latest batch adds 165 battle cries in 55 sets of
-three variants. The 80-cell Latin keyboard and both Guria/Palm default pairs
+Separate catalogs cover 1,266 UI entries, 299 choice blocks and 12 bitmap captions
+in four resources. The latest batch adds 22 pause/counter/time labels in six
+minigame modules. The 80-cell Latin keyboard and both Guria/Palm default pairs
 remain. Existing saved names remain data.
 
 ## Translation and discovery backlog
 
 - **Other UI:** a broader kana scan uncovered the battle-cry bank, now translated.
-  Additional unverified candidates include GB/Transfer Pak errors, minigame
-  prompts, collector/shop notices and credits. Some are debug strings or false
+  Additional unverified candidates include GB/Transfer Pak errors,
+  collector/shop notices and credits. The six minigame pause/counter/time banks
+  are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
   positives. Readers, boundaries and layout need tracing before translation.
   The earlier longer exact-copy queue was empty because it excluded novel/short
   text; neither scan establishes a whole-game remaining count.
@@ -32,6 +33,9 @@ A native save/quit/cold-reload round trip of a newly entered Latin name remains
 to be tested. The File A Guria default and core reset path are build-validated;
 the File B Palm default was observed on the preceding Latin checkpoint; this
 build preserves those bytes.
+
+The 22 new minigame entries need native review except for exact offsets observed
+in this release's evidence.
 
 The 165 battle cries need native speaker/context review unless explicitly listed
 in this release's evidence; source slot validation does not establish gameplay
