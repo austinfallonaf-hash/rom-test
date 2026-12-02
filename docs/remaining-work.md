@@ -5,9 +5,9 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,360 UI entries, 299 choices and 12 bitmap captions in four
-resources. This batch adds 60 GB colored warning, operation guide, loading/save
-and menu entries. The 80-cell Latin keyboard and both default-name pairs remain.
+Separate catalogs cover 1,385 UI entries, 299 choices and 12 bitmap captions in four
+resources. This batch adds 25 Collector interface entries and six guarded title words.
+The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
 ## Translation and discovery backlog
@@ -16,7 +16,7 @@ Existing saved names remain data.
   The main GB simple and colored status/error, operation-guide, loading/save
   tables and three operation labels are now translated. Other module copies
   still need tracing. Additional unverified candidates include
-  collector/shop notices and credits. The six minigame pause/counter/time banks
+  shop notices and credits. The six minigame pause/counter/time banks
   are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
   positives. Readers, boundaries and layout need tracing before translation.
   The earlier longer exact-copy queue was empty because it excluded novel/short
@@ -24,25 +24,29 @@ Existing saved names remain data.
 - **Title menu:** Japanese mode/audio captions were observed during boot; classify
   their storage and add them to the broader UI/image inventory.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include the simulator's total-power headings and the opening book
+  examples include the simulator/Collector total-power headings and the opening book
   cover. Only 12 captions across four bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
 
+The Collector trade branches need review beyond the exact offsets recorded in
+local/collector-interface-evidence/coverage.json. Successful sales, equipment
+return and multiple-bot/storage contexts remain untested.
+
 A native save/quit/cold-reload round trip of a newly entered Latin name remains
 to be tested. The File A Guria default and core reset path are build-validated;
 the File B Palm default was observed on the preceding Latin checkpoint; this
 build preserves those bytes.
 
-The 60 new GB entries need native review except for offsets explicitly observed
-in this release's evidence. The earlier missing-Pak panel was observed as English,
+The 60 earlier GB entries need native review except for offsets explicitly observed
+in the GB operations evidence. The earlier missing-Pak panel was observed as English,
 with an unresolved duplicate-copy identity. Hardware/transfer/error recovery
 remain untested.
 
 The 22 earlier minigame entries need native review except for exact offsets observed
-in this release's evidence.
+in that release's evidence.
 
 The 165 battle cries need native speaker/context review unless explicitly listed
 in this release's evidence; source slot validation does not establish gameplay

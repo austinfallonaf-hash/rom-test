@@ -1,6 +1,6 @@
 # Restore this project
 
-The latest private asset snapshot is the gb-operations-alpha split encrypted ZIP
+The latest private asset snapshot is the collector-interface-alpha split encrypted ZIP
 named in `backups/README.md`. Download all parts listed in the index and the checksum files.
 Verify the part hashes, concatenate parts in the index order, verify the whole
 ciphertext hash, decrypt with the existing recovery passphrase, then verify the
@@ -30,14 +30,18 @@ Add `--check-remote` when Git metadata and network access are available.
 
 Recovery is tested in a separate empty directory, including executable modes
 and the emulator library symlink. The current source has 179 tests and verifies
-the gb-operations-alpha ROM/BPS and reference EEPROM against the recorded hashes.
+the collector-interface-alpha ROM/BPS and reference EEPROM against the recorded hashes.
 The earlier shop snapshot remains a historical backup with 238 payload files
 and its original 71-test source suite.
 
-A space-limited Git checkout may omit historical encrypted backup working
-copies with non-cone sparse checkout. All older snapshots remain in local Git
-and on the canonical GitHub branch. The current/preceding parts are present;
-backups/README.md gives exact patterns and commands to retrieve an older file
-or restore the full tracked tree. Original/private assets are not removed by
-these patterns. The ZIP excludes Git metadata, so a plain restored directory
-does not inherit the checkout configuration.
+The working repository uses Git promisor partial-clone storage plus non-cone
+sparse checkout. Older source/patches/refs remain local; historical ciphertext
+content is fetched from canonical GitHub when accessed. Current/preceding parts
+are present. backups/README.md gives a filtered sparse clone and exact patterns.
+Private assets are unaffected. The ZIP excludes Git metadata; an archive restore
+does not inherit checkout configuration.
+
+The automatic workspace diff eagerly fetches historical binary archives despite
+-diff attributes. A bounded SHA-verified historical ciphertext cache uses a Git
+RAM alternate; source/current/preceding/private assets remain persistent. See
+backups/README.md for its resume procedure, especially after a tmpfs reset.

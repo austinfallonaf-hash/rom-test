@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `gb-operations-alpha.bps`: current cumulative partial draft, adding 60 colored
+- `collector-interface-alpha.bps`: current cumulative partial draft, adding 25
+  Collector interface entries and six guarded centering words; 4,049 drafts,
+  1,385 UI entries, 299 choices and twelve captions. See docs/collector-interface-alpha.md.
+
+- `gb-operations-alpha.bps`: earlier cumulative partial draft, adding 60 colored
   GB warning/guide/loading/save/menu entries; 4,049 drafts, 1,360 UI entries,
   299 choices and twelve bitmap captions. See docs/gb-operations-alpha.md.
 

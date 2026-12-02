@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "D964136471F5B6F015A715DB5CB4A392",
+  "audited_current_rom_md5": "39B0D972F02496FD8DAF21F8DE11D14C",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1244,
+  "catalogued_ui_entries": 1385,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -132,7 +132,7 @@
   "novel_ui_scan": {
     "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
     "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
-    "candidate_count": 162,
+    "candidate_count": 153,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -1011,60 +1011,6 @@
         "status": "unverified_candidate"
       },
       {
-        "offset": "0x001CD470",
-        "byte_length": 12,
-        "source": "かいしゅうや",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD502",
-        "byte_length": 14,
-        "source": "劔劔劒こうかん",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD514",
-        "byte_length": 6,
-        "source": "やめる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD6CC",
-        "byte_length": 12,
-        "source": "やっぱダメ！",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD784",
-        "byte_length": 6,
-        "source": "フロア",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD78C",
-        "byte_length": 6,
-        "source": "そうこ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD7AC",
-        "byte_length": 8,
-        "source": "こうげき",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD7B8",
-        "byte_length": 8,
-        "source": "ぼうぎょ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001CD7C4",
-        "byte_length": 8,
-        "source": "すばやさ",
-        "status": "unverified_candidate"
-      },
-      {
         "offset": "0x001D2320",
         "byte_length": 8,
         "source": "カラメラ",
@@ -1111,5 +1057,6 @@
   "completed_minigame_hud_entries": 22,
   "completed_gb_error_rows": 34,
   "completed_gb_error_panels": 12,
-  "completed_gb_operation_entries": 60
+  "completed_gb_operation_entries": 60,
+  "completed_collector_interface_entries": 25
 }
