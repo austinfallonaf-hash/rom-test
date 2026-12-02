@@ -1,6 +1,6 @@
 # Restore this project
 
-The latest private asset snapshot is the collector-interface-alpha split encrypted ZIP
+The latest private asset snapshot is the detail-panels-alpha split encrypted ZIP
 named in `backups/README.md`. Download all parts listed in the index and the checksum files.
 Verify the part hashes, concatenate parts in the index order, verify the whole
 ciphertext hash, decrypt with the existing recovery passphrase, then verify the
@@ -30,7 +30,7 @@ Add `--check-remote` when Git metadata and network access are available.
 
 Recovery is tested in a separate empty directory, including executable modes
 and the emulator library symlink. The current source has 179 tests and verifies
-the collector-interface-alpha ROM/BPS and reference EEPROM against the recorded hashes.
+the detail-panels-alpha ROM/BPS and reference EEPROM against the recorded hashes.
 The earlier shop snapshot remains a historical backup with 238 payload files
 and its original 71-test source suite.
 

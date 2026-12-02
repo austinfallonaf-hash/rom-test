@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **collector-interface-alpha**: 4,049 native records, 1,385 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/collector-interface-alpha.md` for precise runtime coverage.
+Current milestone: **detail-panels-alpha**: 4,049 native records, 1,404 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/detail-panels-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -19,18 +19,18 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 
 ```sh
 python -m tools.build_story local/original.z64 \
-  --menu translation/collector-interface-menu.json --story translation/late-dialogue-text.json \
-  --choices translation/story-choices.json --layout translation/collector-interface-layout.json \
-  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/collector-interface-alpha.z64 --patch local/collector-interface-alpha.bps
+  --menu translation/detail-panels-menu.json --story translation/late-dialogue-text.json \
+  --choices translation/story-choices.json --layout translation/detail-panels-layout.json \
+  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/detail-panels-alpha.z64 --patch local/detail-panels-alpha.bps
 ```
 
-Apply `releases/collector-interface-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `39B0D972`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/detail-panels-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `308B6A7D`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-39B0D972.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-308B6A7D.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -38,7 +38,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/collector-interface-alpha.z64" \
+ROM_PATH="$PWD/local/detail-panels-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -74,61 +74,59 @@ from these generated test copies.
 
 ## Next work
 
-The Collector interface adds 25 guarded strings at 0x1CD470..0x1CD7E0 and six
-heading-reader words at 0x1C83CC. It preserves every earlier entry and layout word.
-The title counts ASCII cells correctly while retaining Japanese centering.
-The %s%d%s offer keeps the signed16 price and original argument order; amount plus
-Pearlton suffix fits sixteen cells for every signed16 value. Yes/Cancel retain
-three/six trailing spaces so original raw strlen lengths 6/12 and popup width stay
-exact. Do not trim those spaces. Party/Stock fit the existing roster extent.
+Nineteen fields in the shared shop/storage detail panels now read HP/EP/ATK/DEF/
+SPD/CPU with English numeric/unavailable-value prefixes. Store is centered by six
+additional guarded words in the reader copy at 0x13E688. Earlier 1,385 UI entries
+and 134 layout words are retained exactly; current cumulative counts are 1,404
+and 140. Source spans and independent module joins confirm the two mappings.
 
-The exact ROM 39B0D972F02496FD8DAF21F8DE11D14C cold-boots from an isolated
-reference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin
-with HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese
-names remain data. Doctor/Recall -> Yes at Call Collector opens the new screen.
-Collector is centered on its plate; the introductory two-line Pearlton message
-fits. Sell/Exit display in the original menu. Sell opens Which bot do you want
-to trade?, then a roster with Party/Stock, all six stat labels, aligned numeric
-fields and Merlin's original values. Selecting the sole active Merlin displays
-If only one bot is active, it can't be traded. A dismisses the guard; B returns
-to the greeting/menu. Exit displays the three-line Come back if you want to
-trade another bot. This confirms 17 new source offsets. The other eight remain
-build/reader-validated: no-active-bot warning, both offer fragments, Yes/Cancel,
-equipped-gear return and both additional-trade prompts. The original roster
-price 113P is visible; no actual offer, trade, equipment return or save occurs.
-The total-power bitmap below the bot portrait remains Japanese and is recorded
-in the image backlog. Normal emulator exit leaves reference/default/runtime
-EEPROMs identical. No savestate, older-ROM state or forced RAM value is used.
+Numeric fields keep two/three visible prefix cells and original %3d/%2d formats.
+The first five values are signed16; CPU is calculated as 1<<(byte code-1), with
+MIPS masking the shift count to five bits. The proof executes all 256 possible
+CPU byte codes and checks unchanged numeric content/prefix geometry. It does not
+claim that arbitrary malformed CPU codes are game-valid or fit the normal panel.
+Both unavailable forms preserve five visible cells. No pointers are relocated.
+
+The exact ROM 308B6A7D8DEF748BEF41F724BC6791AF cold-boots from an isolated
+reference EEPROM. File A retains day2/500G, player name グリアああ and Merlin's
+HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese names
+remain data. Native ship navigation reaches 1F/Store; Yes at Deposit or withdraw
+bots? opens the new Store heading centered on its plate. The right detail panel
+shows HP/EP/ATK/DEF/SPD/CPU with Merlin's unchanged values and aligned numeric
+prefixes. Right selects an empty storage position; all six values show aligned
+three-dash placeholders. Left restores Merlin's original values. B exits the
+panel. No deposit, withdrawal, item/name edit or in-game save is performed.
+All ten storage-module offsets are confirmed by these captures. The nine shared
+shop-module entries remain build/reader-validated, as do unobserved values and
+other gameplay branches. The total-power bitmap under the name remains Japanese
+and is recorded in the image backlog. Normal emulator exit leaves reference,
+default and isolated runtime EEPROMs identical. No savestate, older-ROM state
+or forced RAM value is used.
 
 
-All 179 tests pass in source and clean restoration. Portable proof reproduces the
-preceding ROM/BPS and new independent Flips target; only 25 original allocations
-and six guarded words change. CRC C04924C8 D4A73357 stays exact. See
-local/collector-interface-evidence for source/pointer guards and exact native
-coverage. Successful sale/equipped-gear return and unobserved branches remain QA.
+All 179 tests pass in source and clean restoration. Portable actual-ROM proof
+permits only 19 original allocations and six guarded Store title words, preserves
+all earlier work/CRC, reproduces the preceding ROM/BPS and independently applies
+the new BPS with Flips. Source/pointer/layout guards and exact native coverage are
+under local/detail-panels-evidence. Continue other module/shop notices, credits,
+title/bitmap text, language/context review and full-game QA. Unverified scan
+candidates include debug/false positives and are not a remaining translation count.
 
-Continue other module/shop notices, credits, title/bitmap text and context review.
-The unverified kana discovery queue includes debug text and false positives; it
-is not a remaining translation count. Hardware/GB transfer, newly entered Latin
-name save/reload, language review and full playthrough remain outstanding.
+Keep current detail panels and preceding Collector snapshots/restores. Verify
+source/canonical/manifests/extras before removing the superseded GB operations
+restore after new recovery. Use all ordered 96 MiB parts; stage reproducible ZIP/
+cipher/decrypt/restore in /dev/shm and move a verified restore into persistent
+/workspace/work. Preserve five archived generated patch recipes; their seven raw
+historical copies were already removed, so rerun proof without repeating deletion.
+Nine previews/nine research builds remain losslessly gzipped with recovery ledgers.
+Only independently reproduced superseded canonical ROMs may be cleaned after
+new recovery; original/current/preceding and unmatched variants remain.
 
-Keep current Collector and preceding GB operations snapshots/restores. Verify
-source/canonical/manifests/extras before deleting superseded generated restores.
-Use all ordered 96 MiB parts, not just the first two. Stage reproducible archive/
-decrypt/fresh restore in /dev/shm; move the verified restore into persistent
-/workspace/work and reverify. Five archived recipes reconstruct seven historical
-raw copies already removed; rerun their rebuild proof without repeating deletion.
-Nine previews and nine research ROMs remain losslessly preserved as .z64.gz with
-SHA/size/mode/mtime ledgers. Original/current/preceding ROMs stay raw.
-
-Git uses a promisor partial clone: historical source, patches, metadata and refs
-remain local; older encrypted blob content is fetched from origin on demand.
-Current/preceding backup parts stay checked out. The sanitized collector Git-cache
-ledger records the migration and a real historical lazy-fetch/hash proof. Fresh
-clones should use --filter=blob:none --sparse and the exact patterns in
-backups/README.md. Do not disable sparse checkout on a limited disk unless the
-full historical ciphertext download is intended. Credentials/passphrase are
-excluded from Git and recovery archives.
+Git uses promisor partial-clone storage plus non-cone sparse checkout. Source,
+patches, refs, private assets and current/preceding backup parts stay persistent.
+Historical ciphertext is canonical on GitHub and may be fetched on demand. Follow
+the filtered clone and bounded historical Git RAM cache instructions below and
+in backups/README.md; credentials/passphrase are excluded from recovery payload.
 
 The workspace's automatic comparison against its original base eagerly fetches
 historical backup blobs even when Git attributes disable text diffs. A bounded

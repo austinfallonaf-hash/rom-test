@@ -125,7 +125,7 @@ class BookUiLayoutTests(unittest.TestCase):
         for start in TITLE_COPY_STARTS.values():
             for n in range(17):
                 self.assertEqual(self.title(b'X'*n,True,start),160-6*n)
-            for text in ['スターコレクション','ＧＢコンバート','キャラセレクト','かいしゅうや']:
+            for text in ['スターコレクション','ＧＢコンバート','キャラセレクト','かいしゅうや','そうこ']:
                 raw=text.encode('shift_jis')
                 self.assertEqual(self.title(raw,True,start),self.title(raw,False,start))
 

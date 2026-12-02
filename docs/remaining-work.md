@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,385 UI entries, 299 choices and 12 bitmap captions in four
-resources. This batch adds 25 Collector interface entries and six guarded title words.
+Separate catalogs cover 1,404 UI entries, 299 choices and 12 bitmap captions in four
+resources. This batch adds 19 shared shop/storage detail fields and six Store title words.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -24,12 +24,16 @@ Existing saved names remain data.
 - **Title menu:** Japanese mode/audio captions were observed during boot; classify
   their storage and add them to the broader UI/image inventory.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include the simulator/Collector total-power headings and the opening book
+  examples include total-power headings in several detail panels and the opening book
   cover. Only 12 captions across four bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+The shared shop/storage detail fields need review beyond exact offsets listed in
+local/detail-panels-evidence/coverage.json. Native coverage is distinct from the
+source/reader proof; unobserved values and empty/member branches remain QA.
 
 The Collector trade branches need review beyond the exact offsets recorded in
 local/collector-interface-evidence/coverage.json. Successful sales, equipment

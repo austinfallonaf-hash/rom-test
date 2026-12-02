@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "collector-interface-alpha",
+  "milestone": "detail-panels-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,20 +9,20 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/collector-interface-alpha-manifest.json",
-  "release_patch": "releases/collector-interface-alpha.bps",
-  "playable_rom": "local/collector-interface-alpha.z64",
+  "release_manifest": "releases/detail-panels-alpha-manifest.json",
+  "release_patch": "releases/detail-panels-alpha.bps",
+  "playable_rom": "local/detail-panels-alpha.z64",
   "catalogs": {
-    "menu": "translation/collector-interface-menu.json",
+    "menu": "translation/detail-panels-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
-    "layout": "translation/collector-interface-layout.json",
+    "layout": "translation/detail-panels-layout.json",
     "graphics": "translation/parts-graphics.json",
     "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1385,
+    "ui_strings": 1404,
     "native_choice_blocks": 299,
     "graphic_captions": 12,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "39B0D972",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-39B0D972.eep",
+    "rom_md5_prefix": "308B6A7D",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-308B6A7D.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.parts.json",
+  "latest_encrypted_backup": "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.json",
   "automated_tests": 179,
-  "next_task": "Trace remaining shop/module notices, credits and title/bitmap text; review unverified discovery queue, not a remaining-count estimate. Current cumulative menu collector-interface-menu has 1385 entries; collector-interface-layout has 134 guarded words (previous 128 plus six at copied title reader 0x1C83CC). Collector strings 0x1CD470..1CD7E0 use delta 0x7FEF8D90; unchanged %s%d%s combines signed16 price with newline prefix and Pearlton suffix. Yes/Cancel trailing spaces preserve original raw strlen 6/12 for popup geometry. Keep all 1,360 prior UI, 4,049 native drafts, 299 choices,graphics/Latin data and 184 Book allocations/final 64 FF. Distinguish observed offsets from build-only text. Successful collector transaction/equipped-gear return, real GB transfer/error recovery, hardware, newly entered Latin-name persistence, language editing and full playthrough remain. Cold-boot exact ROM with isolated EEPROMs; no old states. Keep current Collector and preceding GB operations backups/restores. Older Git ciphertext uses on-demand verified remote blobs; all source/history/refs stay local. Fresh clones should use --filter=blob:none --sparse and documented non-cone patterns to avoid a full historical ciphertext checkout. Use /dev/shm for reproducible ZIP/cipher/decrypted/restore staging, verify then relocate completed restore into persistent /workspace/work. Read every ordered 96MiB part, not just 001/002. Verify source/canonical/manifests/extras before old restore cleanup. Preserve all historical generated patch recipes and gzip research builds. Seven earlier raw copies were already cleaned; rerun rebuild proof only. A superseded canonical ROM may be removed only after independent original+committed BPS reproduction and new recovery proof. Workspace viewer eagerly prefetches historical ciphertext even with -diff. Preserve/recreate the Git RAM alternate documented in workspace_git_storage; it contains only verified remote ciphertext cache. If tmpfs resets, recreate its directory before Git access and relocate validated historical-only cache packs as needed before a build. Source/refs/private assets stay persistent.",
+  "next_task": "Trace other module/shop notices, credits and title/bitmap text; review the unverified discovery queue without treating it as a remaining count. Current cumulative detail-panels-menu has 1404 entries; detail-panels-layout has 140 words (previous 134 plus six Store heading words at 0x13E688). Shared shop detail data 0x119780..1197E0 uses delta 0x7FFA5140; storage 0x1414A8..141510 uses delta 0x7FF82D20. Nineteen fields cover Store, HP/EP/ATK/DEF/SPD/CPU and numeric/unavailable forms. First five numeric stats are signed16; CPU is unchanged 1<<(unsigned-byte code-1), with MIPS shift count masked to five bits. Preserve two/three numeric prefix cells and existing decimal specifiers. Store heading is copied by 0x13E3CC and centered by 0x13E688. Keep all 1,385 prior UI, 4,049 drafts, 299 choices, 134 earlier layout words,graphics/Latin and 184 Book allocations/final 64 FF. Distinguish exact observed offsets from build-only text; broader context/language/full-game/hardware QA remains. Cold-boot exact ROM with isolated EEPROMs, no old states. Keep current detail-panel and preceding Collector backups/restores. Preserve five historical patch recipes; seven old raw copies were already removed, rerun proof only. Nine previews/nine research builds stay losslessly gzipped; do not discard unmatched variants. Use all ordered 96MiB parts. Verify source/canonical/manifests/extras before removing superseded restore/canonical ROM. Stage reproducible ZIP/cipher/decrypt/restore in /dev/shm, then move verified fresh restore into persistent /workspace/work. Git promisor/sparse storage retains current/preceding parts; a bounded historical Git RAM alternate handles the workspace viewer eager-prefetch limitation. If tmpfs is reset recreate the cache directory before Git access; refer to workspace_git_storage and backups/README.md. Source/refs/private assets stay persistent; passphrase/credentials are excluded.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/collector-interface-alpha",
+  "checkpoint_ref": "refs/tags/detail-panels-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "39B0D972",
+    "rom_md5_prefix": "308B6A7D",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -68,11 +68,12 @@
     "historical_minigame_hud": "The exact ROM 1C2F9715A9E097BBE6EA4919A73AE2A9 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, the existing player name\nグリアああ and Merlin with HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm\nand Fire v1. Existing saved Japanese names remain unchanged data. Bot list and\nstatus panels are observed. Attempts to enter the task column return to the\nprofile or leave the bot list displayed; training is not started. No new pause,\nquota, dash, count or timer label is observed. All 22 new offsets remain\nbuild/layout-validated; six-module gameplay coverage is not claimed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, training charge, assignment, item/name change or\nGB transfer is used. Native evidence uses the established Glide64mk2 setup.\nLanguage/context review, new Latin-name persistence, full playthrough and\nhardware checks remain outstanding.\n",
     "historical_gb_link_panels": "Exact ROM C0207496253F6FDC71898ADDA0376696 cold-boots from an isolated reference\nEEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original\nHP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Existing Japanese\nsaved names remain data. Ship navigation reaches 2F/GB Link; Yes opens the native\nGB Link screen. Its operation/information footer remains Japanese and is pending\ntranslation. A subsequent A attempt displays the new three-line missing-Pak text:\nInsert a / Transfer Pak in / the controller. It fits and is readable without\nclipping. Cards 1 and 2 have identical translated rows; their exact physical source\ncopy is not resolved here. The visible English text is confirmed, with no per-\noffset claim for either copy and no claim that both ran. Other error text and\nin-access removal/retry/save branches remain build/reader-validated.\nNormal exit leaves reference/default/runtime EEPROMs identical. No real Transfer\nPak or cartridge is attached; no transfer, in-game save, savestate, earlier-ROM\nstate, item/name change or forced error injection is used. The native check uses\nGlide64mk2. Hardware compatibility/recovery, newly entered Latin-name persistence,\nlanguage/context review and full-game playthrough remain outstanding.\n",
     "historical_gb_operations": "Exact ROM D964136471F5B6F015A715DB5CB4A392 cold-boots from an isolated reference\nEEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original\nHP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Saved Japanese\nnames remain unchanged data. Native navigation reaches 2F/GB Link. Yes displays\nthe new N64/GB swap guide; Down selects the File A/B stored-bot guide; another\nDown after returning selects the food guide. All thirteen guide rows fit and\nretain their colored highlights. Both swap pages explicitly say Swapping will\nsave your game. A on the File A/B option displays File B is / not present.\nThose two new status rows are observed. Fifteen exact new offsets are confirmed.\nThe three upper menu labels were not visible in this check and remain build-only.\nA on the food option displays the missing-Transfer-Pak prompt. Its identical\nplain/colored copies prevent a new per-offset claim, so it is regression-only.\nNormal exit leaves reference/default/runtime EEPROMs identical. No physical\nTransfer Pak/cartridge, successful swap/food creation, in-game save, savestate,\nearlier-ROM state, item/name change or forced error injection is used. File B\nwas already absent. Other 45 new entries remain build/reader-validated. Native\nchecking uses Glide64mk2. Real transfers/saves/recovery, new Latin-name persistence,\ncontext review, hardware and full playthrough remain outstanding.\n",
-    "collector_interface": "The exact ROM 39B0D972F02496FD8DAF21F8DE11D14C cold-boots from an isolated\nreference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin\nwith HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese\nnames remain data. Doctor/Recall -> Yes at Call Collector opens the new screen.\nCollector is centered on its plate; the introductory two-line Pearlton message\nfits. Sell/Exit display in the original menu. Sell opens Which bot do you want\nto trade?, then a roster with Party/Stock, all six stat labels, aligned numeric\nfields and Merlin's original values. Selecting the sole active Merlin displays\nIf only one bot is active, it can't be traded. A dismisses the guard; B returns\nto the greeting/menu. Exit displays the three-line Come back if you want to\ntrade another bot. This confirms 17 new source offsets. The other eight remain\nbuild/reader-validated: no-active-bot warning, both offer fragments, Yes/Cancel,\nequipped-gear return and both additional-trade prompts. The original roster\nprice 113P is visible; no actual offer, trade, equipment return or save occurs.\nThe total-power bitmap below the bot portrait remains Japanese and is recorded\nin the image backlog. Normal emulator exit leaves reference/default/runtime\nEEPROMs identical. No savestate, older-ROM state or forced RAM value is used.\n"
+    "historical_collector_interface": "The exact ROM 39B0D972F02496FD8DAF21F8DE11D14C cold-boots from an isolated\nreference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin\nwith HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese\nnames remain data. Doctor/Recall -> Yes at Call Collector opens the new screen.\nCollector is centered on its plate; the introductory two-line Pearlton message\nfits. Sell/Exit display in the original menu. Sell opens Which bot do you want\nto trade?, then a roster with Party/Stock, all six stat labels, aligned numeric\nfields and Merlin's original values. Selecting the sole active Merlin displays\nIf only one bot is active, it can't be traded. A dismisses the guard; B returns\nto the greeting/menu. Exit displays the three-line Come back if you want to\ntrade another bot. This confirms 17 new source offsets. The other eight remain\nbuild/reader-validated: no-active-bot warning, both offer fragments, Yes/Cancel,\nequipped-gear return and both additional-trade prompts. The original roster\nprice 113P is visible; no actual offer, trade, equipment return or save occurs.\nThe total-power bitmap below the bot portrait remains Japanese and is recorded\nin the image backlog. Normal emulator exit leaves reference/default/runtime\nEEPROMs identical. No savestate, older-ROM state or forced RAM value is used.\n",
+    "detail_panels": "The exact ROM 308B6A7D8DEF748BEF41F724BC6791AF cold-boots from an isolated\nreference EEPROM. File A retains day2/500G, player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese names\nremain data. Native ship navigation reaches 1F/Store; Yes at Deposit or withdraw\nbots? opens the new Store heading centered on its plate. The right detail panel\nshows HP/EP/ATK/DEF/SPD/CPU with Merlin's unchanged values and aligned numeric\nprefixes. Right selects an empty storage position; all six values show aligned\nthree-dash placeholders. Left restores Merlin's original values. B exits the\npanel. No deposit, withdrawal, item/name edit or in-game save is performed.\nAll ten storage-module offsets are confirmed by these captures. The nine shared\nshop-module entries remain build/reader-validated, as do unobserved values and\nother gameplay branches. The total-power bitmap under the name remains Japanese\nand is recorded in the image backlog. Normal emulator exit leaves reference,\ndefault and isolated runtime EEPROMs identical. No savestate, older-ROM state\nor forced RAM value is used.\n"
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1726,
+  "backup_payload_files_verified": 1764,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -81,8 +82,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-gb-operations-alpha-*",
-      "/backups/robopon64-collector-interface-alpha-*"
+      "/backups/robopon64-collector-interface-alpha-*",
+      "/backups/robopon64-detail-panels-alpha-*"
     ],
     "older_backups": "Historical source/patches/refs remain local; older ciphertext blobs are fetched from canonical GitHub on demand through Git promisor partial-clone storage. Current/preceding parts stay present. Update sparse patterns before staging new parts."
   },
