@@ -44,6 +44,42 @@ class PatchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build(self.rom, [self.entry, self.entry])
 
+    def padded_field(self, padding=b'\0'*9):
+        rom = bytes(self.offset) + self.source.encode('shift_jis') + b'\0' + padding + b'TAIL'
+        return rom, dict(self.entry, allocation_bytes=16, translation='Full English')
+
+    def test_explicit_field_uses_only_verified_zero_padding(self):
+        rom, entry = self.padded_field()
+        with patch('tools.build_patch.EXPECTED_SHA256', hashlib.sha256(rom).hexdigest()):
+            result, _ = build(rom, [entry])
+        self.assertEqual(result[:self.offset], rom[:self.offset])
+        self.assertEqual(result[self.offset:], b'Full English\0\0\0\0TAIL')
+
+    def test_explicit_field_rejects_nonzero_padding_and_truncation(self):
+        for padding in [b'\0'*8+b'X', b'\0'*2]:
+            rom, entry = self.padded_field(padding)
+            with self.subTest(padding=padding), patch('tools.build_patch.EXPECTED_SHA256', hashlib.sha256(rom).hexdigest()):
+                with self.assertRaisesRegex(ValueError, 'Original bytes'):
+                    build(rom, [entry])
+
+    def test_explicit_field_rejects_invalid_budget_and_full_span_overlap(self):
+        rom, entry = self.padded_field()
+        with patch('tools.build_patch.EXPECTED_SHA256', hashlib.sha256(rom).hexdigest()):
+            for size in [True, '16', 6, -1, 65536]:
+                with self.subTest(size=size), self.assertRaises(ValueError):
+                    build(rom, [dict(entry, allocation_bytes=size)])
+            second = dict(offset=hex(self.offset+12), source='', translation='X', allocation_bytes=2)
+            with self.assertRaisesRegex(ValueError, 'Overlapping'):
+                build(rom, [entry, second])
+
+    def test_explicit_field_padding_participates_in_layout_overlap_checks(self):
+        from tools.build_story import build_story
+        rom, entry = self.padded_field()
+        layout = [dict(offset=hex(self.offset+12), source_hex='00000000', target_hex='00000001')]
+        with patch('tools.build_patch.EXPECTED_SHA256', hashlib.sha256(rom).hexdigest()), patch('tools.build_story.records', return_value=[]):
+            with self.assertRaisesRegex(ValueError, 'overlaps'):
+                build_story(rom, [entry], [], layout=layout)
+
     def test_long_decimal_timer_keeps_observed_field_widths(self):
         timer = dict(source='タイム%2ld:%02ld', translation='Time%2ld:%02ld',
                      format_cells=[2, 2], max_cells=9)

@@ -1,4 +1,8 @@
-"""Required, guarded readers for ship facility captions and Bot Book UI."""
+"""Required, guarded readers for facility captions, UI titles and credit cards."""
+
+from tools.credits_layout import (BASE as CREDITS_BASE, CARDS as CREDIT_CARDS,
+                                  STRIDE as CREDIT_STRIDE, WORDS as CREDIT_WORDS,
+                                  field_size as credit_field_size)
 
 FACILITY_CAPTIONS = (0xFB78E, 0xFB7BE, 0xFB7EE, 0xFB81E, 0xFB84E, 0xFB87E, 0xFB8AE, 0xFB8DE)
 
@@ -43,6 +47,7 @@ def required_words():
     words.update(TITLE_WORDS)
     for group in TITLE_COPY_WORDS.values():
         words.update(group)
+    words.update(CREDIT_WORDS)
     return words
 
 
@@ -56,6 +61,12 @@ def require_layout(menu, layout):
     for title, group in TITLE_COPY_WORDS.items():
         if title in menu:
             needed.update(group)
+    for offset, entry in menu.items():
+        if CREDITS_BASE <= offset < CREDITS_BASE+CREDIT_CARDS*CREDIT_STRIDE:
+            size = credit_field_size(offset)
+            if size is None or entry.get('allocation_bytes') != size:
+                raise ValueError('Credit text requires its exact fixed-field allocation')
+            needed.update(CREDIT_WORDS)
     if 0x10DA7C in menu:
         needed.update(HEIGHT_WEIGHT[::2])
     if 0x10DA8C in menu:

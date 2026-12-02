@@ -77,6 +77,15 @@ def validate_text(entry):
             raise ValueError(f'English page exceeds {max_lines} lines')
 
 
+def allocation_size(entry):
+    """Use explicit, zero-padded fixed fields only when the catalog names them."""
+    minimum = len(entry['source'].encode('shift_jis')) + 1
+    size = entry.get('allocation_bytes', minimum)
+    if type(size) is not int or not minimum <= size <= 65535:
+        raise ValueError('Invalid UI allocation byte budget')
+    return size
+
+
 def build(original, entries, *, update_checksum=False):
     if hashlib.sha256(original).hexdigest() != EXPECTED_SHA256:
         raise ValueError('ROM SHA-256 differs from the supplied Japanese original')
@@ -86,7 +95,7 @@ def build(original, entries, *, update_checksum=False):
     for entry in entries:
         validate_text(entry)
         offset = int(entry['offset'], 0)
-        source = entry['source'].encode('shift_jis') + b'\0'
+        source = (entry['source'].encode('shift_jis') + b'\0').ljust(allocation_size(entry), b'\0')
         target = entry['translation'].encode('ascii') + b'\0'
         end = offset + len(source)
         if offset < 0x1000:

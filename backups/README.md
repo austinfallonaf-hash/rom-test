@@ -1,19 +1,19 @@
 # Project backup
 
-Latest snapshot: **Detail panels alpha**. Adds 19 shared shop/storage detail
-fields and six guarded Store title-centering words. Coverage: 4,049 drafts,
-1,404 UI entries, 299 choices and twelve captions. All 179 tests pass.
-See docs/detail-panels-alpha.md for native coverage and limits.
+Latest snapshot: **Credits alpha**. Adds 22 credit roles and 61 names/groups,
+with guarded fixed fields and fifty ASCII/Japanese width words. Coverage: 4,049
+drafts, 1,487 UI entries, 299 choices and twelve captions. All 187 tests pass.
+See docs/credits-alpha.md for native coverage, name provenance and limits.
 
 The encrypted archive is split into ordered parts so each is below GitHub's file
-limit. `robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.json` records the
+limit. `robopon64-credits-alpha-B29C7F33.zip.gpg.parts.json` records the
 ordered filenames, byte counts and hashes, plus the whole ciphertext identity.
 The parts together contain the original/current ROMs, emulator, source catalogs,
 tools/tests/docs/patches, historical/current runtime evidence, screenshot/input
 dependencies and native saves. The exact-ROM emulator profile is included.
 
-The archive contains **1,764 payload files**, verified by size and SHA-256. The
-source suite passes all 179 tests, including after clean restoration.
+The archive contains **1,799 payload files**, verified by size and SHA-256. The
+source suite passes all 187 tests, including after clean restoration.
 
 The archive uses AES-256 and the existing recovery passphrase supplied in the project conversation. The passphrase, Git credentials, repository metadata, raw conversation PDF and duplicate historical ROM builds are excluded. Earlier ROMs can be rebuilt from the original and their included cumulative patches.
 
@@ -32,8 +32,8 @@ git sparse-checkout set --no-cone --stdin <<'PATTERNS'
 /*
 !/backups/*
 /backups/README.md
-/backups/robopon64-collector-interface-alpha-*
 /backups/robopon64-detail-panels-alpha-*
+/backups/robopon64-credits-alpha-*
 PATTERNS
 ```
 
@@ -53,11 +53,11 @@ Download every numbered part listed in the JSON index, the index itself and all
 three checksum files from this directory. Keep their filenames intact. Verify and join in order:
 
 ```sh
-sha256sum -c robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.sha256
-cat robopon64-detail-panels-alpha-308B6A7D.zip.gpg.part[0-9][0-9][0-9] > robopon64-detail-panels-alpha-308B6A7D.zip.gpg
-sha256sum -c robopon64-detail-panels-alpha-308B6A7D.zip.gpg.sha256
-gpg --output robopon64-detail-panels-alpha-308B6A7D.zip --decrypt robopon64-detail-panels-alpha-308B6A7D.zip.gpg
-sha256sum -c robopon64-detail-panels-alpha-308B6A7D.zip.sha256
+sha256sum -c robopon64-credits-alpha-B29C7F33.zip.gpg.parts.sha256
+cat robopon64-credits-alpha-B29C7F33.zip.gpg.part[0-9][0-9][0-9] > robopon64-credits-alpha-B29C7F33.zip.gpg
+sha256sum -c robopon64-credits-alpha-B29C7F33.zip.gpg.sha256
+gpg --output robopon64-credits-alpha-B29C7F33.zip --decrypt robopon64-credits-alpha-B29C7F33.zip.gpg
+sha256sum -c robopon64-credits-alpha-B29C7F33.zip.sha256
 ```
 
 Use a new staging directory to avoid overwriting an earlier decrypted copy.
@@ -67,8 +67,8 @@ contains only ciphertext; it is not independently decryptable.
 Enter the existing passphrase when prompted. From the latest source checkout, verify and restore into a new directory:
 
 ```sh
-python tools/verify_backup.py /path/to/robopon64-detail-panels-alpha-308B6A7D.zip
-python -m tools.restore_backup /path/to/robopon64-detail-panels-alpha-308B6A7D.zip /path/to/new-directory
+python tools/verify_backup.py /path/to/robopon64-credits-alpha-B29C7F33.zip
+python -m tools.restore_backup /path/to/robopon64-credits-alpha-B29C7F33.zip /path/to/new-directory
 ```
 
 Follow the restored `rom-test/RESTORE.md` and `RESUME.md`. `BACKUP_MANIFEST.json` records each payload's size and SHA-256. The restore tool preserves executable modes and the emulator library symlink, and refuses an existing destination.
@@ -80,7 +80,7 @@ canonical copies; preserve unmatched files. A superseded decrypted staging
 ZIP can be removed after its hash matches the recorded checksum. This retention
 step prevents repeated recovery tests from filling the cloud workspace.
 
-The default native EEPROM remains the verified day-2 file A with 500G, the entered player name and Merlin. It uses the current ROM's `308B6A7D` filename. Separate runtime checkpoints under `local/interface-copies-evidence/`, `local/inventory-overlays-evidence/`, `local/name-entry-evidence/`, `local/inventory-notices-evidence/`, `local/training-results-evidence/`, `local/ship-actions-evidence/`, `local/recall-rename-evidence/`, `local/evolution-interface-evidence/`, `local/parts-graphics-evidence/`, `local/save-file-graphics-evidence/`, `local/status-graphics-evidence/`, `local/facility-captions-evidence/`, `local/book-interface-evidence/`, `local/late-dialogue-evidence/`, `local/bot-book-evidence/`, `local/equipment-labels-evidence/`, `local/chore-dialogue-evidence/`, `local/minigame-guide-evidence/`, `local/bot-reactions-evidence/`, `local/bot-interaction-evidence/`, `local/bot-food-evidence/`, `local/roster-names-evidence/`, `local/sunny-blue-variants-evidence/`, `local/sunny-blue-finale-evidence/`, `local/sunny-blue-rematches-evidence/`, `local/land-blue-variants-evidence/`, `local/land-blue-story-evidence/`, `local/gold-blue-variants-evidence/`, `local/gold-blue-story-evidence/`, `local/roulette-variants-evidence/`, `local/roulette-story-evidence/`, `local/water-blue-story-evidence/`, `local/fire-blue-variants-evidence/`, `local/fire-blue-story-evidence/`, `local/battler-dome-evidence/`, `local/moon-blue-story-evidence/`, `local/blue-pass-evidence/`, `local/interface-headings-evidence/`, `local/battle-moves-evidence/`, `local/battle-hud-evidence/` and `local/simulator-evidence/` are test copies, identified by their notes; keep the immutable reference EEPROM intact.
+The default native EEPROM remains the verified day-2 file A with 500G, the entered player name and Merlin. It uses the current ROM's `B29C7F33` filename. Separate runtime checkpoints under `local/interface-copies-evidence/`, `local/inventory-overlays-evidence/`, `local/name-entry-evidence/`, `local/inventory-notices-evidence/`, `local/training-results-evidence/`, `local/ship-actions-evidence/`, `local/recall-rename-evidence/`, `local/evolution-interface-evidence/`, `local/parts-graphics-evidence/`, `local/save-file-graphics-evidence/`, `local/status-graphics-evidence/`, `local/facility-captions-evidence/`, `local/book-interface-evidence/`, `local/late-dialogue-evidence/`, `local/bot-book-evidence/`, `local/equipment-labels-evidence/`, `local/chore-dialogue-evidence/`, `local/minigame-guide-evidence/`, `local/bot-reactions-evidence/`, `local/bot-interaction-evidence/`, `local/bot-food-evidence/`, `local/roster-names-evidence/`, `local/sunny-blue-variants-evidence/`, `local/sunny-blue-finale-evidence/`, `local/sunny-blue-rematches-evidence/`, `local/land-blue-variants-evidence/`, `local/land-blue-story-evidence/`, `local/gold-blue-variants-evidence/`, `local/gold-blue-story-evidence/`, `local/roulette-variants-evidence/`, `local/roulette-story-evidence/`, `local/water-blue-story-evidence/`, `local/fire-blue-variants-evidence/`, `local/fire-blue-story-evidence/`, `local/battler-dome-evidence/`, `local/moon-blue-story-evidence/`, `local/blue-pass-evidence/`, `local/interface-headings-evidence/`, `local/battle-moves-evidence/`, `local/battle-hud-evidence/` and `local/simulator-evidence/` are test copies, identified by their notes; keep the immutable reference EEPROM intact.
 
 The earlier shop snapshot `robopon64-progress-2026-11-05_135201-PST.zip.gpg` and bed/save snapshot `robopon64-progress-2026-11-05_012741-PST.zip.gpg` remain historical backups. They do not contain the reconstructed simulator milestone. Historical emulator states belong only to their exact ROMs.
 
@@ -226,5 +226,9 @@ Inactive incomplete fetch packs contain no committed objects and may be removed
 after checking no process holds them. The encrypted recovery ZIP excludes Git
 metadata; restored private assets do not depend on this cache.
 
-The preceding Collector snapshot `robopon64-collector-interface-alpha-39B0D972.zip.gpg.parts.json`
-retains 1,726 payload files, three local ciphertext parts and verified restoration.
+The older Collector snapshot `robopon64-collector-interface-alpha-39B0D972.zip.gpg.parts.json`
+retains its 1,726-file manifest and ciphertext on canonical GitHub; generated
+restoration cleanup follows new recovery/source/canonical/extras verification.
+
+The preceding detail-panel snapshot `robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.json`
+retains 1,764 payload files, three local ciphertext parts and verified restoration.

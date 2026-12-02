@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `detail-panels-alpha.bps`: current cumulative partial draft, adding 19 shared
+- `credits-alpha.bps`: current cumulative partial draft, adding 22 ending-credit
+  roles and 61 names/groups with fifty guarded width words; 4,049 drafts, 1,487 UI
+  entries, 299 choices and twelve captions. See docs/credits-alpha.md.
+
+- `detail-panels-alpha.bps`: earlier cumulative partial draft, adding 19 shared
   shop/storage detail fields and six Store centering words; 4,049 drafts, 1,404 UI
   entries, 299 choices and twelve captions. See docs/detail-panels-alpha.md.
 

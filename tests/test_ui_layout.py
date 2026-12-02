@@ -24,10 +24,13 @@ def execute(code, start, regs, memory, calls=None):
             elif fn == 6: regs[rd] = t >> (v & 31)
             elif fn == 33: regs[rd] = v+t
             elif fn == 35: regs[rd] = v-t
+            elif fn == 43: regs[rd] = int(v < t)
             else: raise AssertionError(hex(ins))
         elif op == 9: regs[rt] = v+signed
         elif op == 11: regs[rt] = int(v < (signed & 0xffffffff))
+        elif op == 15: regs[rt] = imm << 16
         elif op == 35: regs[rt] = int.from_bytes(bytes(memory.get(addr+i, 0) for i in range(4)), 'big')
+        elif op == 33: regs[rt] = int.from_bytes(bytes(memory.get(addr+i, 0) for i in range(2)), 'big', signed=True)
         elif op == 36: regs[rt] = memory.get(addr, 0)
         elif op == 41:
             for i, value in enumerate((t & 65535).to_bytes(2, 'big')): memory[addr+i] = value
@@ -88,6 +91,7 @@ class BookUiLayoutTests(unittest.TestCase):
     def test_exact_layout_required_for_each_ui_path(self):
         layout=[{'offset':hex(p),'source_hex':a,'target_hex':b} for p,(a,b) in required_words().items()]
         menu=[{'offset':hex(p)} for p in [0xfb84e,0x10d9f8,0x10da7c,0x10da8c,*TITLE_COPY_STARTS]]
+        menu.append({'offset':'0x1b3d82','allocation_bytes':40})
         require_layout(menu,layout)
         for omitted in range(len(layout)):
             with self.assertRaisesRegex(ValueError,'exact caption'):require_layout(menu,layout[:omitted]+layout[omitted+1:])

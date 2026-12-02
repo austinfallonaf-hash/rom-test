@@ -4,7 +4,7 @@ import json
 import struct
 from pathlib import Path
 from tools.bps import make_patch
-from tools.build_patch import build
+from tools.build_patch import allocation_size, build
 from tools.story_text import POOL, records
 from tools.dialogue import encode as encode_dialogue
 from tools.fixed_grid import encode as encode_fixed_grid
@@ -25,7 +25,7 @@ def build_story(original, menu, story, choices=(), layout=(), *, update_checksum
     if validate_moves:
         validate_move_names(original, menu, include_equipment=True)
     output = bytearray(menu_rom)
-    spans = [(int(r['offset'], 0), int(r['offset'], 0)+len(r['source'].encode('shift_jis'))+1) for r in menu]
+    spans = [(int(r['offset'], 0), int(r['offset'], 0)+allocation_size(r)) for r in menu]
     seen, allocations, relocated = set(), {}, []
     if any(entry.get('kind') == 'book_line' for entry in story):
         require_book_layout(layout)
