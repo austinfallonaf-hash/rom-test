@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "1C2F9715A9E097BBE6EA4919A73AE2A9",
+  "audited_current_rom_md5": "C0207496253F6FDC71898ADDA0376696",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -132,7 +132,7 @@
   "novel_ui_scan": {
     "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
     "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
-    "candidate_count": 206,
+    "candidate_count": 176,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -1107,186 +1107,6 @@
         "status": "unverified_candidate"
       },
       {
-        "offset": "0x002095F2",
-        "byte_length": 32,
-        "source": "　　　アクセスちゅうです　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209622",
-        "byte_length": 32,
-        "source": "　　ゲームボーイカートリッジを　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209652",
-        "byte_length": 32,
-        "source": "　　　ぬかないでください　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209714",
-        "byte_length": 32,
-        "source": "　　　コントローラに　　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209774",
-        "byte_length": 32,
-        "source": "　　　さしこんでください　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209836",
-        "byte_length": 32,
-        "source": "　　　　　コントローラに　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209896",
-        "byte_length": 32,
-        "source": "　　　　さしこんでください　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209958",
-        "byte_length": 32,
-        "source": "　　６４ＧＢパックがただしく　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209988",
-        "byte_length": 32,
-        "source": "　　せつぞくされていません。　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209A7A",
-        "byte_length": 32,
-        "source": "　　ゲームボーイカートリッジの　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209AAA",
-        "byte_length": 32,
-        "source": "　　コネクタぶがいじょうです　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209BCC",
-        "byte_length": 32,
-        "source": "　　「ロボットポンコッツ」を　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209BFC",
-        "byte_length": 32,
-        "source": "　　さしこんでください　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209CBE",
-        "byte_length": 32,
-        "source": "　　「ロボットポンコッツ」が　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209D1E",
-        "byte_length": 32,
-        "source": "　　　　さしこまれてません　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209DE0",
-        "byte_length": 32,
-        "source": "　アクセスちゅうにゲームボーイ　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209E10",
-        "byte_length": 32,
-        "source": "　カートリッジがぬかれました　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209E40",
-        "byte_length": 32,
-        "source": "　もう１どカートリッジを　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209E70",
-        "byte_length": 32,
-        "source": "　さしこんでください　　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209F02",
-        "byte_length": 32,
-        "source": "　アクセスちゅうにゲームボーイ　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209F32",
-        "byte_length": 32,
-        "source": "　カートリッジが　　　　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209F62",
-        "byte_length": 32,
-        "source": "　ぬきさしされました　　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00209F92",
-        "byte_length": 32,
-        "source": "　もう１どアクセスしなおします　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A024",
-        "byte_length": 32,
-        "source": "　　　コントローラまたは　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A054",
-        "byte_length": 32,
-        "source": "　　６４ＧＢパックがとちゅうで　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A084",
-        "byte_length": 32,
-        "source": "　ぬかれたかのうせいがあります　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A0B4",
-        "byte_length": 32,
-        "source": "　もう１どアクセスしなおします　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A146",
-        "byte_length": 32,
-        "source": "　ちがう「ロボットポンコッツ」　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A176",
-        "byte_length": 32,
-        "source": "　がさされています　　　　　　　",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x0020A268",
-        "byte_length": 32,
-        "source": "　セーブデータが　ありません！　",
-        "status": "unverified_candidate"
-      },
-      {
         "offset": "0x0020B3C8",
         "byte_length": 32,
         "source": "　いれかえることが　できます　　",
@@ -1372,5 +1192,7 @@
       }
     ]
   },
-  "completed_minigame_hud_entries": 22
+  "completed_minigame_hud_entries": 22,
+  "completed_gb_error_rows": 34,
+  "completed_gb_error_panels": 12
 }

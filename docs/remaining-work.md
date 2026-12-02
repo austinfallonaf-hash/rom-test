@@ -5,15 +5,16 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,266 UI entries, 299 choice blocks and 12 bitmap captions
-in four resources. The latest batch adds 22 pause/counter/time labels in six
-minigame modules. The 80-cell Latin keyboard and both Guria/Palm default pairs
+Separate catalogs cover 1,300 UI entries, 299 choice blocks and 12 bitmap captions
+in four resources. The latest batch adds 34 fixed-width rows in 12 Game Boy Link
+status/error cards. The 80-cell Latin keyboard and both Guria/Palm default pairs
 remain. Existing saved names remain data.
 
 ## Translation and discovery backlog
 
 - **Other UI:** a broader kana scan uncovered the battle-cry bank, now translated.
-  Additional unverified candidates include GB/Transfer Pak errors,
+  The main GB status/error bank is now translated; other GB operation/information
+  tables remain. Additional unverified candidates include
   collector/shop notices and credits. The six minigame pause/counter/time banks
   are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
   positives. Readers, boundaries and layout need tracing before translation.
@@ -34,7 +35,10 @@ to be tested. The File A Guria default and core reset path are build-validated;
 the File B Palm default was observed on the preceding Latin checkpoint; this
 build preserves those bytes.
 
-The 22 new minigame entries need native review except for exact offsets observed
+The 34 new GB rows need native review except for offsets recorded as observed
+in this release's evidence. Real hardware/transfer/error recovery remains untested.
+
+The 22 earlier minigame entries need native review except for exact offsets observed
 in this release's evidence.
 
 The 165 battle cries need native speaker/context review unless explicitly listed

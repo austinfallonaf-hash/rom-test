@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **minigame-hud-alpha**: 4,049 native records, 1,266 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/minigame-hud-alpha.md` for precise runtime coverage.
+Current milestone: **gb-link-panels-alpha**: 4,049 native records, 1,300 UI strings, 299 native choice blocks, plus twelve bitmap captions. This is a partial English draft. See `docs/gb-link-panels-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -19,18 +19,18 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 
 ```sh
 python -m tools.build_story local/original.z64 \
-  --menu translation/minigame-hud-menu.json --story translation/late-dialogue-text.json \
+  --menu translation/gb-link-panels-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/interface-copies-layout.json \
-  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/minigame-hud-alpha.z64 --patch local/minigame-hud-alpha.bps
+  --graphics translation/parts-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/gb-link-panels-alpha.z64 --patch local/gb-link-panels-alpha.bps
 ```
 
-Apply `releases/minigame-hud-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `1C2F9715`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/gb-link-panels-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `C0207496`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-1C2F9715.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-C0207496.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -38,7 +38,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/minigame-hud-alpha.z64" \
+ROM_PATH="$PWD/local/gb-link-panels-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -74,53 +74,58 @@ from these generated test copies.
 
 ## Next work
 
-New catalog adds 22 minigame pause and quota/dash/count/time labels across six
-independently mapped overlays. Play/End preserve the original four/three-cell
-pause widths and both selected/unselected positions. Goal/Down/Dash/Rem numeric
-fields preserve signed16 formats. The separate Goal copy includes its original
-seven-byte allocation and termination; four cells end at 228 before the value's
-x 230. All signed16 values fit the traced screen/neighbor boundaries.
+The new catalog translates all 12 GB Link status/error cards: 34 used rows.
+The bank 0x2095F0..0x20A388 has 290-byte cards: a signed 16 row count followed by
+six 48-byte slots. Each used source is 16 glyphs/32 Shift-JIS bytes. Each target
+is 16 printable ASCII cells with deliberate leading/trailing spaces. Do not trim.
+Header counts, all source+NUL allocations, tail padding and unused rows remain.
+The original reader at 1FF9C0 selects card*290+2+row*48. Its common glyph path
+advances equally for ASCII/Japanese, so every row keeps its original total width.
+X 64 and Y 167-7*count+14*row remain exact. The overlay delta is 7FEBC540.
 
-The boat timer keeps %2ld/%02ld. Its source subtracts elapsed hundredths from 3000,
-uses the zero literal for nonpositive results, then divides by 100/remainder.
-Both target paths use nine cells at x 185 and fit the original local buffer.
-Builder now accepts long decimal %ld, preserves exact length/padding modifiers
-and reserves eleven cells by default; the observed two-cell fields are explicit.
-Other length modifiers remain rejected. Four new tests bring the suite to 179.
-
-The exact ROM 1C2F9715A9E097BBE6EA4919A73AE2A9 cold-boots from an isolated
-reference EEPROM copy. File A retains day 2, 500G, the existing player name
-グリアああ and Merlin with HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm
-and Fire v1. Existing saved Japanese names remain unchanged data. Bot list and
-status panels are observed. Attempts to enter the task column return to the
-profile or leave the bot list displayed; training is not started. No new pause,
-quota, dash, count or timer label is observed. All 22 new offsets remain
-build/layout-validated; six-module gameplay coverage is not claimed.
-Normal exit leaves reference/default/runtime EEPROMs identical. No in-game save,
-savestate, earlier-ROM state, training charge, assignment, item/name change or
-GB transfer is used. Native evidence uses the established Glide64mk2 setup.
-Language/context review, new Latin-name persistence, full playthrough and
-hardware checks remain outstanding.
+Exact ROM C0207496253F6FDC71898ADDA0376696 cold-boots from an isolated reference
+EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original
+HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Existing Japanese
+saved names remain data. Ship navigation reaches 2F/GB Link; Yes opens the native
+GB Link screen. Its operation/information footer remains Japanese and is pending
+translation. A subsequent A attempt displays the new three-line missing-Pak text:
+Insert a / Transfer Pak in / the controller. It fits and is readable without
+clipping. Cards 1 and 2 have identical translated rows; their exact physical source
+copy is not resolved here. The visible English text is confirmed, with no per-
+offset claim for either copy and no claim that both ran. Other error text and
+in-access removal/retry/save branches remain build/reader-validated.
+Normal exit leaves reference/default/runtime EEPROMs identical. No real Transfer
+Pak or cartridge is attached; no transfer, in-game save, savestate, earlier-ROM
+state, item/name change or forced error injection is used. The native check uses
+Glide64mk2. Hardware compatibility/recovery, newly entered Latin-name persistence,
+language/context review and full-game playthrough remain outstanding.
 
 
-Only 22 text allocations differ from battle-cries-alpha; CRC and all game code
-remain exact. All 1,244 earlier UI entries (including 165 cries), 4,049 drafts,
-299 choices, 128 layout words, four bitmap replacements, Latin keys/defaults,
-184 Book allocations and final 64 FF remain. Portable proof covers every caller,
-six mappings, 24 pause draw sites, exhaustive signed16 bounds and 3001 timer states;
-previous catalogs still reproduce. See local/minigame-hud-evidence.
+Only 34 original text allocations change relative to minigame-hud-alpha. CRC,
+all code and prior 1,266 UI/4049 drafts/299 choices/128 words/graphics/Latin data/
+184 Book allocations and final 64 FF remain exact. Actual-ROM proof executes
+integer pointer/position sequences for all 12 cards and preserves every caller,
+header and unused row. All 179 tests pass in source and clean restoration.
+Earlier catalogs still reproduce their original ROM/BPS. See local/gb-link-panels-evidence.
 
-Next trace GB/Transfer Pak errors, collector/shop text and credits. Title captions
-and remaining images still need discovery. The kana audit queue includes false
-positives/debug text and is not a whole-game count. New-name persistence, language
-review, full playthrough and hardware remain. Respect precise native coverage.
+Next: other GB operation/information/status tables, collector/shop notices,
+credits and title/bitmap text. The kana discovery queue includes false positives
+and debug text; it is not a remaining count. Context review, hardware, newly
+entered Latin-name persistence and full playthrough remain. Use exact-ROM cold
+boots, isolated native EEPROMs and precise offset coverage; never old states.
 
-Keep current minigame-hud and preceding battle-cries encrypted snapshots/restores.
-The superseded interface-copies restore requires source/canonical/manifest/extras
-checks before removal after new recovery passes. With limited workspace disk,
-use /dev/shm only for reproducible ZIP/cipher/decrypted/fresh-restore staging.
-After proof, remove the verified superseded restore and relocate the new restored
-tree into /workspace/work, then recheck payload identities. Canonical private
-assets and completed restores remain persistent. Hash-check before staging
-cleanup; sparse patterns must uniquely include current/preceding slugs and agree
-with PROJECT_STATE/backups README. The passphrase stays outside Git.
+Keep current GB Link and preceding minigame-hud ciphertext/restores. Older
+battle-cries restoration needs source/canonical/manifest/extras checks before
+cleanup after new recovery passes. Use /dev/shm for reproducible ZIP/cipher/
+decrypt/fresh-restore staging, then relocate verified restoration to persistent
+/workspace/work and reverify it. Canonical assets remain persistent throughout.
+Archive may need more than two 96 MiB parts: use its ordered index, never assume
+part001/002 are the entire archive. Keep unique current/preceding sparse rules.
+
+Five patch recipes in generated-builds.json independently reconstruct seven
+historical generated copies, including private pre-release variants. Those
+patches are preserved inside the new encrypted backup and verified after clean
+restore before any eligible copy is removed. Only listed exact SHA/size matches
+may be cleaned; original/current/preceding and unmatched ROMs stay. The recipe
+proof accepts a project-root argument and recreates targets in temporary memory.
+Keep credentials/passphrase outside Git and hash-check staging before cleanup.
