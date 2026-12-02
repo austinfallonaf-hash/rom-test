@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "745998b9691f59e31c1219cc66963ed1a8068fe1",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-collector-interface-alpha-39B0D972.zip.gpg",
+    "bytes": 210068503,
+    "sha256": "3b9fb7a145d96b80550f191927d33c141196ec606260b8100503060e9f0b3463"
+  },
+  "plaintext": {
+    "filename": "robopon64-collector-interface-alpha-39B0D972.zip",
+    "bytes": 210068382,
+    "sha256": "0ce04dc4836c275786828f6975e052236af4ea01e508d764a41187324077fc94"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-collector-interface-alpha-39B0D972.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "c8fa8a3356526414a3ec49c894d89827cf0e01ea9c94ac6f15cb3150b7213e1e"
+    },
+    {
+      "filename": "robopon64-collector-interface-alpha-39B0D972.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "123174f06fac9b596b404aea8a35c8c9e92b28ace9c8bfc5d0f8761397b69cee"
+    },
+    {
+      "filename": "robopon64-collector-interface-alpha-39B0D972.zip.gpg.part003",
+      "bytes": 8741911,
+      "sha256": "2837ae97f9e2cc2cb90acf163471ce94c33a9ba3f22ec0865d3fe199ecbbcf1c"
+    }
+  ]
+}
