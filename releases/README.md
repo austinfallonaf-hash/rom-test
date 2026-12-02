@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `gb-link-panels-alpha.bps`: current cumulative partial draft, adding 34 rows
+- `gb-operations-alpha.bps`: current cumulative partial draft, adding 60 colored
+  GB warning/guide/loading/save/menu entries; 4,049 drafts, 1,360 UI entries,
+  299 choices and twelve bitmap captions. See docs/gb-operations-alpha.md.
+
+- `gb-link-panels-alpha.bps`: earlier cumulative partial draft, adding 34 rows
   in 12 GB status/error cards; 4,049 native drafts, 1,300 UI entries, 299 choices and
   twelve bitmap captions. See docs/gb-link-panels-alpha.md.
 

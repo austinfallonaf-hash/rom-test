@@ -5,16 +5,17 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,300 UI entries, 299 choice blocks and 12 bitmap captions
-in four resources. The latest batch adds 34 fixed-width rows in 12 Game Boy Link
-status/error cards. The 80-cell Latin keyboard and both Guria/Palm default pairs
-remain. Existing saved names remain data.
+Separate catalogs cover 1,360 UI entries, 299 choices and 12 bitmap captions in four
+resources. This batch adds 60 GB colored warning, operation guide, loading/save
+and menu entries. The 80-cell Latin keyboard and both default-name pairs remain.
+Existing saved names remain data.
 
 ## Translation and discovery backlog
 
 - **Other UI:** a broader kana scan uncovered the battle-cry bank, now translated.
-  The main GB status/error bank is now translated; other GB operation/information
-  tables remain. Additional unverified candidates include
+  The main GB simple and colored status/error, operation-guide, loading/save
+  tables and three operation labels are now translated. Other module copies
+  still need tracing. Additional unverified candidates include
   collector/shop notices and credits. The six minigame pause/counter/time banks
   are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
   positives. Readers, boundaries and layout need tracing before translation.
@@ -35,8 +36,10 @@ to be tested. The File A Guria default and core reset path are build-validated;
 the File B Palm default was observed on the preceding Latin checkpoint; this
 build preserves those bytes.
 
-The 34 new GB rows need native review except for offsets recorded as observed
-in this release's evidence. Real hardware/transfer/error recovery remains untested.
+The 60 new GB entries need native review except for offsets explicitly observed
+in this release's evidence. The earlier missing-Pak panel was observed as English,
+with an unresolved duplicate-copy identity. Hardware/transfer/error recovery
+remain untested.
 
 The 22 earlier minigame entries need native review except for exact offsets observed
 in this release's evidence.

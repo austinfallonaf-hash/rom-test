@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "gb-link-panels-alpha",
+  "milestone": "gb-operations-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,11 +9,11 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/gb-link-panels-alpha-manifest.json",
-  "release_patch": "releases/gb-link-panels-alpha.bps",
-  "playable_rom": "local/gb-link-panels-alpha.z64",
+  "release_manifest": "releases/gb-operations-alpha-manifest.json",
+  "release_patch": "releases/gb-operations-alpha.bps",
+  "playable_rom": "local/gb-operations-alpha.z64",
   "catalogs": {
-    "menu": "translation/gb-link-panels-menu.json",
+    "menu": "translation/gb-operations-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
     "layout": "translation/interface-copies-layout.json",
@@ -22,7 +22,7 @@
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1300,
+    "ui_strings": 1360,
     "native_choice_blocks": 299,
     "graphic_captions": 12,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "C0207496",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-C0207496.eep",
+    "rom_md5_prefix": "D9641364",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-D9641364.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.parts.json",
+  "latest_encrypted_backup": "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.parts.json",
   "automated_tests": 179,
-  "next_task": "Trace GB transfer operation menus/information/status rows and other duplicate module strings, collector/shop notices, credits, title captions and bitmap text. Main GB error bank 0x2095F0..0x20A388 is translated: 12 cards, 34 used rows,290-byte cards with signed16 count and six 48-byte row slots. Preserve every count, 16-cell ASCII padding (do not trim), NUL termination/unused zeros and reader/code. Reader 1FF9C0 maps bank to RAM 800C5B30 via delta 7FEBC540; source glyph paths share common advance. Use gb-link-panels-menu, interface-copies-layout 128, existing keyboard/graphics/native/choices. Keep all 1,266 prior UI including 165 cries/22 minigame rows, 4,049 drafts, 299 choices, 128 words, graphics,Latin names/keys, 184 Book allocations/final 64 FF unchanged. Precise native coverage is recorded separately; hardware, Latin-name persistence, context review and full playthrough remain. Use isolated native EEPROMs and exact-ROM cold boots, never old states. Disk is limited: ZIP/cipher/decrypted/fresh restore staging uses /dev/shm; completed restores must move back to persistent workspace after source/canonical/manifest/extras checks and superseded tree cleanup. Backup chunk count may exceed two; read the ordered index and keep chunks <=96 MiB. Preserve the generated-build recovery patches/recipes before deleting any proved historical copies; new and preceding restorations must verify those recipes first. Keep current/preceding snapshots/restores and all historical source/patches/ciphertext in Git/GitHub.",
+  "next_task": "Trace remaining GB-module copies, collector/shop notices, credits and title/bitmap text. Main GB colored message tables and three operation labels now add 60 entries. Use gb-operations-menu, interface-copies-layout 128 and existing graphics/keyboard/native/choices. Tables: colored warnings 0x20A388:14*6*48 bytes, guides 0x20B348:3*6*64, loading/save 0x20B7C8:4*6*48. Preserve all blank rows, source+NUL allocations/padding, sixteen visible cells and exact C000/C002/C004 sequences. Operation labels use pointer table 0x20BEEC and fixed x 94/y 58+16*index with eleven-cell common bound. Cartridge-header identifiers 0x20BC48..20BEA8 are matching data and must remain exact. Keep all 1,300 prior UI, 4,049 drafts, 299 choices, 128 layout words,graphics,Latin names/keys, 184 Book allocations/final 64 FF. Distinguish native-observed offsets from build-only data. Real GB transfer/error recovery, full playthrough, name save/reload and language review remain. Cold-boot exact-ROM profiles with isolated native EEPROMs; no old states. Workspace disk is limited: use /dev/shm for reproducible ZIP/cipher/decrypted/fresh restore staging, verify then relocate completed restore into persistent /workspace/work. Read every ordered 96 MiB part from the index, not only 001/002. Check source/canonical/manifests/extras before old restore cleanup; current and preceding snapshots/restores stay. Nine old preview and nine old research ROMs are losslessly retained as gzip files beside their old paths; recovery metadata is under /workspace/work/recovery-manifests. Original/current/preceding/restoration ROMs stay raw. Preserve historical generated patch recipes; seven previously listed raw copies are already removed, so only run their rebuild proof. A newly superseded canonical ROM may be removed only after independent original+committed BPS reproduction and new recovery pass.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/gb-link-panels-alpha",
+  "checkpoint_ref": "refs/tags/gb-operations-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "C0207496",
+    "rom_md5_prefix": "D9641364",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -66,11 +66,12 @@
     "historical_interface_copies": "The exact ROM 09975ECB71887086337222A04D31E6C4 cold-boots from an isolated native\nreference EEPROM. File A retains day 2, 500G, player name グリアああ and Merlin.\nThe reference EEPROM bytes, including the existing stats/items, remain exact. Native ship navigation reaches Stars; selecting\nYes at the existing facility prompt opens Star Collection. The new Stars title\nis centered correctly on its plate. This save's six achievement cards remain\nblank, so their twelve descriptions are not claimed as observed. Only the new\ntitle at 0x99C20 is natively confirmed; the other 30 new labels and GB/selection\ncentering paths remain build-validated. No achievement is awarded or forced.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, GB transfer or bot/name change is used. Hardware,\nnew-name persistence and wider gameplay coverage remain outstanding.\n",
     "historical_battle_cries": "The exact ROM 6AB6A0705B6F4C478716ECE66616016E cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, player name グリアああ and Merlin\nwith HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. These saved\nJapanese names remain unchanged data. Native navigation reaches 2F/Btl Sim;\naccepting the prompt opens Select. A assigns Merlin to the player slot; C-right\nswitches focus to COM, where A assigns the opponent. Start reaches the team-card\nstartup screen. The next capture is back at the facility with Train your bots,\nthen try again! No arena/action frames or new cry text were observed. All 165\nnew cries remain build/layout-validated; no speaker mapping or branch coverage\nis claimed. The earlier empty-team Start attempt stayed at selection; B returned\nto the facility before the valid two-team attempt.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, item/name change or real GB transfer is used.\nAn earlier same-ROM Rice-plugin cold boot only reached an attract demo and quit\nnormally; final evidence uses the project's Glide64mk2 configuration. Full-game\nQA, newly entered Latin-name persistence and hardware checks remain outstanding.\n",
     "historical_minigame_hud": "The exact ROM 1C2F9715A9E097BBE6EA4919A73AE2A9 cold-boots from an isolated\nreference EEPROM copy. File A retains day 2, 500G, the existing player name\nグリアああ and Merlin with HP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm\nand Fire v1. Existing saved Japanese names remain unchanged data. Bot list and\nstatus panels are observed. Attempts to enter the task column return to the\nprofile or leave the bot list displayed; training is not started. No new pause,\nquota, dash, count or timer label is observed. All 22 new offsets remain\nbuild/layout-validated; six-module gameplay coverage is not claimed.\nNormal exit leaves reference/default/runtime EEPROMs identical. No in-game save,\nsavestate, earlier-ROM state, training charge, assignment, item/name change or\nGB transfer is used. Native evidence uses the established Glide64mk2 setup.\nLanguage/context review, new Latin-name persistence, full playthrough and\nhardware checks remain outstanding.\n",
-    "gb_link_panels": "Exact ROM C0207496253F6FDC71898ADDA0376696 cold-boots from an isolated reference\nEEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original\nHP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Existing Japanese\nsaved names remain data. Ship navigation reaches 2F/GB Link; Yes opens the native\nGB Link screen. Its operation/information footer remains Japanese and is pending\ntranslation. A subsequent A attempt displays the new three-line missing-Pak text:\nInsert a / Transfer Pak in / the controller. It fits and is readable without\nclipping. Cards 1 and 2 have identical translated rows; their exact physical source\ncopy is not resolved here. The visible English text is confirmed, with no per-\noffset claim for either copy and no claim that both ran. Other error text and\nin-access removal/retry/save branches remain build/reader-validated.\nNormal exit leaves reference/default/runtime EEPROMs identical. No real Transfer\nPak or cartridge is attached; no transfer, in-game save, savestate, earlier-ROM\nstate, item/name change or forced error injection is used. The native check uses\nGlide64mk2. Hardware compatibility/recovery, newly entered Latin-name persistence,\nlanguage/context review and full-game playthrough remain outstanding.\n"
+    "historical_gb_link_panels": "Exact ROM C0207496253F6FDC71898ADDA0376696 cold-boots from an isolated reference\nEEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original\nHP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Existing Japanese\nsaved names remain data. Ship navigation reaches 2F/GB Link; Yes opens the native\nGB Link screen. Its operation/information footer remains Japanese and is pending\ntranslation. A subsequent A attempt displays the new three-line missing-Pak text:\nInsert a / Transfer Pak in / the controller. It fits and is readable without\nclipping. Cards 1 and 2 have identical translated rows; their exact physical source\ncopy is not resolved here. The visible English text is confirmed, with no per-\noffset claim for either copy and no claim that both ran. Other error text and\nin-access removal/retry/save branches remain build/reader-validated.\nNormal exit leaves reference/default/runtime EEPROMs identical. No real Transfer\nPak or cartridge is attached; no transfer, in-game save, savestate, earlier-ROM\nstate, item/name change or forced error injection is used. The native check uses\nGlide64mk2. Hardware compatibility/recovery, newly entered Latin-name persistence,\nlanguage/context review and full-game playthrough remain outstanding.\n",
+    "gb_operations": "Exact ROM D964136471F5B6F015A715DB5CB4A392 cold-boots from an isolated reference\nEEPROM. File A retains day 2, 500G, player name グリアああ and Merlin's original\nHP 22/EP 22/ATK 29/DEF 30/SPD 20/CPU 1/Orbs 200, Charm and Fire v1. Saved Japanese\nnames remain unchanged data. Native navigation reaches 2F/GB Link. Yes displays\nthe new N64/GB swap guide; Down selects the File A/B stored-bot guide; another\nDown after returning selects the food guide. All thirteen guide rows fit and\nretain their colored highlights. Both swap pages explicitly say Swapping will\nsave your game. A on the File A/B option displays File B is / not present.\nThose two new status rows are observed. Fifteen exact new offsets are confirmed.\nThe three upper menu labels were not visible in this check and remain build-only.\nA on the food option displays the missing-Transfer-Pak prompt. Its identical\nplain/colored copies prevent a new per-offset claim, so it is regression-only.\nNormal exit leaves reference/default/runtime EEPROMs identical. No physical\nTransfer Pak/cartridge, successful swap/food creation, in-game save, savestate,\nearlier-ROM state, item/name change or forced error injection is used. File B\nwas already absent. Other 45 new entries remain build/reader-validated. Native\nchecking uses Glide64mk2. Real transfers/saves/recovery, new Latin-name persistence,\ncontext review, hardware and full playthrough remain outstanding.\n"
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1637,
+  "backup_payload_files_verified": 1677,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -79,8 +80,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-minigame-hud-alpha-*",
-      "/backups/robopon64-gb-link-panels-alpha-*"
+      "/backups/robopon64-gb-link-panels-alpha-*",
+      "/backups/robopon64-gb-operations-alpha-*"
     ],
     "older_backups": "Omitted working copies remain in local Git and on the canonical GitHub branch; update patterns for the next milestone before staging new parts."
   },
@@ -103,10 +104,11 @@
     "cleanup_after": "new verified restore and source/canonical/extras verification of the superseded ship-actions restore; retain original/current/preceding canonical ROMs and all historical patches/ciphertext"
   },
   "remaining_work_audit": "translation/remaining-work-audit.json",
-  "generated_build_recovery": {
+  "historical_generated_build_recovery": {
     "recipes": "local/gb-link-panels-evidence/generated-builds.json",
     "patch_directory": "local/gb-link-panels-evidence/generated-builds",
     "proof": "local/gb-link-panels-evidence/verify_generated.py",
-    "cleanup_rule": "Only listed historical working copies with reverified SHA/size are eligible after the new archive independently rebuilds all five preserved recipes. Original/current/preceding and unmatched copies remain."
+    "cleanup_rule": "Only listed historical working copies with reverified SHA/size are eligible after the new archive independently rebuilds all five preserved recipes. Original/current/preceding and unmatched copies remain.",
+    "status": "Five recipes rebuild seven historical copies already cleaned on gb-link-panels-alpha; preserve recipes but do not repeat removal."
   }
 }
