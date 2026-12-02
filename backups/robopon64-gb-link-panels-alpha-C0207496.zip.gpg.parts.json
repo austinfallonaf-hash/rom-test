@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "7a02fee54f827123cf7b0a87fad05617ce5b3022",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-gb-link-panels-alpha-C0207496.zip.gpg",
+    "bytes": 202356768,
+    "sha256": "4785c5fc86e87546f37580611c0c3b66fae6a0bf2ce412e7b6785a18dbb7d25f"
+  },
+  "plaintext": {
+    "filename": "robopon64-gb-link-panels-alpha-C0207496.zip",
+    "bytes": 202356652,
+    "sha256": "1ecee4a6bfdd21f8fe539fd69b8289741c54d6be9b18a16b2dccd933965516fe"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "9f49cb7909dc48bc36d20f5b74947e1a1e2390e780b7c79999a55b27b001ac32"
+    },
+    {
+      "filename": "robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "bfb773da12a04150d820605915b5efab5efbea545849ae7100cedca9fa3f05e9"
+    },
+    {
+      "filename": "robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part003",
+      "bytes": 1030176,
+      "sha256": "a4613217d7ffaa99ac7ab952018857d32ce56f1d1063acb7404e645137d62e84"
+    }
+  ]
+}
