@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "B29C7F3353D18182DB389E44BB1CC62A",
+  "audited_current_rom_md5": "F11CB4DD8A0BB001B36B34B6D7740536",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1487,
+  "catalogued_ui_entries": 1489,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -132,7 +132,7 @@
   "novel_ui_scan": {
     "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
     "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
-    "candidate_count": 63,
+    "candidate_count": 61,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -465,18 +465,6 @@
         "status": "unverified_candidate"
       },
       {
-        "offset": "0x001B6F90",
-        "byte_length": 50,
-        "source": "ーキミは　”カラメル”のたねを　てに　いれたよ！ー",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x001D2320",
-        "byte_length": 8,
-        "source": "カラメラ",
-        "status": "unverified_candidate"
-      },
-      {
         "offset": "0x001ED084",
         "byte_length": 12,
         "source": "ステージ :%d",
@@ -520,5 +508,6 @@
   "completed_gb_operation_entries": 60,
   "completed_collector_interface_entries": 25,
   "completed_detail_panel_entries": 19,
-  "completed_credit_fields": 83
+  "completed_credit_fields": 83,
+  "completed_ending_reward_fields": 2
 }

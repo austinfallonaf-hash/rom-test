@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,487 UI entries, 299 choices and 12 bitmap captions in four
-resources. This batch adds 22 credit roles and 61 names/groups with fifty card-width words.
+Separate catalogs cover 1,489 UI entries, 299 choices and 12 bitmap captions in four
+resources. This batch translates the ending reward banner and Caramela collection heading.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -16,7 +16,8 @@ Existing saved names remain data.
   The main GB simple and colored status/error, operation-guide, loading/save
   tables and three operation labels are now translated. Other module copies
   still need tracing. Additional unverified candidates include
-  shop/default notices and the ending reward message. The credit fields are
+  other module/developer text. The ending reward banner and Caramela heading
+  are now drafted. The credit fields are
   now drafted; names and ending context still need review. The six minigame pause/counter/time banks
   are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
   positives. Readers, boundaries and layout need tracing before translation.
@@ -31,6 +32,11 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+The ending reward banner needs actual ending playback. Caramela title coverage
+is recorded in local/ending-rewards-evidence/coverage.json; the compact Gems menu
+alias remains intentional. The Book バケまる literal needs developer/fallback
+classification before editing. Native saved names remain unchanged data.
 
 All 83 new credit fields remain build/reader-validated until actual ending playback
 is observed. Review kana-based name romanizations, font fit and card animations.

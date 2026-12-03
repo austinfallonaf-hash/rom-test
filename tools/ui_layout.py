@@ -31,7 +31,7 @@ TITLE_WORDS = {
 # Each address is guarded against the original ROM before any word is changed.
 TITLE_COPY_STARTS = {0x99C20: 0x99B40, 0x20BF1C: 0x207CA8,
                      0x228188: 0x2262CC, 0x1CD470: 0x1C83CC,
-                     0x1414A8: 0x13E688}
+                     0x1414A8: 0x13E688, 0x1D2320: 0x1D10F0}
 TITLE_COPY_WORDS = {
     title: {start + p - 0x10CE3C: words for p, words in TITLE_WORDS.items()}
     for title, start in TITLE_COPY_STARTS.items()
