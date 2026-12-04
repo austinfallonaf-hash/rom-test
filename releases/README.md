@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `power-caption-alpha.bps`: current cumulative partial draft; shared bot-detail
+- `title-options-alpha.bps`: current cumulative partial draft; Story Game / VS Game
+  mode state variants and Stereo / Mono labels in original CI4 allocations.
+  Nineteen bitmap captions across seven resources. See docs/title-options-alpha.md.
+
+- `power-caption-alpha.bps`: earlier cumulative partial draft; shared bot-detail
   POWER badge, thirteen captions in five resources, with prior text/code preserved.
   See docs/power-caption-alpha.md.
 

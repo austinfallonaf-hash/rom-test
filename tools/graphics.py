@@ -10,6 +10,9 @@ DISPATCHER = bytes.fromhex("948800002409524115090004000000008c8600100801efb02484
 
 def validate_loader(output, entries=()):
     from tools.sprite_program import EXEC_DISPATCHER
+    if entries and all(e.get("format") == "ci4" for e in entries):
+        return
+    entries = [e for e in entries if e.get("format") != "ci4"]
     use_program=any(e.get("program") for e in entries)
     if use_program and any(e.get("program") not in ("copy", "hvq_patch", "hvq_palette") for e in entries):
         raise ValueError("Program and legacy RAW2 sprites cannot share a dispatcher")
@@ -72,6 +75,9 @@ def caption_image(source, width, height, captions):
 
 
 def replacement(original, entry, image, entries=()):
+    if entry.get('format') == 'ci4':
+        from tools.indexed_graphics import replacement as replace_indexed
+        return replace_indexed(original, entry, image)
     resource = entry['resource_id']
     count, relative = struct.unpack_from('>II',original,TABLE)
     index = resource-FIRST_ID

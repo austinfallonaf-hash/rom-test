@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "power-caption-alpha",
+  "milestone": "title-options-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,22 +9,22 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/power-caption-alpha-manifest.json",
-  "release_patch": "releases/power-caption-alpha.bps",
-  "playable_rom": "local/power-caption-alpha.z64",
+  "release_manifest": "releases/title-options-alpha-manifest.json",
+  "release_patch": "releases/title-options-alpha.bps",
+  "playable_rom": "local/title-options-alpha.z64",
   "catalogs": {
     "menu": "translation/ending-rewards-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
     "layout": "translation/ending-rewards-layout.json",
-    "graphics": "translation/power-caption-graphics.json",
+    "graphics": "translation/title-options-graphics.json",
     "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
     "ui_strings": 1489,
     "native_choice_blocks": 299,
-    "graphic_captions": 13,
+    "graphic_captions": 19,
     "latin_keyboard_cells": 80,
     "latin_default_names": 2,
     "latin_default_name_copies": 4
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "09A725AA",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-09A725AA.eep",
+    "rom_md5_prefix": "CD21BFE0",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-CD21BFE0.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.parts.json",
-  "automated_tests": 188,
-  "next_task": "Continue title/bitmap inventory and context/language review. Resource 0x5A4 now labels the shared bot-detail badge POWER. Only this descriptor and its 7452-byte HVQ patch at original File allocation 0x1B4DF94 change; 10104 suffix bytes and all prior text/code/graphics remain exact. Source baseline and full native texture cache are recorded in local/power-caption-evidence. Keep ending-rewards-menu 1489 and ending-rewards-layout 196, using power-caption-graphics 13 captions/5 resources. Verify reuse in other panels separately; shared resource identity alone is not branch coverage. Ending/credits playback, name spelling, title mode/audio and opening book images, full-game editing/QA, hardware/GB, Collector sales and Latin-name persistence remain. Discovery queues are not whole-game counts. Saved names remain data. Keep current power-caption and preceding ending-rewards snapshots/restores. Verify superseded credits source/canonical/manifests/extras, new recovery and independent patch before cleanup. Preserve original/current/preceding, unmatched variants, five historical recipes and research gzip files. On Cloud resume run python -m tools.restore_git_cache FIRST, then workspace/save/remote check. Use ordered ciphertext parts and /dev/shm staging; move verified new restore persistent. Cold boots use isolated EEPROMs/exact ROM, no old states.",
+  "latest_encrypted_backup": "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.parts.json",
+  "automated_tests": 196,
+  "next_task": "Continue opening-book/title-logo and other bitmap inventory, language/context review and full-game QA. Mode resource 0x133 now has STORY GAME/VS GAME in dim/highlighted variants; audio resource 0x3EB has STEREO/MONO, retaining icons and original palettes. Current title-options-graphics catalog has 19 captions/7 resources; ending-rewards-menu 1489 and ending-rewards-layout 196 remain. Only two original CI4 pixel allocations (4096+2048 bytes) change; all directory, palette, code/loader and previous text/graphics remain exact. Native scope is recorded in local/title-options-evidence/coverage.json; do not infer every mode/state from full cache identity. Ending/credits playback, official names, hardware/GB, Collector sales, new Latin-name persistence and a full playthrough remain. Saved Japanese names are data; candidate counts are not completion percentages. Keep current title-options and preceding power-caption backups/restores. Verify older ending-rewards source/canonical/manifests/extras before cleanup after new recovery and independent BPS reproduction. Preserve original/current/preceding, unmatched variants, five historical recipes and research gzip files. On Cloud resume run python -m tools.restore_git_cache FIRST, then workspace/save/remote verification. Use ordered ciphertext parts, /dev/shm staging and persistent verified restoration. No old-ROM states or forced gameplay.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/power-caption-alpha",
+  "checkpoint_ref": "refs/tags/title-options-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "09A725AA",
+    "rom_md5_prefix": "CD21BFE0",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -72,11 +72,12 @@
     "historical_detail_panels": "The exact ROM 308B6A7D8DEF748BEF41F724BC6791AF cold-boots from an isolated\nreference EEPROM. File A retains day2/500G, player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese names\nremain data. Native ship navigation reaches 1F/Store; Yes at Deposit or withdraw\nbots? opens the new Store heading centered on its plate. The right detail panel\nshows HP/EP/ATK/DEF/SPD/CPU with Merlin's unchanged values and aligned numeric\nprefixes. Right selects an empty storage position; all six values show aligned\nthree-dash placeholders. Left restores Merlin's original values. B exits the\npanel. No deposit, withdrawal, item/name edit or in-game save is performed.\nAll ten storage-module offsets are confirmed by these captures. The nine shared\nshop-module entries remain build/reader-validated, as do unobserved values and\nother gameplay branches. The total-power bitmap under the name remains Japanese\nand is recorded in the image backlog. Normal emulator exit leaves reference,\ndefault and isolated runtime EEPROMs identical. No savestate, older-ROM state\nor forced RAM value is used.\n",
     "historical_credits": "The exact ROM B29C7F3353D18182DB389E44BB1CC62A cold-boots from an isolated\nreference EEPROM. File A retains day2/500G, player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese names\nremain unchanged data. This is a native cold-load/status regression only: the\nending is not reached, so none of the 83 new credit fields is claimed observed.\nAll 23 cards are build/reader-validated, including fixed field guards, original\nspacer/unused fields, counts/sentinel, actual MIPS pointer/width execution and\nmaximum centered width 264. Ending glyph rendering, card animations and official\nname spellings still need review in context. No gameplay progress, item/name\nchange, in-game save, savestate, old-ROM state or forced RAM value is used.\nNormal emulator exit leaves reference/default/runtime EEPROMs identical.\n",
     "historical_ending_rewards": "The exact ROM F11CB4DD8A0BB001B36B34B6D7740536 cold-boots from an isolated\nreference EEPROM. File A retains day2/500G, player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Saved Japanese names\nremain unchanged data. Native pause navigation selects the existing compact Gems\nlabel, opening the seven-slot collection screen. Its new Caramela heading is\ncentered on the original plate, confirming offset 0x1D2320 and its ASCII centering\npath. B returns to the pause menu. No acquisition, item/name change, game\nprogress, in-game save, savestate, older-ROM state or forced RAM value is used.\nThe ending reward message at 0x1B6F90 is not reached; it remains build/reader-\nvalidated, with its original x 60/y83/font 8 and target right edge 276 checked.\nAll 83 earlier credit fields and name spelling/animation limits remain unchanged.\nNormal emulator exit leaves reference/default/runtime EEPROMs identical.\n",
-    "power_caption": "Exact ROM MD5 09A725AA551CC56BE812AD2B7C6A29B9 cold-boots from an isolated native\nEEPROM copy. FILE A/B remain intact; File A retains day 2, 500G, saved player name\nグリアああ and Merlin with HP22/EP22/ATK29/DEF30/SPD20/CPU1, Charm and Fire v1.\nNative Store navigation and Yes open the bot detail panel with the new POWER\nbadge on its white plate. All 49,152 bytes of the decoded resource 0x5A4 cache\nmatch the generated image exactly. Right selects empty storage with dashes;\nLeft restores Merlin and POWER. B returns to Store. No deposit or withdrawal\nis confirmed. Normal exit leaves reference, default working and isolated runtime\nEEPROMs unchanged. No in-game save, savestate, old-ROM state or forced RAM write\nis used. Only the Store path is natively confirmed for the new badge; Collector,\nsimulator and other copies/reuse remain unobserved. Existing saved names remain\ndata. Prior language/ending/hardware/full-game QA limits remain."
+    "historical_power_caption": "Exact ROM MD5 09A725AA551CC56BE812AD2B7C6A29B9 cold-boots from an isolated native\nEEPROM copy. FILE A/B remain intact; File A retains day 2, 500G, saved player name\nグリアああ and Merlin with HP22/EP22/ATK29/DEF30/SPD20/CPU1, Charm and Fire v1.\nNative Store navigation and Yes open the bot detail panel with the new POWER\nbadge on its white plate. All 49,152 bytes of the decoded resource 0x5A4 cache\nmatch the generated image exactly. Right selects empty storage with dashes;\nLeft restores Merlin and POWER. B returns to Store. No deposit or withdrawal\nis confirmed. Normal exit leaves reference, default working and isolated runtime\nEEPROMs unchanged. No in-game save, savestate, old-ROM state or forced RAM write\nis used. Only the Store path is natively confirmed for the new badge; Collector,\nsimulator and other copies/reuse remain unobserved. Existing saved names remain\ndata. Prior language/ending/hardware/full-game QA limits remain.",
+    "title_options": "Exact ROM CD21BFE0B568A4A05E2A31EAB59606FD cold-boots from an isolated native\nEEPROM. The title menu displays highlighted STORY GAME and STEREO. Z switches\nthe audio caption to MONO, retaining its sound icon; another Z restores STEREO.\nBoth complete native CI4 caches (mode 4096 and audio 2048 bytes) match the generated\natlases exactly. A enters the unchanged FILE A/B screen. Native File A retains\nday 2 / 500G, saved player name グリアああ and Merlin's original stats, Charm and\nFire v1. The dim Story row and both VS Game rows are not observed being drawn;\nfull cache equality is not per-state gameplay coverage. Dummy audio is used, so\nactual sound-output quality is not evaluated. No versus match, game progress,\nitem/name change, in-game save, savestate, old-ROM state or forced RAM write is\nused. Normal exit leaves reference/default/runtime EEPROMs identical. Saved\nJapanese names remain data. An earlier exploratory same-ROM boot reached an\nattract demo; it was closed with its isolated EEPROM unchanged. Final captures\nand log belong to this fresh cold boot, without loading that demo or any state.\nPrior ending/language/hardware/full-game QA limits remain."
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 1882,
+  "backup_payload_files_verified": 1930,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -85,8 +86,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-ending-rewards-alpha-*",
-      "/backups/robopon64-power-caption-alpha-*"
+      "/backups/robopon64-power-caption-alpha-*",
+      "/backups/robopon64-title-options-alpha-*"
     ],
     "older_backups": "Historical source/patches/refs remain local; older ciphertext blobs are fetched from canonical GitHub on demand through Git promisor partial-clone storage. Current/preceding parts stay present. Update sparse patterns before staging new parts."
   },

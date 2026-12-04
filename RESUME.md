@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **power-caption-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus thirteen bitmap captions. This is a partial English draft. See `docs/power-caption-alpha.md` for precise runtime coverage.
+Current milestone: **title-options-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus nineteen bitmap captions. This is a partial English draft. See `docs/title-options-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -14,7 +14,7 @@ python -m tools.check_workspace --check-remote --require-save
 python -m unittest discover -s tests -q
 ```
 
-The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS and reference EEPROM without changing files. The current suite has 188 tests. Fetching does not update a stale checkout: compare `git log --oneline HEAD..origin/codex/verified-workspace-recovery` after fetching before merging or switching. Omit `--check-remote` for an offline archive and confirm freshness separately.
+The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS and reference EEPROM without changing files. The current suite has 196 tests. Fetching does not update a stale checkout: compare `git log --oneline HEAD..origin/codex/verified-workspace-recovery` after fetching before merging or switching. Omit `--check-remote` for an offline archive and confirm freshness separately.
 
 ## Rebuild
 
@@ -22,16 +22,16 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 python -m tools.build_story local/original.z64 \
   --menu translation/ending-rewards-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/ending-rewards-layout.json \
-  --graphics translation/power-caption-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/power-caption-alpha.z64 --patch local/power-caption-alpha.bps
+  --graphics translation/title-options-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/title-options-alpha.z64 --patch local/title-options-alpha.bps
 ```
 
-Apply `releases/power-caption-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `09A725AA`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/title-options-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `CD21BFE0`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-09A725AA.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-CD21BFE0.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -39,7 +39,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/power-caption-alpha.z64" \
+ROM_PATH="$PWD/local/title-options-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -75,49 +75,55 @@ from these generated test copies.
 
 ## Next work
 
-The shared bot-detail badge now reads POWER. Resource 0x5A4 (128x192 RGBA16) uses
-its original 6,632-byte compressed source plus the existing HVQ patch program,
-stored in 7,452 bytes at the relocated File owner's original allocation 0x1B4DF94.
-The remaining 10,104 bytes are untouched. Only one descriptor and payload change
-relative to ending-rewards-alpha. Existing loader/code, all previous text, four
-bitmap resources, Latin keyboard/defaults and Book tail remain byte-identical.
-The caption uses a solid white background inside its rectangle to preserve the
-narrow badge bevel; existing captions retain their original sampled backgrounds.
+Title mode resource 0x133 now reads STORY GAME / VS GAME in both dim and highlighted
+states; audio resource 0x3EB reads STEREO / MONO. Original audio icons, palettes,
+the complete raw-resource directory and all loader/code bytes remain exact.
+Only the existing 4096-byte mode and 2048-byte audio pixel spans change. The new
+CI4 reader guards the directory descriptor, palette plus pixels, native source
+cache identity, dimensions, bounds and aliases before replacing indexed pixels.
+No ROM-tail space or relocated allocation is used. Current graphics catalog:
+title-options-graphics (19 captions / 7 resources). Menu/layout remain the
+ending-rewards catalogs (1489 / 196), preserving all earlier work.
 
-Exact ROM MD5 09A725AA551CC56BE812AD2B7C6A29B9 cold-boots from an isolated native
-EEPROM copy. FILE A/B remain intact; File A retains day 2, 500G, saved player name
-グリアああ and Merlin with HP22/EP22/ATK29/DEF30/SPD20/CPU1, Charm and Fire v1.
-Native Store navigation and Yes open the bot detail panel with the new POWER
-badge on its white plate. All 49,152 bytes of the decoded resource 0x5A4 cache
-match the generated image exactly. Right selects empty storage with dashes;
-Left restores Merlin and POWER. B returns to Store. No deposit or withdrawal
-is confirmed. Normal exit leaves reference, default working and isolated runtime
-EEPROMs unchanged. No in-game save, savestate, old-ROM state or forced RAM write
-is used. Only the Store path is natively confirmed for the new badge; Collector,
-simulator and other copies/reuse remain unobserved. Existing saved names remain
-data. Prior language/ending/hardware/full-game QA limits remain.
+Exact ROM CD21BFE0B568A4A05E2A31EAB59606FD cold-boots from an isolated native
+EEPROM. The title menu displays highlighted STORY GAME and STEREO. Z switches
+the audio caption to MONO, retaining its sound icon; another Z restores STEREO.
+Both complete native CI4 caches (mode 4096 and audio 2048 bytes) match the generated
+atlases exactly. A enters the unchanged FILE A/B screen. Native File A retains
+day 2 / 500G, saved player name グリアああ and Merlin's original stats, Charm and
+Fire v1. The dim Story row and both VS Game rows are not observed being drawn;
+full cache equality is not per-state gameplay coverage. Dummy audio is used, so
+actual sound-output quality is not evaluated. No versus match, game progress,
+item/name change, in-game save, savestate, old-ROM state or forced RAM write is
+used. Normal exit leaves reference/default/runtime EEPROMs identical. Saved
+Japanese names remain data. An earlier exploratory same-ROM boot reached an
+attract demo; it was closed with its isolated EEPROM unchanged. Final captures
+and log belong to this fresh cold boot, without loading that demo or any state.
+Prior ending/language/hardware/full-game QA limits remain.
 
-All 188 tests pass in source and clean restoration. The portable actual-ROM proof
-checks exact predecessor ROM/BPS, one-descriptor/payload diff, full ownership and
-capacity/suffix guards, actual emitted MIPS/ABI, every pixel outside the caption,
-unchanged CIC6102 and independent Floating IPS reproduction. The new test covers
-the solid badge background; invalid RGBA16 words are rejected.
+All 196 tests pass in source and clean restoration. Eight new cases cover native
+CI4 tile/nibble order, gradients and outside pixels, original allocation and
+palette retention, malformed/bounded inputs, aliases, transparency and mixed
+program loader guards. The portable actual-ROM proof reproduces the prior ROM/
+BPS, permits only two pixel allocations, checks original mode/audio crop loops
+and overlay mapping, preserves all previous text/code/graphics/Latin/Book bytes,
+and independently applies the new BPS with Floating IPS. CIC6102 stays exact.
 
-Continue title mode/audio and opening book images, shared-caption reuse checks,
-language/context editing, ending/credits playback/name spellings, hardware/GB,
-Collector sales, newly entered Latin-name persistence and a full playthrough.
-The main native table is drafted, not final prose. Discovery counts are unverified
-and exclude other encodings/images; they are not a remaining translation count.
-Saved Japanese names remain save data. No old-ROM states or forced gameplay.
+Continue title-logo and opening-book images, other bitmap discovery, terminology/
+context editing, ending/credit playback and name spelling, hardware/GB operations,
+Collector sales, new Latin-name persistence and a full playthrough. The main
+native table is drafted, not final prose. Discovery queues are incomplete and
+unverified; they are not whole-game remaining counts. Saved names remain data.
+No old-ROM state or forced gameplay is used.
 
-Run python -m tools.restore_git_cache FIRST after Cloud resume, then the read-only
-workspace/save/remote check. Keep current power-caption and preceding ending-rewards
-snapshots/restores. Superseded credits recovery requires source/canonical/manifest/
-extras checks and new clean recovery before cleanup; preserve unmatched extras.
-Use ordered 96MiB parts and /dev/shm staging; move verified new restoration into
-persistent workspace and reverify. Independently reproduce any older canonical
-ROM before removing it. Preserve original/current/preceding, unmatched research,
-five historical patch recipes and lossless research gzip files.
+Run python -m tools.restore_git_cache FIRST after Cloud resume. Keep current
+title-options and preceding power-caption snapshots/restores. Superseded ending-
+rewards recovery requires source/canonical/manifests/extras checks and new clean
+recovery before cleanup. Preserve unmatched extras. Use ordered 96MiB parts and
+/dev/shm staging; move verified restoration into persistent workspace and recheck.
+Reproduce any older canonical ROM independently before removing it. Preserve the
+original/current/preceding ROMs, unmatched variants, historical recipes and
+lossless research gzip files.
 
 The workspace's automatic comparison against its original base eagerly fetches
 historical backup blobs even when Git attributes disable text diffs. A bounded

@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 13 bitmap captions in five
-resources. This batch translates the shared bot-detail total-power badge as POWER.
+Separate catalogs cover 1,489 UI entries, 299 choices and 19 bitmap captions in seven
+resources. This batch translates title mode/audio labels and both mode states.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -23,16 +23,20 @@ Existing saved names remain data.
   positives. Readers, boundaries and layout need tracing before translation.
   The earlier longer exact-copy queue was empty because it excluded novel/short
   text; neither scan establishes a whole-game remaining count.
-- **Title menu:** Japanese mode/audio captions were observed during boot; classify
-  their storage and add them to the broader UI/image inventory.
+- **Title menu:** mode/audio labels and both mode states are now translated.
+  Native scope is in local/title-options-evidence/coverage.json. The Japanese
+  logo/title artwork remains part of the image backlog.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
   examples include the opening book cover. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 13 captions
-  across five bitmap resources have been replaced.
+  reads POWER; other panel copies/reuse need separate confirmation. Only 19 captions
+  across seven bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Title mode/audio native coverage is recorded in local/title-options-evidence/coverage.json.
+A full atlas cache match does not establish every mode, highlight or gameplay branch.
 
 POWER badge native coverage is recorded in local/power-caption-evidence/coverage.json.
 Shared resource identity does not establish every panel branch.

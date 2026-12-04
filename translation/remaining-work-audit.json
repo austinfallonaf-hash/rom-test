@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "09A725AA551CC56BE812AD2B7C6A29B9",
+  "audited_current_rom_md5": "CD21BFE0B568A4A05E2A31EAB59606FD",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 13,
-    "translated_resources": 5,
-    "known_remaining_example": "opening book cover; title mode/audio captions; separate detail-panel copies need classification",
+    "translated_captions": 19,
+    "translated_resources": 7,
+    "known_remaining_example": "opening book cover and title-logo artwork; other image/copy discovery incomplete",
     "inventory_complete": false,
     "other_remaining_examples": [
       "opening book cover"
@@ -122,9 +122,9 @@
   "interface_copy_native_limits": "Stars heading observed on current ROM; achievement cards blank in reference save. Twelve achievement rows, GB result and versus labels/centering remain build-only.",
   "known_additional_visible_japanese": [
     {
-      "context": "main title menu",
-      "text": "scenario-mode/audio captions",
-      "classification": "needs text-vs-bitmap inventory; observed on preliminary CF72955B title capture"
+      "context": "main title logo",
+      "text": "Japanese game-name/subtitle artwork",
+      "classification": "unchanged artwork; mode/audio option captions are now translated"
     }
   ],
   "completed_battle_cry_slots": 165,
@@ -509,5 +509,10 @@
   "completed_collector_interface_entries": 25,
   "completed_detail_panel_entries": 19,
   "completed_credit_fields": 83,
-  "completed_ending_reward_fields": 2
+  "completed_ending_reward_fields": 2,
+  "completed_title_option_captions": 6,
+  "completed_title_option_resources": [
+    307,
+    1003
+  ]
 }
