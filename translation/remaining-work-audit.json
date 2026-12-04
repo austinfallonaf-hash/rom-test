@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "F11CB4DD8A0BB001B36B34B6D7740536",
+  "audited_current_rom_md5": "09A725AA551CC56BE812AD2B7C6A29B9",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 12,
-    "translated_resources": 4,
-    "known_remaining_example": "simulator roster total-power captions",
+    "translated_captions": 13,
+    "translated_resources": 5,
+    "known_remaining_example": "opening book cover; title mode/audio captions; separate detail-panel copies need classification",
     "inventory_complete": false,
     "other_remaining_examples": [
       "opening book cover"

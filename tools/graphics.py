@@ -49,8 +49,11 @@ def caption_image(source, width, height, captions):
         if any(x0 < b and a < x1 and y0 < d and c < y1 for a,c,b,d in occupied):
             raise ValueError('Overlapping caption rectangles')
         occupied.append((x0,y0,x1,y1))
+        background = bytes.fromhex(row['background_hex']) if 'background_hex' in row else None
+        if background is not None and len(background) != 2:
+            raise ValueError('Caption background requires an RGBA16 word')
         for y in range(y0,y1):
-            pixel = source[(y*width+sample)*2:(y*width+sample)*2+2]
+            pixel = background if background is not None else source[(y*width+sample)*2:(y*width+sample)*2+2]
             output[(y*width+x0)*2:(y*width+x1)*2] = pixel*(x1-x0)
         x = x0+(x1-x0-(len(text)*6-1)*scale)//2
         y = y0+(y1-y0-8*scale)//2

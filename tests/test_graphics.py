@@ -41,6 +41,7 @@ class GraphicsTests(unittest.TestCase):
         row={'rect':[2,2,62,13],'sample_x':1,'translation':'APPS'}
         for change in [{'translation':'APPS!'}, {'translation':'A'*11},
                        {'rect':[0,0,65,10]}, {'sample_x':3}, {'ink_hex':'00'}, {'shadow_hex':'bad'},
+                       {'background_hex':''}, {'background_hex':'00'}, {'background_hex':'xyz'},
                        {'scale':0}, {'scale':3}, {'scale':True}, {'scale':1.5}, {'scale':2}]:
             with self.subTest(change=change), self.assertRaises(ValueError):
                 caption_image(image,64,32,[dict(row,**change)])
@@ -48,6 +49,20 @@ class GraphicsTests(unittest.TestCase):
             caption_image(image,64,32,[row,row])
         with self.assertRaisesRegex(ValueError,'size'):
             caption_image(b'',64,32,[row])
+
+    def test_solid_badge_background_preserves_the_surrounding_bevel(self):
+        source=bytes.fromhex('1085')*(64*32)
+        row={'rect':[2,2,62,13],'sample_x':1,'translation':'POWER',
+             'background_hex':'ffff','ink_hex':'e581','shadow_hex':'0001'}
+        result=caption_image(source,64,32,[row])
+        for y in range(32):
+            for x in range(64):
+                pixel=result[2*(y*64+x):2*(y*64+x)+2]
+                if 2<=x<62 and 2<=y<13:
+                    self.assertIn(pixel,[bytes.fromhex(v) for v in ['ffff','e581','0001']])
+                else:
+                    self.assertEqual(pixel,bytes.fromhex('1085'))
+        self.assertEqual(result[2*(2*64+2):2*(2*64+2)+2],b'\xff\xff')
 
     def test_double_size_caption_is_exact_nearest_neighbor_with_its_shadow(self):
         source=bytes.fromhex('1085')*(64*32)

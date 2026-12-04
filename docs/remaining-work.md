@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 12 bitmap captions in four
-resources. This batch translates the ending reward banner and Caramela collection heading.
+Separate catalogs cover 1,489 UI entries, 299 choices and 13 bitmap captions in five
+resources. This batch translates the shared bot-detail total-power badge as POWER.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -26,12 +26,16 @@ Existing saved names remain data.
 - **Title menu:** Japanese mode/audio captions were observed during boot; classify
   their storage and add them to the broader UI/image inventory.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include total-power headings in several detail panels and the opening book
-  cover. Only 12 captions across four bitmap resources have been replaced.
+  examples include the opening book cover. The shared bot-detail resource 0x5A4 now
+  reads POWER; other panel copies/reuse need separate confirmation. Only 13 captions
+  across five bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+POWER badge native coverage is recorded in local/power-caption-evidence/coverage.json.
+Shared resource identity does not establish every panel branch.
 
 The ending reward banner needs actual ending playback. Caramela title coverage
 is recorded in local/ending-rewards-evidence/coverage.json; the compact Gems menu
