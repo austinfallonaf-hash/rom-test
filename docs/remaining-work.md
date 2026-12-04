@@ -1,0 +1,92 @@
+# What remains to translate
+
+The decoded main native table is fully drafted in English: **4,049 text-bearing
+records out of 4,115 total**. The other 48 are cut-message placeholders and 18 are
+portrait-only commands. They are intentionally untouched. This is a count for
+one table, not a whole-game completion percentage.
+
+Separate catalogs cover 1,489 UI entries, 299 choices and 19 bitmap captions in seven
+resources. This batch translates title mode/audio labels and both mode states.
+The 80-cell Latin keyboard and both default-name pairs remain.
+Existing saved names remain data.
+
+## Translation and discovery backlog
+
+- **Other UI:** a broader kana scan uncovered the battle-cry bank, now translated.
+  The main GB simple and colored status/error, operation-guide, loading/save
+  tables and three operation labels are now translated. Other module copies
+  still need tracing. Additional unverified candidates include
+  other module/developer text. The ending reward banner and Caramela heading
+  are now drafted. The credit fields are
+  now drafted; names and ending context still need review. The six minigame pause/counter/time banks
+  are now translated. Other minigame/image discovery remains incomplete. Some are debug strings or false
+  positives. Readers, boundaries and layout need tracing before translation.
+  The earlier longer exact-copy queue was empty because it excluded novel/short
+  text; neither scan establishes a whole-game remaining count.
+- **Title menu:** mode/audio labels and both mode states are now translated.
+  Native scope is in local/title-options-evidence/coverage.json. The Japanese
+  logo/title artwork remains part of the image backlog.
+- **Text embedded in images:** the inventory is incomplete. Known Japanese
+  examples include the opening book cover. The shared bot-detail resource 0x5A4 now
+  reads POWER; other panel copies/reuse need separate confirmation. Only 19 captions
+  across seven bitmap resources have been replaced.
+- **Language review:** terminology, transliterations and compressed wording need
+  editing in context. Native-table draft coverage does not mean final prose.
+
+## Validation backlog
+
+Title mode/audio native coverage is recorded in local/title-options-evidence/coverage.json.
+A full atlas cache match does not establish every mode, highlight or gameplay branch.
+
+POWER badge native coverage is recorded in local/power-caption-evidence/coverage.json.
+Shared resource identity does not establish every panel branch.
+
+The ending reward banner needs actual ending playback. Caramela title coverage
+is recorded in local/ending-rewards-evidence/coverage.json; the compact Gems menu
+alias remains intentional. The Book バケまる literal needs developer/fallback
+classification before editing. Native saved names remain unchanged data.
+
+All 83 new credit fields remain build/reader-validated until actual ending playback
+is observed. Review kana-based name romanizations, font fit and card animations.
+The field/pointer/width proof does not establish ending gameplay coverage.
+
+The shared shop/storage detail fields need review beyond exact offsets listed in
+local/detail-panels-evidence/coverage.json. Native coverage is distinct from the
+source/reader proof; unobserved values and empty/member branches remain QA.
+
+The Collector trade branches need review beyond the exact offsets recorded in
+local/collector-interface-evidence/coverage.json. Successful sales, equipment
+return and multiple-bot/storage contexts remain untested.
+
+A native save/quit/cold-reload round trip of a newly entered Latin name remains
+to be tested. The File A Guria default and core reset path are build-validated;
+the File B Palm default was observed on the preceding Latin checkpoint; this
+build preserves those bytes.
+
+The 60 earlier GB entries need native review except for offsets explicitly observed
+in the GB operations evidence. The earlier missing-Pak panel was observed as English,
+with an unresolved duplicate-copy identity. Hardware/transfer/error recovery
+remain untested.
+
+The 22 earlier minigame entries need native review except for exact offsets observed
+in that release's evidence.
+
+The 165 battle cries need native speaker/context review unless explicitly listed
+in this release's evidence; source slot validation does not establish gameplay
+branch coverage.
+
+The 72 earlier inventory slots remain build/layout-validated; none was
+reached natively in this regression check. Their code/format proof does not
+establish runtime drawing or gameplay branch coverage.
+
+Most full-game branches have not been played through. Review dialogue fit,
+name substitutions, pagination, scrolling and event choices in a full playthrough.
+Earlier release notes distinguish observed screens from build-only contexts;
+training success, ghost/O-control paths, overflow/discard comparisons, uncommon
+name lengths, late-game branches and hardware-specific features remain among
+the outstanding checks. Verify new changes on exact-ROM cold boots and native
+EEPROM saves; older-ROM savestates cannot establish compatibility.
+
+The machine-readable audit is translation/remaining-work-audit.json. Its source
+hash, exclusions and candidate offsets make the counts reproducible. It does
+not claim a complete image/novel-UI inventory or an overall completion percentage.

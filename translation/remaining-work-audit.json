@@ -1,0 +1,518 @@
+{
+  "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
+  "audited_current_rom_md5": "CD21BFE0B568A4A05E2A31EAB59606FD",
+  "native_table": {
+    "records": 4115,
+    "english_drafts": 4049,
+    "cut_placeholders_intentionally_untouched": [
+      647,
+      648,
+      650,
+      651,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      667,
+      669,
+      964,
+      1149,
+      1177,
+      1178,
+      1196,
+      1197,
+      1223,
+      1224,
+      1269,
+      1328,
+      1329,
+      1726,
+      1727,
+      1728,
+      1736,
+      1738,
+      1747,
+      1748,
+      1749,
+      1750,
+      1757,
+      2455,
+      2457,
+      2458,
+      2459,
+      2460,
+      2461,
+      2471,
+      2603,
+      2604,
+      2605,
+      2606,
+      2607,
+      2617
+    ],
+    "portrait_only_intentionally_untouched": [
+      1099,
+      1379,
+      1407,
+      1408,
+      1426,
+      1427,
+      1453,
+      1454,
+      1499,
+      1898,
+      1899,
+      1900,
+      1926,
+      1928,
+      1937,
+      1938,
+      1945,
+      2601
+    ],
+    "remaining_text_bearing_records": 0
+  },
+  "catalogued_choice_blocks": 299,
+  "catalogued_ui_entries": 1489,
+  "latin_keyboard": {
+    "rows": 5,
+    "columns": 16,
+    "katakana_retained": true,
+    "native_testing": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n",
+    "new_name_persistence_tested": false,
+    "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
+  },
+  "known_image_text": {
+    "translated_captions": 19,
+    "translated_resources": 7,
+    "known_remaining_example": "opening book cover and title-logo artwork; other image/copy discovery incomplete",
+    "inventory_complete": false,
+    "other_remaining_examples": [
+      "opening book cover"
+    ]
+  },
+  "untranslated_ui_copy_candidates": [],
+  "candidate_count": 0,
+  "default_name_duplicates": {
+    "translated_core_defaults": [
+      "0x893a8",
+      "0x893b4"
+    ],
+    "translated_file_module_defaults": [
+      "0x2213b4",
+      "0x2213c0"
+    ],
+    "names": [
+      "Guria",
+      "Palm"
+    ],
+    "native_status": "File B Palm observed on preceding Latin ROM; both default pairs byte-preserved in current ROM. File A Guria/core reset paths remain build-validated."
+  },
+  "limits": "Exact-copy candidates are not a total remaining-text count: false contexts, embedded suffixes and unused copies may occur. Remaining images/novel strings need an inventory. English drafts and source checks do not establish language polish or full-game runtime coverage. No overall completion percentage asserted.",
+  "completed_inventory_overlay_slots": 72,
+  "completed_interface_copy_slots": 31,
+  "interface_copy_native_observed_offsets": [
+    "0x99c20"
+  ],
+  "interface_copy_build_only_count": 30,
+  "interface_copy_native_limits": "Stars heading observed on current ROM; achievement cards blank in reference save. Twelve achievement rows, GB result and versus labels/centering remain build-only.",
+  "known_additional_visible_japanese": [
+    {
+      "context": "main title logo",
+      "text": "Japanese game-name/subtitle artwork",
+      "classification": "unchanged artwork; mode/audio option captions are now translated"
+    }
+  ],
+  "completed_battle_cry_slots": 165,
+  "completed_battle_cry_sets": 55,
+  "novel_ui_scan": {
+    "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
+    "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
+    "candidate_count": 61,
+    "candidates": [
+      {
+        "offset": "0x00095AA0",
+        "byte_length": 22,
+        "source": "キャラクタ（ＤＡＴＡ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095AE8",
+        "byte_length": 22,
+        "source": "くみあわせ（ＤＡＴＡ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B00",
+        "byte_length": 8,
+        "source": "へんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B0C",
+        "byte_length": 16,
+        "source": "キャラのへんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B20",
+        "byte_length": 10,
+        "source": "キャラげき",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B2C",
+        "byte_length": 20,
+        "source": "ロボステータスをみる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B6C",
+        "byte_length": 22,
+        "source": "パーツデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095C44",
+        "byte_length": 26,
+        "source": "くみあわせデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095D4C",
+        "byte_length": 22,
+        "source": "ソフトデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096074",
+        "byte_length": 30,
+        "source": "キャラクタのステータスへんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096178",
+        "byte_length": 14,
+        "source": "オープニング１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096188",
+        "byte_length": 14,
+        "source": "オープニング２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096198",
+        "byte_length": 14,
+        "source": "オープニング３",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961A8",
+        "byte_length": 14,
+        "source": "オープニング４",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961B8",
+        "byte_length": 14,
+        "source": "オープニング５",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961C8",
+        "byte_length": 16,
+        "source": "ミカチとうじょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961DC",
+        "byte_length": 16,
+        "source": "キャムとうじょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961F0",
+        "byte_length": 16,
+        "source": "カメのえんしゅつ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096204",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009621C",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096234",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ３",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009624C",
+        "byte_length": 8,
+        "source": "ゆうれい",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096258",
+        "byte_length": 16,
+        "source": "Ｄｒ０のかいわ１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009626C",
+        "byte_length": 16,
+        "source": "Ｄｒ０のかいわ２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096280",
+        "byte_length": 18,
+        "source": "ランナーせいちょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000962F8",
+        "byte_length": 20,
+        "source": "ステータスのへんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096310",
+        "byte_length": 38,
+        "source": "バージョン　　　　: グリア（きんぱつ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096338",
+        "byte_length": 38,
+        "source": "バージョン　　　　: パーム（わるガキ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096360",
+        "byte_length": 24,
+        "source": "おとうと？　　　　: いる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009637C",
+        "byte_length": 26,
+        "source": "おとうと？　　　　: いない",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096398",
+        "byte_length": 24,
+        "source": "ミカチ？　　　　　: いる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000963B4",
+        "byte_length": 26,
+        "source": "ミカチ？　　　　　: いない",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000963D0",
+        "byte_length": 22,
+        "source": "ロボポンのかず　　: %d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000963E8",
+        "byte_length": 22,
+        "source": "そうこないのかず　: %d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096400",
+        "byte_length": 22,
+        "source": "パールトンのＭＡＸ: %d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096418",
+        "byte_length": 22,
+        "source": "パールトンのＮＯＷ: %d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096490",
+        "byte_length": 24,
+        "source": "かいしゅう　　　　: した",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000964AC",
+        "byte_length": 30,
+        "source": "かいしゅう　　　　: していない",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000964CC",
+        "byte_length": 28,
+        "source": "バトル　　　　　　: まけた…",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000964EC",
+        "byte_length": 32,
+        "source": "バトル　　　　　　: まけていない",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0010DA0C",
+        "byte_length": 8,
+        "source": "バケまる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144C7C",
+        "byte_length": 12,
+        "source": "オープニング",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144C8C",
+        "byte_length": 10,
+        "source": "ふねのなか",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144C98",
+        "byte_length": 9,
+        "source": "1さいしょ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CA4",
+        "byte_length": 8,
+        "source": "1つづき ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CB0",
+        "byte_length": 9,
+        "source": "2さいしょ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CBC",
+        "byte_length": 8,
+        "source": "2つづき ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CD8",
+        "byte_length": 6,
+        "source": "バトル",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CE0",
+        "byte_length": 12,
+        "source": "ずかんモード",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144CF0",
+        "byte_length": 12,
+        "source": "Progじっこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144D50",
+        "byte_length": 6,
+        "source": "セリフ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144D5C",
+        "byte_length": 14,
+        "source": "サウンドテスト",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144D6C",
+        "byte_length": 12,
+        "source": "GBコンバート",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144D7C",
+        "byte_length": 6,
+        "source": "おみせ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00144D8C",
+        "byte_length": 6,
+        "source": "フラグ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED084",
+        "byte_length": 12,
+        "source": "ステージ :%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED094",
+        "byte_length": 13,
+        "source": "キャラクタ:%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0A4",
+        "byte_length": 13,
+        "source": "モーション:%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0C4",
+        "byte_length": 8,
+        "source": "こうげき",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0D0",
+        "byte_length": 8,
+        "source": "ぼうぎょ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0DC",
+        "byte_length": 8,
+        "source": "すばやさ",
+        "status": "unverified_candidate"
+      }
+    ]
+  },
+  "completed_minigame_hud_entries": 22,
+  "completed_gb_error_rows": 34,
+  "completed_gb_error_panels": 12,
+  "completed_gb_operation_entries": 60,
+  "completed_collector_interface_entries": 25,
+  "completed_detail_panel_entries": 19,
+  "completed_credit_fields": 83,
+  "completed_ending_reward_fields": 2,
+  "completed_title_option_captions": 6,
+  "completed_title_option_resources": [
+    307,
+    1003
+  ]
+}
