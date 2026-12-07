@@ -33,6 +33,9 @@ FONT = dict(zip(' ABCDEFGHIJKLMNOPQRSTUVWXYZ', [
 [17,17,10,4,10,17,17], [17,17,10,4,4,4,4], [31,1,2,4,8,16,31]]))
 
 
+# Compact apostrophe for bitmap headings such as TODAY'S MENU.
+FONT["'"] = [4, 4, 8, 0, 0, 0, 0]
+
 def caption_image(source, width, height, captions):
     if len(source) != width*height*2:
         raise ValueError('RGBA16 sprite size differs from dimensions')

@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 23 bitmap captions in nine
-resources. This batch translates four shared challenge banners.
+Separate catalogs cover 1,489 UI entries, 299 choices and 27 bitmap captions in eleven
+resources. This batch translates four bot-command HUD/menu captions.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -27,15 +27,18 @@ Existing saved names remain data.
   Native scope is in local/title-options-evidence/coverage.json. The Japanese
   logo/title artwork remains part of the image backlog.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include Japanese HUD captions in raw resources 0x331/332/333 and
-  title-logo artwork. The earlier opening-book cover claim is uncorroborated by
+  examples include title-logo artwork. Raw HUD resources 0x331/332 now have English
+  captions; resource 0x333 is a caption-free gauge. The earlier opening-book cover claim is uncorroborated by
   sampled blank/decorative views; other views remain unverified. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 23 captions
-  across nine bitmap resources have been replaced.
+  reads POWER; other panel copies/reuse need separate confirmation. Only 27 captions
+  across eleven bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Command HUD native scope is recorded in local/command-hud-evidence/coverage.json.
+Source/pixel/reader proof does not establish visible command-menu branches.
 
 Shared challenge-banner native scope is recorded in local/challenge-banners-evidence/coverage.json.
 Source crop/overlay proof does not establish observed challenge gameplay. The CI4

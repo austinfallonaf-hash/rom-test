@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `challenge-banners-alpha.bps`: current cumulative partial draft; shared challenge
+- `command-hud-alpha.bps`: current cumulative partial draft; Actions/Hunger/Stress
+  and Today's Menu plates, twenty-seven captions in eleven resources. See
+  docs/command-hud-alpha.md for precise native coverage and recovery proof.
+
+- `challenge-banners-alpha.bps`: earlier cumulative partial draft; shared challenge
   Start/Goal Met/Game Over/Time artwork, twenty-three captions in nine resources.
   See docs/challenge-banners-alpha.md for native coverage and build-only limits.
 

@@ -69,6 +69,45 @@ class IndexedGraphicsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             caption_indices(bytes(192*64),192,64,[dict(large,scale=4)])
 
+    def test_sampled_plate_rows_and_apostrophe_keep_surrounding_art(self):
+        source=b''.join(bytes([2+y%8])*128 for y in range(64))
+        row={'rect':[8,2,120,14],'translation':"TODAY'S MENU",'sample_x':1,
+             'ink_rows':[15]*7,'shadow_index':1}
+        result=caption_indices(source,128,64,[row])
+        for y in range(64):
+            self.assertEqual(result[y*128:y*128+8],source[y*128:y*128+8])
+            self.assertEqual(result[y*128+120:(y+1)*128],source[y*128+120:(y+1)*128])
+        self.assertEqual(result[:2*128],source[:2*128])
+        self.assertEqual(result[14*128:],source[14*128:])
+        for y in range(2,14):
+            self.assertEqual(result[y*128+8],source[y*128+1])
+        # Apostrophe occupies the two center pixels and one lower-left pixel.
+        for x,y in [(60,4),(60,5),(59,6)]:self.assertEqual(result[y*128+x],15)
+
+    def test_background_sampler_rejects_inside_outside_and_noninteger_columns(self):
+        row={'rect':[8,2,120,14],'translation':'ACTIONS','ink_rows':[15]*7,'shadow_index':1}
+        for sample in [8,119,-1,128,True,1.5]:
+            with self.subTest(sample=sample),self.assertRaises(ValueError):
+                caption_indices(bytes(128*64),128,64,[dict(row,sample_x=sample)])
+
+    def test_double_height_native_atlas_is_guarded_and_replaced_in_place(self):
+        original,entry,_=self.fixture();original.extend(bytes(0x2020))
+        descriptor=struct.pack('>HHHHII',3,128,64,32,0,8192)
+        original[0x100:0x110]=descriptor
+        pixels=bytes(8192);palette=bytes(original[0x110000:0x110020])
+        original[0x110020:0x112020]=pixels
+        e=dict(entry,source_descriptor_hex=descriptor.hex(),dimensions=[128,128],
+               source_blob_sha256=hashlib.sha256(palette+pixels).hexdigest(),
+               image_sha256=hashlib.sha256(pixels).hexdigest())
+        with self.directory():
+            edits=replacement(original,e,zlib.compress(pixels))
+            self.assertEqual(edits[0][0],0x110020)
+            self.assertEqual(len(edits[0][1]),8192)
+            self.assertEqual(edits[0][1][4096:],pixels[4096:])
+            bad=bytearray(original);struct.pack_into('>H',bad,0x104,48)
+            with self.assertRaises(ValueError):
+                replacement(bad,dict(e,source_descriptor_hex=bad[0x100:0x110].hex()),zlib.compress(pixels))
+
     def test_rejects_bad_captions_palette_values_and_overlap(self):
         row={'rect':[0,0,64,16],'translation':'STEREO','ink_rows':[2]*7,'shadow_index':15}
         for change in [{'translation':'stereo'},{'translation':'A'*11},{'scale':2},

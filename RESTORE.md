@@ -1,6 +1,6 @@
 # Restore this project
 
-The latest private asset snapshot is the challenge-banners-alpha split encrypted ZIP
+The latest private asset snapshot is the command-hud-alpha split encrypted ZIP
 named in `backups/README.md`. Download all parts listed in the index and the checksum files.
 Verify the part hashes, concatenate parts in the index order, verify the whole
 ciphertext hash, decrypt with the existing recovery passphrase, then verify the
@@ -31,8 +31,8 @@ Git freshness checks; a plain restored archive skips the cache step.
 Add `--check-remote` when Git metadata and network access are available.
 
 Recovery is tested in a separate empty directory, including executable modes
-and the emulator library symlink. The current source has 197 tests and verifies
-the challenge-banners-alpha ROM/BPS and reference EEPROM against the recorded hashes.
+and the emulator library symlink. The current source has 200 tests and verifies
+the command-hud-alpha ROM/BPS and reference EEPROM against the recorded hashes.
 The earlier shop snapshot remains a historical backup with 238 payload files
 and its original 71-test source suite.
 

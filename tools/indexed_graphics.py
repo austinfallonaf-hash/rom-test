@@ -60,8 +60,12 @@ def caption_indices(source, width, height, captions):
         if any(x0 < b and a < x1 and y0 < d and c < y1 for a,c,b,d in occupied):
             raise ValueError('Overlapping indexed caption rectangles')
         occupied.append((x0,y0,x1,y1))
+        sample = row.get('sample_x')
+        if sample is not None and (type(sample) is not int or not 0 <= sample < width or x0 <= sample < x1):
+            raise ValueError('Indexed background sample must be outside its caption')
         for y in range(y0,y1):
-            output[y*width+x0:y*width+x1] = bytes(x1-x0)
+            background = 0 if sample is None else source[y*width+sample]
+            output[y*width+x0:y*width+x1] = bytes([background])*(x1-x0)
         x = x0 + (x1-x0-(len(text)*6-1)*scale)//2
         y = y0 + (y1-y0-8*scale)//2
         for dy,dx,is_shadow in [(1,1,True),(0,0,False)]:
@@ -85,7 +89,7 @@ def replacement(original, entry, image):
         raise ValueError('CI4 resource descriptor differs')
     kind,width,strip_height,palette_size,relative,size = struct.unpack('>HHHHII',descriptor)
     height = 2*size//width if width else 0
-    if (kind != 3 or palette_size != 32 or strip_height != 32 or
+    if (kind != 3 or palette_size != 32 or strip_height not in (32, 64) or
             [width,height] != entry['dimensions'] or width % 64 or height % 64 or
             width*height != size*2 or size != width*strip_height):
         raise ValueError('Unexpected native CI4 atlas format')

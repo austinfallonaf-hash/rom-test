@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "1711D02BCD470ECC0E807C303E37B22F",
+  "audited_current_rom_md5": "2FB9C21990D43C6F08AE5CDE5902DA13",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 23,
-    "translated_resources": 9,
-    "known_remaining_example": "Japanese HUD resources 0x331/332/333 and title-logo artwork; other images/copies need discovery",
+    "translated_captions": 27,
+    "translated_resources": 11,
+    "known_remaining_example": "title-logo artwork; other image/copy discovery incomplete",
     "inventory_complete": false,
     "other_remaining_examples": [
       "opening-book other views unverified; sampled cover blank/decorative"
@@ -522,24 +522,31 @@
       {
         "id": 305,
         "classification": "unclassified file-action bitmap; no direct a0-create reference found"
-      },
-      {
-        "id": 817,
-        "classification": "Japanese action heading; classify native HUD use"
-      },
-      {
-        "id": 818,
-        "classification": "Japanese hunger/stress headings; classify native HUD use"
-      },
-      {
-        "id": 819,
-        "classification": "Japanese battle-meter heading; classify native HUD use"
       }
     ],
     "new_challenge_banner_resources": [
       457,
       458
     ],
-    "new_challenge_caption_count": 4
-  }
+    "new_challenge_caption_count": 4,
+    "corrected_resource_classification": [
+      {
+        "id": 817,
+        "classification": "Actions/Hunger/Stress plates, now translated"
+      },
+      {
+        "id": 818,
+        "classification": "Today's Menu plate, now translated; earlier battle-meter guess corrected"
+      },
+      {
+        "id": 819,
+        "classification": "gauge without a Japanese caption, unchanged"
+      }
+    ]
+  },
+  "completed_command_hud_captions": 4,
+  "completed_command_hud_resources": [
+    817,
+    818
+  ]
 }
