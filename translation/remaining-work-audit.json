@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "CD21BFE0B568A4A05E2A31EAB59606FD",
+  "audited_current_rom_md5": "1711D02BCD470ECC0E807C303E37B22F",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,12 +87,12 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 19,
-    "translated_resources": 7,
-    "known_remaining_example": "opening book cover and title-logo artwork; other image/copy discovery incomplete",
+    "translated_captions": 23,
+    "translated_resources": 9,
+    "known_remaining_example": "Japanese HUD resources 0x331/332/333 and title-logo artwork; other images/copies need discovery",
     "inventory_complete": false,
     "other_remaining_examples": [
-      "opening book cover"
+      "opening-book other views unverified; sampled cover blank/decorative"
     ]
   },
   "untranslated_ui_copy_candidates": [],
@@ -514,5 +514,32 @@
   "completed_title_option_resources": [
     307,
     1003
-  ]
+  ],
+  "ci4_inventory": {
+    "resource_count": 249,
+    "classification": "original atlas discovery, includes sprites/icons/unused data; not untranslated count",
+    "candidate_resources": [
+      {
+        "id": 305,
+        "classification": "unclassified file-action bitmap; no direct a0-create reference found"
+      },
+      {
+        "id": 817,
+        "classification": "Japanese action heading; classify native HUD use"
+      },
+      {
+        "id": 818,
+        "classification": "Japanese hunger/stress headings; classify native HUD use"
+      },
+      {
+        "id": 819,
+        "classification": "Japanese battle-meter heading; classify native HUD use"
+      }
+    ],
+    "new_challenge_banner_resources": [
+      457,
+      458
+    ],
+    "new_challenge_caption_count": 4
+  }
 }

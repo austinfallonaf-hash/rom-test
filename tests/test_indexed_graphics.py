@@ -56,6 +56,19 @@ class IndexedGraphicsTests(unittest.TestCase):
             self.assertIn(color,output[(4+gy)*64:(5+gy)*64])
         self.assertIn(15,output[:16*64])
 
+    def test_threefold_banner_matches_nearest_neighbor_including_shadow(self):
+        source=bytes([9])*(64*32)
+        row={'rect':[0,0,63,8],'translation':'GAME OVER',
+             'ink_rows':[2,3,4,5,6,7,8],'shadow_index':1}
+        small=caption_indices(source,64,32,[row])
+        def triple(pixels):
+            return b''.join(b''.join(bytes([v])*3 for v in pixels[y*64:(y+1)*64])*3
+                            for y in range(32))
+        large=dict(row,rect=[0,0,189,24],scale=3)
+        self.assertEqual(caption_indices(triple(source),192,96,[large]),triple(small))
+        with self.assertRaises(ValueError):
+            caption_indices(bytes(192*64),192,64,[dict(large,scale=4)])
+
     def test_rejects_bad_captions_palette_values_and_overlap(self):
         row={'rect':[0,0,64,16],'translation':'STEREO','ink_rows':[2]*7,'shadow_index':15}
         for change in [{'translation':'stereo'},{'translation':'A'*11},{'scale':2},

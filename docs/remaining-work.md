@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 19 bitmap captions in seven
-resources. This batch translates title mode/audio labels and both mode states.
+Separate catalogs cover 1,489 UI entries, 299 choices and 23 bitmap captions in nine
+resources. This batch translates four shared challenge banners.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -27,13 +27,20 @@ Existing saved names remain data.
   Native scope is in local/title-options-evidence/coverage.json. The Japanese
   logo/title artwork remains part of the image backlog.
 - **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include the opening book cover. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 19 captions
-  across seven bitmap resources have been replaced.
+  examples include Japanese HUD captions in raw resources 0x331/332/333 and
+  title-logo artwork. The earlier opening-book cover claim is uncorroborated by
+  sampled blank/decorative views; other views remain unverified. The shared bot-detail resource 0x5A4 now
+  reads POWER; other panel copies/reuse need separate confirmation. Only 23 captions
+  across nine bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Shared challenge-banner native scope is recorded in local/challenge-banners-evidence/coverage.json.
+Source crop/overlay proof does not establish observed challenge gameplay. The CI4
+inventory covers 249 original atlases, including sprites, icons and unused data;
+it is not an untranslated count. Resource 0x131 needs use/context classification.
 
 Title mode/audio native coverage is recorded in local/title-options-evidence/coverage.json.
 A full atlas cache match does not establish every mode, highlight or gameplay branch.

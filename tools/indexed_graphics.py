@@ -50,7 +50,7 @@ def caption_indices(source, width, height, captions):
         x0, y0, x1, y1 = row['rect']
         text, scale = row['translation'], row.get('scale', 1)
         inks, shadow = row['ink_rows'], row['shadow_index']
-        if (type(scale) is not int or scale not in (1, 2) or not text or
+        if (type(scale) is not int or scale not in (1, 2, 3) or not text or
                 any(c not in FONT for c in text) or
                 not 0 <= x0 < x1 <= width or not 0 <= y0 < y1 <= height or
                 len(text)*6*scale > x1-x0 or 8*scale > y1-y0 or
