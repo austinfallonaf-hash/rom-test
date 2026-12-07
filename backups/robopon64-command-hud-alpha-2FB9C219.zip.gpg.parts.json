@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "afb09a538e7e76ba60b02efb071fb6e4f2da2672",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-command-hud-alpha-2FB9C219.zip.gpg",
+    "bytes": 235931145,
+    "sha256": "194da5200bc08b0c751982412cc9fe4a47294ba43d89cd5b329adcd43268bd43"
+  },
+  "plaintext": {
+    "filename": "robopon64-command-hud-alpha-2FB9C219.zip",
+    "bytes": 235931032,
+    "sha256": "3f1f3f50728399609b7888d9082f5b5ed5e2f19b63c1c4590ebfb18b46400540"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-command-hud-alpha-2FB9C219.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "f1c00b6bcc7d50fdf33b4d7a40b431fea81577d422c11f97e6d06afef2506315"
+    },
+    {
+      "filename": "robopon64-command-hud-alpha-2FB9C219.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "68b55aab35597e0a24f1ad851546ad107dd7bf78657a561eca6374c3ad219b41"
+    },
+    {
+      "filename": "robopon64-command-hud-alpha-2FB9C219.zip.gpg.part003",
+      "bytes": 34604553,
+      "sha256": "df04c82c5a1f2479ddfafe944a66433a4a62e3541fc8c65dc790983ccf748352"
+    }
+  ]
+}
