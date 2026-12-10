@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "D15F694026862F2489125C7B6685C2B8",
+  "audited_current_rom_md5": "C4F20FCE0EDC5DB734F4A0A647BDF4F2",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 32,
-    "translated_resources": 14,
-    "known_remaining_example": "CI8 book-label artwork resources0x300/301; live context/UV mapping unverified",
+    "translated_captions": 40,
+    "translated_resources": 16,
+    "known_remaining_example": "CI8 impact graphic0x314 and environment signs0x101; use/context review incomplete",
     "inventory_complete": false,
     "other_remaining_examples": [
       "CI8 impact graphic0x314; environment signs0x101 need review",
@@ -571,12 +571,12 @@
       {
         "id": 768,
         "literal": "7つ海 / の伝説",
-        "classification": "book-label artwork; live context/UV unverified"
+        "classification": "translated book-label texture; see current native coverage"
       },
       {
         "id": 769,
         "literal": "7つ海 / の伝説",
-        "classification": "similar book-label artwork; live context/UV unverified"
+        "classification": "translated book-label texture; see current native coverage"
       },
       {
         "id": 788,
@@ -588,5 +588,27 @@
         "classification": "environment sign lettering requires reading and context"
       }
     ]
+  },
+  "completed_book_label_artwork": {
+    "resources": [
+      768,
+      769
+    ],
+    "semantic_fields": 1,
+    "caption_lines": 8,
+    "translation": "Legend of the Seven Seas",
+    "model_texture_pairs": [
+      [
+        330,
+        768
+      ],
+      [
+        331,
+        769
+      ]
+    ],
+    "coverage": "local/book-labels-evidence/coverage.json",
+    "native_closed_cover_title_observed": true,
+    "both_model_variants_verified": false
   }
 }

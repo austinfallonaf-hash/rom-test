@@ -6,10 +6,11 @@ For a resumed cloud workspace, start with [RESUME.md](RESUME.md). Run
 to detect a checkout that is behind GitHub and verify the current release/save.
 `PROJECT_STATE.json` identifies the current catalogs and recovery checkpoint.
 
-The current Ready banner alpha translates the shared challenge Ready graphic.
-Coverage is 4,049 native drafts, 1,489 UI entries, 299 choices and thirty-two bitmap
-captions across fourteen resources. The English title, Latin keyboard/defaults and
-earlier work remain. Other images, contextual editing and full-game QA remain.
+The current book labels alpha translates Legend of the Seven Seas on two book
+texture variants, preserving their plates and screws. Coverage is 4,049 native
+drafts, 1,489 UI entries, 299 choices and forty bitmap lines in sixteen resources.
+Other images, contextual editing and full-game QA remain. Historical encrypted
+snapshots stay under published release history; HEAD keeps the newest two.
 See [what remains](docs/remaining-work.md) and [recovery instructions](backups/README.md).
 
 The earlier bed/save build verified an in-game save and cold reload of file A,
@@ -17,8 +18,8 @@ retaining day 2, 500G, the player name and Merlin. Later builds load that native
 save for testing, starting from a cold boot. Old-build emulator savestates are
 not used for validation.
 
-Apply [the cumulative Ready banner BPS](releases/ready-banner-alpha.bps) to the exact
-original ROM. Do not stack earlier patches. See [Ready banner notes](docs/ready-banner-alpha.md) for the new coverage and
+Apply [the cumulative book labels BPS](releases/book-labels-alpha.bps) to the exact
+original ROM. Do not stack earlier patches. See [book labels notes](docs/book-labels-alpha.md) for the new coverage and
 [simulator and gardening notes](docs/simulator-alpha.md)
 for provenance, tested coverage and limitations, and [shop coverage and validation
 notes](docs/shop-alpha.md), [Moon Blue coverage](docs/moon-blue-alpha.md),
@@ -53,13 +54,13 @@ python -m tools.build_story local/original.z64 \
   --menu translation/ending-rewards-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json \
   --layout translation/ending-rewards-layout.json \
-  --graphics translation/ready-banner-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/ready-banner-alpha.z64 --patch local/ready-banner-alpha.bps
+  --graphics translation/book-labels-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/book-labels-alpha.z64 --patch local/book-labels-alpha.bps
 python -m unittest discover -s tests -v
 ```
 
 The builder checks the entire original hash, each source byte sequence, byte
-budgets, and overlapping edits. It creates `local/ready-banner-alpha.z64` and
-`local/ready-banner-alpha.bps`, preserving the original. Apply the BPS to the exact
+budgets, and overlapping edits. It creates `local/book-labels-alpha.z64` and
+`local/book-labels-alpha.bps`, preserving the original. Apply the BPS to the exact
 original using a standard BPS patcher. Battle HUD strings lie inside CIC-6102 checksum coverage. The explicit flag
 repairs CRC1/CRC2, preserving bootcode and other header fields. The launcher
 generates an isolated profile preserving the emulator's EEPROM/game settings.
@@ -76,7 +77,7 @@ terminal, run `tools/start-display.sh` (display `:7`, no TCP listener). In anoth
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH=/workspace/rom-test/local/ready-banner-alpha.z64 \
+ROM_PATH=/workspace/rom-test/local/book-labels-alpha.z64 \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```

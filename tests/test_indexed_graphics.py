@@ -90,6 +90,18 @@ class IndexedGraphicsTests(unittest.TestCase):
             with self.subTest(sample=sample),self.assertRaises(ValueError):
                 caption_indices(bytes(128*64),128,64,[dict(row,sample_x=sample)])
 
+    def test_sampled_row_preserves_column_gradient_and_rejects_conflicting_samples(self):
+        source=bytes(x%14+1 for y in range(64) for x in range(128))
+        row={'rect':[8,20,120,32],'translation':'LEGEND','sample_y':10,
+             'ink_rows':[15]*7,'shadow_index':1}
+        result=caption_indices(source,128,64,[row])
+        self.assertEqual(result[:20*128],source[:20*128])
+        self.assertEqual(result[32*128:],source[32*128:])
+        self.assertEqual(result[20*128+8:20*128+120],source[10*128+8:10*128+120])
+        for sample in [20,31,-1,64,True,1.5]:
+            with self.assertRaises(ValueError):caption_indices(source,128,64,[dict(row,sample_y=sample)])
+        with self.assertRaises(ValueError):caption_indices(source,128,64,[dict(row,sample_x=1)])
+
     def test_double_height_native_atlas_is_guarded_and_replaced_in_place(self):
         original,entry,_=self.fixture();original.extend(bytes(0x2020))
         descriptor=struct.pack('>HHHHII',3,128,64,32,0,8192)

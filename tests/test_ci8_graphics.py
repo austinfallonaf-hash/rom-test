@@ -96,3 +96,25 @@ class Ci8GraphicsTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'transparent'):replacement(changed,e,image)
             row=dict(entry['captions'][0],ink_rows=[256]*7)
             with self.assertRaises(ValueError):replacement(original,dict(entry,captions=[row]),image)
+
+    def test_128_row_opaque_book_atlas_samples_background_and_preserves_other_tiles(self):
+        original,entry,_=self.fixture()
+        width,height=128,128
+        pixels=bytes((x//8+y//16)%200+1 for y in range(height) for x in range(width))
+        raw=tile_ci8(pixels,width,height);palette=b'\xff\xff'*256
+        original[0x110000:]=palette+raw
+        descriptor=struct.pack('>HHHHII',2,width,height,512,0,len(raw))
+        original[0x100:0x110]=descriptor
+        row={'rect':[16,70,100,82],'sample_y':67,'translation':'LEGEND',
+             'ink_rows':[200]*7,'shadow_index':201}
+        e=dict(entry,dimensions=[width,height],source_descriptor_hex=descriptor.hex(),
+               source_blob_sha256=hashlib.sha256(palette+raw).hexdigest(),
+               image_sha256=hashlib.sha256(raw).hexdigest(),captions=[row])
+        with self.directory():
+            edits=replacement(original,e,zlib.compress(raw))
+            with self.assertRaisesRegex(ValueError,'transparent'):
+                replacement(original,dict(e,captions=[dict(row,sample_y=None)]),zlib.compress(raw))
+        result=tile_ci8(edits[0][1],width,height,unpack=True)
+        self.assertEqual(result[:70*width],pixels[:70*width])
+        self.assertEqual(result[82*width:],pixels[82*width:])
+        for x in range(16,100):self.assertEqual(result[70*width+x],pixels[67*width+x])

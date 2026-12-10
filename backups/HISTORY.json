@@ -1512,6 +1512,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6b93ce00fc8abdbe994789f699167a5d9e9521f7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8fba5ae3f8b36f83e8ac17adc43326e957d725e5",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "30ddb376e3f0e3b90d0d3959fd22eb6046f126b2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c1e36660cb189f8cc75053f47b4682278f186256",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e561179a41fca0c8d500c7b7212be723258c0cef",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4e03c084cba7b3ef9e8e6ece45ef8ae81bd22547",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-logo-alpha-61EA20B5.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d451fe5aebba48cd4af000f5af5a4a23a6a67e13",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
     "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "b17373d79c17abd6132d894b7e0bfaaa42ad9193",

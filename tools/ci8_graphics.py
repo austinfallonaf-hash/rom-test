@@ -1,4 +1,4 @@
-"""Guarded in-place CI8 captions in original 32-row banner resources."""
+"""Guarded in-place CI8 captions in verified banner and book-label formats."""
 import hashlib
 import struct
 import zlib
@@ -31,10 +31,9 @@ def replacement(original, entry, image):
     if len(descriptor) != 16 or descriptor.hex() != entry['source_descriptor_hex']:
         raise ValueError('CI8 resource descriptor differs')
     kind, width, strip_height, palette_size, relative, size = struct.unpack('>HHHHII', descriptor)
-    # Other CI8 atlas heights found during discovery are not patchable yet.
-    if (kind != 2 or palette_size != 512 or strip_height != 32 or
-            [width, 32] != entry['dimensions'] or not width or width % 64 or
-            size != width*32):
+    if (kind != 2 or palette_size != 512 or strip_height not in (32,128) or
+            [width, strip_height] != entry['dimensions'] or not width or width % 64 or
+            size != width*strip_height):
         raise ValueError('Unexpected native CI8 banner format')
     start, end = DATA_BASE+relative, DATA_BASE+relative+palette_size+size
     blob = original[start:end]
@@ -62,10 +61,11 @@ def replacement(original, entry, image):
             len(image) != size or image != blob[palette_size:] or
             hashlib.sha256(image).hexdigest() != entry['image_sha256']):
         raise ValueError('Recovered CI8 pixels differ')
-    source = tile_ci8(image, width, 32, unpack=True)
-    pixels = caption_indices(source, width, 32, entry['captions'], palette_entries=256)
+    source = tile_ci8(image, width, strip_height, unpack=True)
+    pixels = caption_indices(source, width, strip_height, entry['captions'], palette_entries=256)
     palette = struct.unpack('>256H', blob[:512])
-    if palette[0] & 1 or any(not palette[v] & 1 for row in entry['captions']
+    needs_zero = any(row.get('sample_x') is None and row.get('sample_y') is None for row in entry['captions'])
+    if (needs_zero and palette[0] & 1) or any(not palette[v] & 1 for row in entry['captions']
                            for v in [row['shadow_index'], *row['ink_rows']]):
         raise ValueError('CI8 caption needs transparent background and opaque ink')
-    return [(start+512, tile_ci8(pixels, width, 32))]
+    return [(start+512, tile_ci8(pixels, width, strip_height))]
