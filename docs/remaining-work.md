@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 31 bitmap caption lines in thirteen
-resources. This batch translates the main title and subtitle.
+Separate catalogs cover 1,489 UI entries, 299 choices and 32 bitmap captions in fourteen
+resources. This batch translates the shared Ready banner.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -30,12 +30,20 @@ Existing saved names remain data.
   lettering. Raw HUD resources 0x331/332 now have English
   captions; resource 0x333 is a caption-free gauge. The earlier opening-book cover claim is uncorroborated by
   sampled blank/decorative views; other views remain unverified. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 31 caption lines
-  across thirteen bitmap resources have been replaced.
+  reads POWER; other panel copies/reuse need separate confirmation. Only 32 captions
+  across fourteen bitmap resources have been replaced.
+- **CI8 image discovery:** 601 atlases are indexed, including sprites and unused
+  material. Resources 0x300/301 contain Japanese book-label lettering (7つ海 / の伝説);
+  live context and UV mapping remain unverified. Resource 0x314 has グキッ impact
+  lettering; 0x101 has environment signs requiring review. These counts are not
+  remaining translation totals.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Ready banner native scope is local/ready-banner-evidence/coverage.json.
+Six original full-texture initializers do not establish observed challenge gameplay.
 
 Title-logo native coverage is recorded in local/title-logo-evidence/coverage.json.
 The final static title is observed; wider animation/attract/versus branches remain QA.

@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "61EA20B5F8CDAA2AC3A70825C484B78E",
+  "audited_current_rom_md5": "D15F694026862F2489125C7B6685C2B8",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,12 +87,13 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 31,
-    "translated_resources": 13,
-    "known_remaining_example": "resource0x131 file-action use unclassified; other image/copy discovery incomplete",
+    "translated_captions": 32,
+    "translated_resources": 14,
+    "known_remaining_example": "CI8 book-label artwork resources0x300/301; live context/UV mapping unverified",
     "inventory_complete": false,
     "other_remaining_examples": [
-      "opening-book other views unverified; sampled cover blank/decorative"
+      "CI8 impact graphic0x314; environment signs0x101 need review",
+      "other image/copy/encoding discovery incomplete"
     ]
   },
   "untranslated_ui_copy_candidates": [],
@@ -553,5 +554,39 @@
     "subtitle": "CARAMEL OF THE SEVEN SEAS",
     "unchanged_64_badge": 1001,
     "design": "simple English bitmap lettering replaces original Japanese mechanical logo/ribbon"
+  },
+  "completed_ready_banner": {
+    "resource_id": 456,
+    "caption": "READY",
+    "original": "よーい",
+    "original_init_copies": 6,
+    "live_context": "see local/ready-banner-evidence/coverage.json"
+  },
+  "ci8_inventory": {
+    "resource_count": 601,
+    "classification": "original atlas discovery including sprites/icons/unused material; not an untranslated count",
+    "evidence": "local/ready-banner-evidence/ci8-inventory.json",
+    "rendering_limit": "derived logical height from byte count; native tile/UV/context validation incomplete outside patched32-row banner",
+    "candidates": [
+      {
+        "id": 768,
+        "literal": "7つ海 / の伝説",
+        "classification": "book-label artwork; live context/UV unverified"
+      },
+      {
+        "id": 769,
+        "literal": "7つ海 / の伝説",
+        "classification": "similar book-label artwork; live context/UV unverified"
+      },
+      {
+        "id": 788,
+        "literal": "グキッ",
+        "classification": "impact sound-effect artwork; context unverified"
+      },
+      {
+        "id": 257,
+        "classification": "environment sign lettering requires reading and context"
+      }
+    ]
   }
 }

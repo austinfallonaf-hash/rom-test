@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **title-logo-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus thirty-one bitmap caption lines. This is a partial English draft. See `docs/title-logo-alpha.md` for precise runtime coverage.
+Current milestone: **ready-banner-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus thirty-two bitmap captions. This is a partial English draft. See `docs/ready-banner-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -14,7 +14,7 @@ python -m tools.check_workspace --check-remote --require-save
 python -m unittest discover -s tests -q
 ```
 
-The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS and reference EEPROM without changing files. The current suite has 205 tests. Fetching does not update a stale checkout: compare `git log --oneline HEAD..origin/codex/verified-workspace-recovery` after fetching before merging or switching. Omit `--check-remote` for an offline archive and confirm freshness separately.
+The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS and reference EEPROM without changing files. The current suite has 210 tests. Fetching does not update a stale checkout: compare `git log --oneline HEAD..origin/codex/verified-workspace-recovery` after fetching before merging or switching. Omit `--check-remote` for an offline archive and confirm freshness separately.
 
 ## Rebuild
 
@@ -22,16 +22,16 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 python -m tools.build_story local/original.z64 \
   --menu translation/ending-rewards-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/ending-rewards-layout.json \
-  --graphics translation/title-logo-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/title-logo-alpha.z64 --patch local/title-logo-alpha.bps
+  --graphics translation/ready-banner-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/ready-banner-alpha.z64 --patch local/ready-banner-alpha.bps
 ```
 
-Apply `releases/title-logo-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `61EA20B5`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/ready-banner-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `D15F6940`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-61EA20B5.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-D15F6940.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -39,7 +39,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/title-logo-alpha.z64" \
+ROM_PATH="$PWD/local/ready-banner-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -75,50 +75,55 @@ from these generated test copies.
 
 ## Next work
 
-ROBOPON and CARAMEL / OF THE / SEVEN SEAS replace the Japanese title artwork in
-raw RGBA16 resources 0x3E7/0x3E8. The mechanical Japanese lettering and subtitle
-ribbon are redrawn as simple English bitmap text; the separate 0x3E9 64 badge,
-background, mode/audio options, code and previous translation stay exact. Native
-64x32 tile packing needs no runtime loader changes. Only 65536/36864 original
-pixel bytes change. The initial two-line subtitle overlapped the badge; the final
-three-line version is reviewed on the exact final ROM.
+Shared raw CI8 resource 0x1C8 now reads READY. The original 512-byte palette,
+descriptor and 4096-byte allocation stay in place. Six independent challenge
+modules create its full 128x32 texture at x110 / initial y-32 with full alpha,
+immediately before the Start resource. Their source initializers and independent
+overlay mappings remain guarded. No Ready crop, runtime decoder or renderer change
+is needed. Other original atlas heights remain discovery-only; the CI8 patcher
+intentionally accepts only the verified 32-row banner format.
 
-Exact ROM 61EA20B5F8CDAA2AC3A70825C484B78E cold-boots from an isolated native
-EEPROM. The final title visibly reads ROBOPON and CARAMEL / OF THE / SEVEN SEAS,
-with every line to the left of the original 64 badge. Both complete title caches
-(65536/36864 bytes) and the unchanged badge cache (24576 bytes) equal their final
-ROM allocations exactly. The static title is observed; wider animation, attract,
-VS and ending branches are not claimed. An exploratory earlier iteration with
-two subtitle lines overlapped the badge; the final three-line version corrects it.
-Native File A retains day 2 / 500G, saved player name グリアああ and Merlin's
-HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Existing saved Japanese
-names remain data. No new name/item, gameplay progress, in-game save, savestate,
-old-ROM state or forced RAM write is used. Both exploratory and final runs exit
-normally with reference/default/runtime EEPROMs unchanged. Earlier command/HUD,
-challenge, ending/credit, language and hardware/full-game QA limits remain.
+Exact ROM D15F694026862F2489125C7B6685C2B8 cold-boots from an isolated native
+EEPROM. File A retains day 2/500G, saved player name グリアああ and Merlin's
+HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. The bot-roster Task
+column is inspected with Right, C-right and D-pad right; no assignment panel or
+challenge sequence is reached. Ready resource 0x1C8 is absent from the final
+100-slot cache inspection. The new READY caption remains build/init-validated;
+no live Ready/startup/animation or six-module gameplay coverage is claimed.
+No task assignment, training charge, match, gameplay progress, name/item change,
+in-game save, savestate, old-ROM state or forced RAM write occurs. Normal exit
+leaves reference/default/runtime EEPROMs identical. Saved Japanese names stay
+data. Earlier command/HUD, challenge, ending/credit, language and hardware/full-game
+QA limits remain.
 
-All 205 tests pass in source and fresh recovery. Five new cases cover multi-tile
-RGBA16 order, explicit clearing/preservation, source/stream/alias/format guards
-and fivefold glyph/shadow scaling. Independent Flips and actual-ROM proof preserve
-the previous ROM/BPS, 64 badge, full raw directory and all other ROM bytes.
+All 210 tests pass in source and fresh recovery. Five new cases cover CI8 tile
+corners/partial final strips, high palette indices/gradient and old CI4 limits,
+in-place dispatch, source/format/stream guards and alpha/alias rejection. The
+actual-ROM proof reproduces the previous title-logo ROM/BPS, permits only 4096
+pixel bytes, preserves every other byte and independently applies the BPS.
 
-Continue unclassified resource 0x131 file-action use, other image/encoding discovery,
-other book views and contextual language review. Command/challenge native branches,
-ending/credits and names, Collector sales, Latin-name persistence, hardware/GB and
-full-game QA remain. Existing saved Japanese names remain data. Neither the 249-atlas
-inventory nor the 61 unverified kana candidates is a remaining translation count.
+New CI8 discovery covers 601 original atlases, including sprites/icons/unused art;
+this is not an untranslated count. Resources 0x300/301 contain Japanese book-label
+art (7つ海 / の伝説), with live context/UV mapping unverified. Resource 0x314 has
+グキッ impact lettering; 0x101 contains signs needing reading/context review. Raw
+0x131 file-action use is still unclassified. Earlier blank/decorative book captures
+do not identify these new texture candidates. Other encodings/images, contextual
+language review, command/challenge gameplay, ending/credits/names, Collector sales,
+Latin-name persistence and hardware/GB/full-game QA remain. Saved names stay data.
 
-On Cloud resume run python -m tools.restore_git_cache FIRST. The unchanged immutable
-local/command-hud-evidence/git-ram-cache.json ledger covers 28 historical ciphertexts
-and references the collector canonical ledger. The RAM cache is disposable and
-restored directly from canonical GitHub within the existing 2400MiB bound. Source,
-refs/index, private assets and current/preceding snapshots stay persistent. The
-Cloud comparison can start an incomplete persistent fetch before the helper runs;
-the helper removes inactive incomplete packs only after checking process activity.
+Run python -m tools.restore_git_cache FIRST after Cloud resume. New immutable
+local/ready-banner-evidence/git-ram-cache.json covers 31 historical ciphertexts
+and references the unchanged collector canonical ledger. A 36-ciphertext-only
+pack was independently verified, split into 33 persistent/3 RAM objects and checked
+in isolated directories before the full staging copy was removed. This freed
+274847728 persistent bytes, preserving source/refs/index/current recovery data.
+The helper's 2400MiB bound stays unchanged and now has less than 6MiB raw-object
+headroom. Check persistent/RAM storage before the next checkpoint; do not blindly
+evict/refetch cached objects or increase the bound without staging-space checks.
 
-Keep current title-logo and preceding command-hud snapshots/restores. Before removing
-superseded challenge-banners recovery, verify source/canonical/manifests/extras, a
-clean new restore and independent BPS reproduction. Preserve original/current/preceding
-ROMs and unmatched variants, historical recipes/research gzip. Stage archives and
-fresh restoration in /dev/shm, then move the verified recovery tree persistent and
-recheck. Never load old-ROM states or force gameplay RAM for validation.
+Keep current ready-banner and preceding title-logo snapshots/restores. Older
+command-hud cleanup needs source/canonical/manifests/extras verification, new clean
+recovery and independent BPS reproduction first. Preserve original/current/preceding
+ROMs, unmatched variants and historical recipes/research gzip. RAM-stage archive,
+encrypt/decrypt and fresh restoration, then copy persistent and recheck before
+removing the redundant RAM tree. Never load old-ROM states or force gameplay RAM.

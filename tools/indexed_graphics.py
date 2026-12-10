@@ -41,8 +41,10 @@ def pack_ci4(pixels, width, height):
     return bytes(output)
 
 
-def caption_indices(source, width, height, captions):
-    if len(source) != width * height or any(v > 15 for v in source):
+def caption_indices(source, width, height, captions, *, palette_entries=16):
+    if type(palette_entries) is not int or palette_entries not in (16, 256):
+        raise ValueError('Unsupported indexed palette size')
+    if len(source) != width * height or any(v >= palette_entries for v in source):
         raise ValueError('Invalid indexed source pixels')
     output = bytearray(source)
     occupied = []
@@ -54,8 +56,8 @@ def caption_indices(source, width, height, captions):
                 any(c not in FONT for c in text) or
                 not 0 <= x0 < x1 <= width or not 0 <= y0 < y1 <= height or
                 len(text)*6*scale > x1-x0 or 8*scale > y1-y0 or
-                len(inks) != 7 or any(type(v) is not int or not 1 <= v <= 15 for v in inks) or
-                type(shadow) is not int or not 1 <= shadow <= 15):
+                len(inks) != 7 or any(type(v) is not int or not 1 <= v < palette_entries for v in inks) or
+                type(shadow) is not int or not 1 <= shadow < palette_entries):
             raise ValueError('Invalid or oversized indexed caption')
         if any(x0 < b and a < x1 and y0 < d and c < y1 for a,c,b,d in occupied):
             raise ValueError('Overlapping indexed caption rectangles')
