@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "500eb21c9e72f7f937dc0f48efd4dd24f8e2e9a4",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-ready-banner-alpha-D15F6940.zip.gpg",
+    "bytes": 246631929,
+    "sha256": "4b95482d54b8b01c66008c3e63a019d329da947ac1ecf07660c9f7368074fc0b"
+  },
+  "plaintext": {
+    "filename": "robopon64-ready-banner-alpha-D15F6940.zip",
+    "bytes": 246631815,
+    "sha256": "49e2ca3ea03486ba7cdbd5d4ad433edc253cc318854a6a8a65d47b85fa694cf9"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-ready-banner-alpha-D15F6940.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "72cab35ba66d850a578930ec7f4e3d2db42381b471992d3c71998110dbe035d1"
+    },
+    {
+      "filename": "robopon64-ready-banner-alpha-D15F6940.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "d2ef318cbfc0db7e7e90696956c62487d5ca3f86ba408298dcf51ba861f32504"
+    },
+    {
+      "filename": "robopon64-ready-banner-alpha-D15F6940.zip.gpg.part003",
+      "bytes": 45305337,
+      "sha256": "f586153a482adf85f876ed7574324929085ef1e7ab580ccb8fb510dd8be205f0"
+    }
+  ]
+}
