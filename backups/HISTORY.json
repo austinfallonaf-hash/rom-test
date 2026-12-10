@@ -1,0 +1,1613 @@
+{
+  "files": {
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4412d2ac67d7729c270a211dfa5d9cb9b920b1b5",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cb3dab47698282c236989b0512232f59749ce9dd",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ebdf5b681e011e4c5a106b240abff9353c5d4bf3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "65c50c1bb8b75e82a85c4fb20ac0bb27ec768693",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "40aa6fd730f44ba1b71816ae897c5829a85d257f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-cries-alpha-6AB6A070.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1fb18e1f7de8296cf8acf81aa1fa8019fd09905b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-hud-alpha-7A9FF097.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bb07c1ccb32e875469de391210d9a09ebf8fe8e7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-hud-alpha-7A9FF097.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ae794a08b9013f42519be24703f9b0fa394f8bab",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-hud-alpha-7A9FF097.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a2bd2e3f81bbce8110f8ee73a24546f223721a9a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-moves-alpha-79D7C6D9.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a125641750cc74a1d9c88a14cf9a945fea489fac",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-moves-alpha-79D7C6D9.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7f446a7e87e0363f53cb5ae617eeb871f8aa44f7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battle-moves-alpha-79D7C6D9.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ea1ea042a0c5cde4267142cb9c448a8eedf972ec",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battler-dome-alpha-93E5FFD1.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d27f71ebb6ebee491eb7278c559ccf21587fdad4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battler-dome-alpha-93E5FFD1.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "fafa21091a2273e95bf205f8a29453f6cb28fe32",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-battler-dome-alpha-93E5FFD1.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0c2f493d45879c81e2e93b28508bcd619be042a3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-blue-pass-alpha-A1FA9CE0.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5224331b68e359692319960d803a1551e3084ef8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-blue-pass-alpha-A1FA9CE0.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "98799acf213f19296c03d97969ff892b939586d6",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-blue-pass-alpha-A1FA9CE0.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b205b2f59e3e2a84fb8678b99ae5ef629d614629",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bf2cb2af2debfe27cc84041ad0185c5d05c1e868",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b548605e8b845fb3458ebf4845d610d190ce3775",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3f571fd8d7d4a49a43cb50e4168d09e52ca33860",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cd560691fd30c80d5656baee51f657aa56245a73",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "439ceb0ae885671725b1c39b49450bd1a78c89b7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-book-interface-alpha-D85FAF7B.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1b98c1d99d859a9cf3d41cd5ea013744c9f60c93",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4176a90e4efff9a3ed51acdf7661ec2c86280802",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "57137ded06c4e7705dca6b79ff465569b0da851a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cbf5bbc86a674de557b92b932456127d32894c2c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a4d500ac9adae70e80ffcd4b3670be26a5013a69",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0c73deeeb3cd73c47dbead4ee9aaf1d1ad7c6d85",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-book-alpha-6AB9FC59.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c3d037ba52fe9aa2c2b8d8ea524e4027291b84b4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-food-alpha-DE539AAB.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c90b7f1a070c095c3b2ee7110e3c55d94547b65f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-food-alpha-DE539AAB.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f071bf12415b61adcced6462b8b3e201141768d3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-food-alpha-DE539AAB.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3431bd805311519e4b41be46da782f0a65be35dc",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-interaction-alpha-83F535F2.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9f7579570c3286d87806e395c0727cd6ef399b8b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-interaction-alpha-83F535F2.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ad929c318f4b0184a357f690af90f9c4c16a9e6a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-interaction-alpha-83F535F2.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5e7744789bf922e3d28804e619e246ee5740c195",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d55e66e60a62b68047458fc0f4fbff77a38545b1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c1d50a7839aa2c43206fa6dd0fd1281978edcc94",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f152e6214a1698b1f338604a828c8ac15ca2d804",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0d59fdf2f592483396f36000b6a1d91cebae216d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "23a936f0b07488f8ee9f2a75be51b0f25dd03dbb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-bot-reactions-alpha-84DFA87A.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2db6595c00bad9314b8c90b72d90ae597ae5a425",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "59f5acdc06566dcbcd5bb51bfe671c18eccff86a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "83c7251ddf91da4b261caff4dc2437d8580f26d2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ffaf5a3c85f44fe1650b056c54f7703948b540e5",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "64a3b1d05a8d1b97aa7429233c01dbcd652951a3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4951c6c659457e58013d206b4d09afb4c382a84a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "435c1131c10da9e64703192e3678a9cd00aee5da",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-challenge-banners-alpha-1711D02B.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "02aefcb007db57e90574742394460070f09d2afb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7b2f6e90ed02ce30472df903c893dd48e2eac90f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1abc8aa4dedd642fca85349eb07c0d497bf3af15",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "34c5745a79aa51ab90d6ed49d9f1706df38416c1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f4824fe9311cddb5eee60228a68e744b0f7155f7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9cfdcd8bd5cee0948e98ac6412114c6b22b0732a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-chore-dialogue-alpha-40285335.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5fab06c75ed1c31e60bdf194a1b6793c54990a67",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d0dc814b3204b5c144b2135a09a6e956e33cd7ee",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d366806b3626eb33d3abbf166138a6acc46d9d80",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bc18aab276860ee4447f5bf4c522ad334605cb41",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0e9aafe7685ea1637d97bb06fb4baf737823823f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e7871576be8bd287746600b563e2dec0e2c35014",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a4d8303342973ca25a982422d4310a189ba0d339",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-collector-interface-alpha-39B0D972.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4db102cceb99e4a0bc8085e7df241e228832641d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3c82187361aaabf4df2578c04ca44e1453c580d1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "055a87394e009ec35753948b2770a36e6e935fa1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "336b6af89cab910b03277c428bd969a85c77befb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0b26fba3f09a0ee779354530504b40d9d42ccd84",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "32fd1e999955170eccd077bad05d683f616be1c2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e159178acfa19e5f19be8dfaa82a108b740c2aba",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-command-hud-alpha-2FB9C219.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ff73ea47eb195bab9a49b5b792897112e8cdb474",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "85383d596fe6f2e829c40f49b0825c8a0afcacc9",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7afa1ba47491a6bd39f188b80abd414b1121bd8a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2439fee5d4f1e9b58abf5df52f3365a518842542",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ab86cb4371922ce38370721daa7a6e6a464d74d4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "19959182f4caae2ee7f3bdcbe4f4e9df86c63343",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "194926e5de40473be299cae92c3eb8a2f6480292",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-credits-alpha-B29C7F33.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c314bf6a897b5c33b4c683f209e41f8db3ba02e8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b4e1ee1a1e1c38fbc9c88177b763ff86cf1c03fe",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "027666b3ea3ef80ab60531cbd42d53bfcddeb088",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cb433b6342e2f62702461f62a159cf1c32ef9e45",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ad7c2f325aff1677e166757816588974a1526922",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cebd164a79d282f42914ac2d5198c399c2caeb22",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2275d9e4dbd8b310e158dfd14a5b3a948154c237",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-detail-panels-alpha-308B6A7D.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8ac110a8326497a1aefd4d95b3816af17980e97e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "fb47980c9310daa0de579cce40b18e0bf852933e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2df24d6ddccac0c544b7f422a3575b32c0923714",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c2e266ff3d6a7efd182657f512ef3587cb9c3d11",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "467904c79dde5a11950f42e350f8c514b6fe5d90",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3fb89adf3d6063feadeab796267fcbe6fc9a885b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e37845c5ca71292b02fea478ef313c3366181fc2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2192e11820c86c142aaf6e40f3e97596c56a3825",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "21e656b4f4c2a2324458c94d64e1768182475ecf",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "475cf588f01234f93f302efa6ef5938ca567aad6",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "59e9dbc7f97065e18a7f49895663b9f468bb5218",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "131f557940d9623011abf23c37bbfa81c3b46ef8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c16832d8fbc5b07d550b5f64ec5c03dc608b0ff0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-equipment-labels-alpha-89C91C55.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "58065a6be86545a9382c5dbf4e5f7036c2c45476",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1b584ef59a0393b7cce23ed3e35c7b0082a2f407",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "355f3f9c31202435110a7bbf98f5515311bfec87",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e19044bf45849122b98b327408ad3171dfbf7f5d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ef4210d20c15ae5b7420e807f1f2700a2917fd26",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d025c9cd595c83735d91b000d5875c517b29c003",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-evolution-interface-alpha-267BE64B.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "20098a46b743614fec41080917ed2774ec9455fe",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3377661ae22dee21d9c60c5f9c9af16600182743",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "507438423836cafb36e91f4f8b344070832a22ae",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "56dd0474ec4b463ffa1d7a8e4286c35ef4719856",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c511e048d78962be7ad94ff40d228f6878bf2411",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8a4339532f345bbe490f3581b4874d81c9e71e15",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-facility-captions-alpha-AD3B8484.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "74b97f6768d624a9a5cbacb702561340c9977abb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-story-alpha-07EC747C.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "051fa8e5049aa611cf975519793be4550d26999c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-story-alpha-07EC747C.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c941e5a0d82ca10b19cf847deccc3bcd4b1d4a1b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-story-alpha-07EC747C.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "88a039732bab52453f852d8d16dcaf2a39aa1666",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-variants-alpha-9A031850.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "84a028e62b01c682c60b652d447579d3ec040e8f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-variants-alpha-9A031850.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b7fa983e3686518ef1a32cd9c2d1bab3c6d81932",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-fire-blue-variants-alpha-9A031850.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ccac427c26748450a2c56320d2aea084ddb7b5cb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0b62d30b922b567e10a817373d4f51c2d2ba6393",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "749846a723df5f330f9beb187250a8fe0c449be1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7fa4326a1581af58fb8da13f568026bf811cf045",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e01c28e52fad9cc3aeb18f271afd3cf046f0eeb1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f29408e7a2a5b8ce9a04e679e1f81b75776e147c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9e09c375f5c54e71e2286130a4bb3bfdf070c1d8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-link-panels-alpha-C0207496.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6d90702b4c40ee65d387a9c4f7bf9ac15c4e7136",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "907716af2747118ea370a340ec28667b9b11b85e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0aad6d08e027e605a233e0dd5262867c0616c358",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "726c86cc87ab02ce3caccdc7180fd6e74218558d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d67bdd26c936a00d9a3b3b58b04e3ecdbdf76b9b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2c633692e082d967bd7a49e835948a13ec630f04",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "05fc093236ef62a11ca46b5ecbb252a232ae253c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gb-operations-alpha-D9641364.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "933094e892b2ddc7e9dd4e864ddd1db84456af80",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-story-alpha-166993B3.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d5428ba11cc44322acb3d935632078228ef65ed0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-story-alpha-166993B3.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0f93dc4879cde1f7d00409deba1d2f25dc3d0f7e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-story-alpha-166993B3.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2cf0edfd329b84e5bb9d2296fac5a4a397977a18",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-variants-alpha-90537926.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3941cbea5405c27ce8a517f91026d4e1c77bc8b0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-variants-alpha-90537926.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b38169ffd3557dad6330d5d4c8bf763ade78c165",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-gold-blue-variants-alpha-90537926.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "31e4e3f2edeae5b939db8d9a0f35b5bf347585d2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2ebf5333263c49821701e2b35d40f850d36a3c57",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "11368616bc7bf6e070884fffaf7c54c7c52383b2",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e93f1d475b97c17d63f11c86ac5fc9c20a41d646",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "56b023f910650b379f3e6b7e984c8540c3202af8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a5488672e31ab66fd86aae09987035576a568829",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-copies-alpha-09975ECB.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "17829c0f256afea71630735b8518d77fb8c261df",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-headings-alpha-212AB2AA.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "89eb4f41f61b9e6a053c63c83e4723005dee64cd",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-headings-alpha-212AB2AA.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5a7e471da09399b1efceea91d75b30b7b6ba4c3d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-interface-headings-alpha-212AB2AA.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ad5744960978841b706104b10d15e7fc2f7ceb24",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "17df6a70d60638a5ab827b293025018d837fdccb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e640962d0589718476c482bb01dd40346a67c28f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "02fe2e0a27d850ab0b93030eea0f67637a5c900c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "02dd99e4e21fd830aab04c4d3de55074b9b6b09c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2234c4fea1c892cc71a2fee3ea78ea8bb2e78edd",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-notices-alpha-3F3D7C0F.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5742d5612ea777ba11325add1d32f29022dec68e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "093ae3d7f38be1262757799c8b2065dfda56084a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9f023e98c1b665386c17d6e450d1938bbbc1fd44",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5a15cff22dfbc7bfc9145b7b529efaeaf52d3d99",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "aa7fde754036cdc0dff5d686533b6e2ea8611b50",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d46c666ee2e30c217ef5caecefab4a9aae346b23",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-inventory-overlays-alpha-B0E1E006.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a601192b61e5f483a8ae7b8a950774fa3d513d49",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-story-alpha-0838AE41.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ebb0e5bbc74a9de6efbcfa525e70cfbc716225f1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-story-alpha-0838AE41.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8cdf8a1788ad5eeeb95ccf0f93e2d757cf66402d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-story-alpha-0838AE41.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e77154db2ce0bdef63b5eecb91a2b1f46e46d382",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-variants-alpha-85BA29DD.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8a3475cde601c023f7c0421528a1dd6ff651f659",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-variants-alpha-85BA29DD.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "842721a71220ea866797752429b85e33d75aad3a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-land-blue-variants-alpha-85BA29DD.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e0893f4417c6e3092e2123a754ad4c1cfc700721",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "462d68ae3cbff9ba13a6f6aa8137a440190151b0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "87c21120bd974ba80d9f95b6c8012052d988149c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ff64be5e30abd5519879085d12451a301841f958",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "eb62fe3d48b21039f2888bec5bcd384722870e79",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b7b4b47516b3cdcf6260fd6cf10993f06d73e20d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-late-dialogue-alpha-DC99F55B.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "fb7c72316f5e5d3cefa4dffe5babd818d6c8dae1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a516b3a2c52f79c9911eb0c298786358f31fd167",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "54eade3c0a76a8b58adffb98b2629fcd773f0269",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6ccb7594df6d1c0ec841f9ad212de7951cb2e526",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9d7a1123bf0766471b1aa46118505ed13851d801",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "70f821555f72d6db495cc706eaa75532bdef573e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-latin-name-entry-alpha-B5F92D35.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "dc2e5d97cfb7e71ff3731428a42b965addbd9fda",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "538f1171dc4cad1a4a5bdd9d00fb0f1b5b8fb8cf",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8bcc7d0070656d115fccf1134a7271f2228fdc38",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "74b72a623f80feeb76d0a9b2f0e25e14aa1a0721",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "292febc6e990b08ddc4670401a694efadb4148d1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "11dd06aafbfb93ef086d35a734a93c9fd896a8ad",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-guide-alpha-207D8DD0.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "53375048d1710539d32b54975d48c273f08c70f5",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "686240fb06e15d48175a4b2786dab6375343dd57",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "826664bc8b5b861d8393a1cb680c9e7bc64f1a4d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a96b75e4b031f4173bce0cd080369cc2e35eac9b",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0881f252374bbf8627eda5d813a4503c16c8bd78",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d1a2d5d3117b445582d9baea716cf41fa8382e0f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-minigame-hud-alpha-1C2F9715.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "9aa147db0a82833b0461f3cf2890644b14f800f9",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-moon-blue-story-alpha-A6628793.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "cb11eb90e8e39b360701f554dcbaa4667d0f6ca1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-moon-blue-story-alpha-A6628793.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "355ba93fa82fd92caeee43f8c5e0df2d0e356bd1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-moon-blue-story-alpha-A6628793.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "99736c00a3067f7e5b3b39d7fca9239d031568bb",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4ca8169778e950971801b48b1738dbde00966cae",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "46a8b968816820646fe89315131defd38521483d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7ca29a95b4c4b88dd675fff699b1de72dd73f817",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1fe785ad6049d4ac42ec479934cd3c01ed734a12",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ac4a553617adbbd2df59f549d2c2b07427a19bab",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-parts-graphics-alpha-3616DA43.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "20d1f8eef985d0c12847d91304f6e352193e67cf",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ea4deb6a349e122fc6e7986c3b038bb1f58c3821",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5194e9ba9f3c839a0bc0eb0b6ffcec8a8afbd740",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bfc2e079436dc21655113be8074bd8043050eda8",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a3c0970aff291c27d1ae0ba4f6d383211616225c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f48905400e966ef53617b4bb48a0d170b4f26b12",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7297a6114f59291ef7f1e9bcecca13b7d4c3a3fe",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-power-caption-alpha-09A725AA.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e7cd7501d431b4023e38bcbb80ee48d450117fde",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_012741-PST.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6a2cc9bf2f78dda431a0e03108dafeab18a3fe70",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_012741-PST.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "05e4b8505898ea49da34fc7d47dbe48f7bfe841c",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_012741-PST.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "30c8ea2bfba029c9a5d405cb95eac80a841ccda7",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_135201-PST.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b8df7c9722f14cf2b826a6002d65e831694df1b6",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_135201-PST.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "fbc88cde8bfd25bd34a914582ab2d0e3f435863d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-progress-2026-11-05_135201-PST.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "961aa57698e598685523c4f87dffa1361ec8396f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ce9a21d49c33d1568f0530725fedd3599dd80062",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "779f19e92aa0b64232b844692f2f03b2a3a20d29",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6b15f14c6dcdf2ca0a564a219a0adeaf462e46ca",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3b44e11b306e959f8795b329d17e4621a459d774",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "277e329ec748262bb15a2ff29b9b39aeb0313f1f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-recall-rename-alpha-220E75A3.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "28d2ff0ce2e4b60fb74a6ca545cadc029a9be284",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roster-names-alpha-F386293C.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e073579f01b06b8c79cecf0958b18f67da7c0f07",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roster-names-alpha-F386293C.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e93a73a7e4a434a849cba24e2e8eec20de9a95af",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roster-names-alpha-F386293C.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b5d715de67c5d0b109812a6732fac4f93427912a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-story-alpha-353AEA96.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "591793810a9199ec1717494626264ab9ed148078",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-story-alpha-353AEA96.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "90d959801b84b7a5a4deb2007e643a953920d5c3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-story-alpha-353AEA96.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "e732b5053e7635710dc6675a967ccfd05dfffe71",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-variants-alpha-C87382BA.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "be9d99a3426a89dcf3c4280e705eda0021128e86",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-variants-alpha-C87382BA.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "83b35bc936fda40933537f71905bf3f1682ee850",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-roulette-variants-alpha-C87382BA.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f5b5784b0122dfee2b7e3a1562aa65f1dbd8a2c1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "20a3f4db6557332ce7e55fdaf6ee456fafa4d6e1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0f4d78a7bcd8d400acc86213d7295a5761f74668",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f9a96eb6ea401a105fcf638cbd2195d5138358f4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6d8a0a21e220700c650aaeeb52cadeafbc04af98",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4f948607e86a248d3e0adb2e28524fa61f50c37f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-save-file-graphics-alpha-F2D9DED6.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c9817e4830792b043faa6aa782961a766a4abed9",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "504e5c25127e9767bdc0c26c0aecf38007abc6c4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0fb79ccec5351c6e409ffc21e0c6031a9685179a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "391344c5dedde819cbbbffedcfc2881a666877fd",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bc3c21f91a3c6da025b973f6ac692e189179de9e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ccd9c243cc42d8e3f9875a8c7c5924274179723f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-ship-actions-alpha-A7CF0A90.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "a8ed476be4e13bce1d125e6134c85d18e6a400a3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-simulator-alpha-20B19F3D.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5c18521b3ed5e6e4cbaa97e1b195d99154ed1930",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-simulator-alpha-20B19F3D.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "49706eab977413cd658d53b5c36c321105f27154",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-simulator-alpha-20B19F3D.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "6292d86ae0b2d82889dce9702b65648f3685034f",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "544c33eb6913b0dbe2978dfb3147d9e2fad2d919",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7acd011c57956123c30595ac52276747eebf11ce",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1d68de55416406d7b24b861cb39bb7c4cfbdde0e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "d5337a5508d851a3408845270dc8f48fae98b369",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "2db91c67dd85dbe50323096e6cfce804425af794",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-status-graphics-alpha-5DF41F0A.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "429b0479fa1d4a34f2b82831a50f62faea6789c5",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-finale-alpha-4FFCDEDA.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "8716c2ad1ecb419b3b61efae07cd25a30cc387d3",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-finale-alpha-4FFCDEDA.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "f308e9dbe7ecc453390343c63ed5dcddfe1d2889",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-finale-alpha-4FFCDEDA.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "5a30652fcb4dd7a4dc0dbecfbe919d337d8b168e",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-rematches-alpha-B38C0083.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "4b52d2c0c166b16994106c877dbce5b3f3332e87",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-rematches-alpha-B38C0083.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "baf278056fe027a0d31d41a7e38a73e8ca02da2a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-rematches-alpha-B38C0083.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "40b486ed3ecbdb062de3a14ebfeae69fa4ee71ec",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-variants-alpha-2E67F751.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "ee15e17570dcd4a8ee630d55cc80ca35f1cf2d98",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-variants-alpha-2E67F751.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bb6f323ed07a24fa942a21643cddfa10b0feb649",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-sunny-blue-variants-alpha-2E67F751.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c6fe0ea5d7470e8aa5156e85f502ad95d31a07db",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "b17373d79c17abd6132d894b7e0bfaaa42ad9193",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "de02fbbb5167460f136ccec68985e5d4b6acdf2d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.part003": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "7fb834984babc93e7388fe0b0e2ab2c79b4167f4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "3e87afc214ad080bcdb31498ad760b5ef633a6c0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "802cd16f23f8fe1efbf27848c17e7e004e2284b0",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "c530d769eb19ed4098106e50df69aad145d6ff21",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-title-options-alpha-CD21BFE0.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "92d65f4ed9b1f16958e437e2462141b3964e00ad",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.gpg.part001": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bc031ef75d044164303c1811bac16cffcdf14653",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.gpg.part002": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "aa7a79cb88529fb7892b321d258944abbb979cd1",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.gpg.parts.json": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "0ba64a0b2a7c67cdd5a78e4a0a6e2199c3f87cd4",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.gpg.parts.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "caca0de9ef03d276db5c72c2136e8aeeef50b131",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "151f03c047633dc5b9a17d4ede474dbbd26d8bb6",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-training-results-alpha-76C2393A.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "bef2da74c857fb0ad9db690508411f84d78425ba",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-water-blue-story-alpha-2B41A32E.zip.gpg": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "1fbec6bea14a8fc20134c31fbc72ed6a1025733d",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-water-blue-story-alpha-2B41A32E.zip.gpg.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "56b5c4bdc254ea704167ec72b328bf6b888af9ae",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    },
+    "backups/robopon64-water-blue-story-alpha-2B41A32E.zip.sha256": {
+      "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
+      "git_blob": "149a6654a1aa11cd6f1e8433ee9eb9a7eab7db6a",
+      "tag": "ready-banner-alpha",
+      "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
+    }
+  },
+  "format_version": 1
+}

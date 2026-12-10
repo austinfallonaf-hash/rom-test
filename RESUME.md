@@ -111,15 +111,16 @@ do not identify these new texture candidates. Other encodings/images, contextual
 language review, command/challenge gameplay, ending/credits/names, Collector sales,
 Latin-name persistence and hardware/GB/full-game QA remain. Saved names stay data.
 
-Run python -m tools.restore_git_cache FIRST after Cloud resume. New immutable
-local/ready-banner-evidence/git-ram-cache.json covers 31 historical ciphertexts
-and references the unchanged collector canonical ledger. A 36-ciphertext-only
-pack was independently verified, split into 33 persistent/3 RAM objects and checked
-in isolated directories before the full staging copy was removed. This freed
-274847728 persistent bytes, preserving source/refs/index/current recovery data.
-The helper's 2400MiB bound stays unchanged and now has less than 6MiB raw-object
-headroom. Check persistent/RAM storage before the next checkpoint; do not blindly
-evict/refetch cached objects or increase the bound without staging-space checks.
+Run python -m tools.restore_git_cache FIRST after Cloud resume. Older backup paths
+now live under published release history, with immutable identities in
+backups/HISTORY.json, while HEAD keeps only the current and preceding snapshots.
+This avoids eager comparison fetches of every historical ciphertext. The new
+local/book-labels-evidence/git-ram-cache.json is intentionally empty; historical
+objects lazy-fetch from canonical GitHub only when requested. Source/history/refs,
+current recovery and private assets remain persistent. Never rewrite historical
+tags or delete canonical snapshots. Use tools.archive_backups --ref RELEASE_TAG
+with two --keep filename prefixes (read-only unless --apply) before advancing a
+checkpoint. Verify metadata/source/cipher identities before local cache removal.
 
 Keep current ready-banner and preceding title-logo snapshots/restores. Older
 command-hud cleanup needs source/canonical/manifests/extras verification, new clean

@@ -90,6 +90,7 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
+      "/backups/HISTORY.json",
       "/backups/robopon64-title-logo-alpha-*",
       "/backups/robopon64-ready-banner-alpha-*"
     ],
@@ -130,12 +131,15 @@
     "historical_ciphertext_objects_evicted": 66,
     "one_historical_object_fetched_and_sha256_verified": true,
     "ram_ciphertext_cache": "/dev/shm/robopon-historical-git-cache",
-    "ram_cache_bytes": 2511297801,
-    "ram_cache_ledger": "local/ready-banner-evidence/git-ram-cache.json",
-    "automatic_diff_limitation": "Workspace diff eagerly prefetches all added historical ciphertext despite -diff. A bounded SHA-verified historical RAM alternate keeps persistent disk usable; canonical GitHub remains authoritative. Recreate empty alternate directory if tmpfs is reset before Git access.",
+    "ram_cache_bytes": 0,
+    "ram_cache_ledger": "local/book-labels-evidence/git-ram-cache.json",
+    "automatic_diff_limitation": "Older ciphertext files in HEAD made comparisons prefetch all snapshots; archived paths are now removed only from HEAD and retained in published release history.",
     "ram_cache_resume_helper": "tools/restore_git_cache.py",
-    "restart_recovery": "Run python -m tools.restore_git_cache before Git status/checks on resume. It recreates the configured RAM alternate, fetches recorded missing historical ciphertext directly into RAM, verifies all SHA-256 identities, preserves refs/index and cleans only inactive incomplete fetch files. Private recovery ledgers are in the release archive.",
+    "restart_recovery": "Run python -m tools.restore_git_cache first. It recreates the standard empty alternate; no eager historical ciphertext download is configured. Historical blobs lazy-fetch from canonical GitHub when explicitly requested.",
     "latest_compaction_evidence": "local/ready-banner-evidence/git-storage-compaction.json",
-    "ram_cache_objects": 31
+    "ram_cache_objects": 0,
+    "backup_history_catalog": "backups/HISTORY.json",
+    "backup_history_anchor": "refs/tags/ready-banner-alpha",
+    "backup_tree_policy": "Keep current and preceding snapshot in HEAD; archive older paths under published immutable commit/tag identities, preserving all history and refs."
   }
 }

@@ -25,28 +25,25 @@ files) is source/canonical/manifest-checked, with all extras preserved before
 generated cleanup after fresh recovery. Its ROM is independently reproduced
 through the committed BPS before removal.
 
-## Sparse backup checkout
+## Backup history and workspace storage
 
-Source/history/refs and historical ciphertext stay in Git. Working copies keep
-the two newest snapshots and this README with these exact patterns:
+Only current and preceding snapshot files remain in HEAD. Older files remain
+under their original published release history; backups/HISTORY.json records each
+path, Git blob, annotated tag and immutable commit. No history or tag is rewritten.
+To recover a historical file, use its catalog commit:
 
-```text
-/*
-!/backups/*
-/backups/README.md
-/backups/robopon64-title-logo-alpha-*
-/backups/robopon64-ready-banner-alpha-*
+```sh
+git show COMMIT:backups/FILENAME > /path/to/FILENAME
 ```
 
-Run `python -m tools.restore_git_cache` FIRST after Cloud resume. New immutable
-local/ready-banner-evidence/git-ram-cache.json covers 31 historical ciphertexts
-and references the unchanged collector canonical SHA256 ledger. The disposable
-RAM alternate contains only published verified historical encrypted objects.
-The previous 36-ciphertext-only pack is partitioned into 33 persistent and three
-RAM objects after isolated SHA/size checks, freeing 274847728 persistent bytes.
-The helper rechecks all 31 with zero fetches; its 2400MiB bound is unchanged and
-has less than 6MiB raw-object headroom. Check storage before the next checkpoint.
-Do not blindly evict/refetch objects. Source/metadata/private assets and current
-recovery data remain persistent. RAM-stage archive/encrypt/decrypt/fresh-restore,
-then copy persistent and recheck before removing the redundant RAM tree. Preserve
-original/current/preceding ROMs, unmatched variants and historical recipes/research.
+Git's partial clone retrieves missing historical blobs from canonical GitHub.
+Run tools.archive_backups with --ref and exactly two --keep filename prefixes
+when advancing checkpoints. Its default is read-only; --apply changes only the
+current index after checking the published tag and every retired path identity.
+
+The sparse checkout includes README, HISTORY.json and the two newest snapshots.
+Run python -m tools.restore_git_cache first on resume to recreate the standard
+alternate directory. The new ledger has zero eager historical objects. Verified
+historical ciphertext-only local caches can be discarded after their published
+identities and current-tree exclusion are checked; source/history/refs and current
+recovery data stay intact. Full encrypted recovery remains independent of Git.
