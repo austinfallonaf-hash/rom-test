@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "command-hud-alpha",
+  "milestone": "title-logo-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,22 +9,22 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/command-hud-alpha-manifest.json",
-  "release_patch": "releases/command-hud-alpha.bps",
-  "playable_rom": "local/command-hud-alpha.z64",
+  "release_manifest": "releases/title-logo-alpha-manifest.json",
+  "release_patch": "releases/title-logo-alpha.bps",
+  "playable_rom": "local/title-logo-alpha.z64",
   "catalogs": {
     "menu": "translation/ending-rewards-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
     "layout": "translation/ending-rewards-layout.json",
-    "graphics": "translation/command-hud-graphics.json",
+    "graphics": "translation/title-logo-graphics.json",
     "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
     "ui_strings": 1489,
     "native_choice_blocks": 299,
-    "graphic_captions": 27,
+    "graphic_captions": 31,
     "latin_keyboard_cells": 80,
     "latin_default_names": 2,
     "latin_default_name_copies": 4
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "2FB9C219",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-2FB9C219.eep",
+    "rom_md5_prefix": "61EA20B5",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-61EA20B5.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-command-hud-alpha-2FB9C219.zip.gpg.parts.json",
-  "automated_tests": 200,
-  "next_task": "Continue native bot-command HUD and challenge validation plus image/language review. Resource 0x331 now reads ACTIONS/HUNGER/STRESS; 0x332 reads TODAY'S MENU (not the earlier guessed battle-meter label). Resource 0x333 is a gauge with no caption and stays exact. Current command-hud-graphics has 27 captions/11 resources; ending-rewards-menu 1489/layout 196 remain. Only 8192/12288-byte CI4 pixel spans change; original palettes/directories/readers/gauge and all prior text/code/graphics/Latin/Book stay exact. Sampled palette backgrounds preserve colored plates; original 32/64 strip heights and a bitmap apostrophe are guarded. Native scope is local/command-hud-evidence/coverage.json; do not infer visible branch coverage from build proof. Raw 0x131 file-action use, other formats/images, title-logo artwork, unverified book views, language/ending/credit-name review, hardware/GB, Collector sales, Latin-name persistence and full-game QA remain. Saved names remain data; inventory counts are not untranslated counts. On Cloud resume run python -m tools.restore_git_cache FIRST. New immutable ledger local/command-hud-evidence/git-ram-cache.json now covers 28 historical ciphertexts (old 25 plus 3). Cache compaction moved 3 verified historical blobs to RAM and repacked 36 others persistently, freeing 215938862 persistent bytes; all 39 canonical SHA256 identities were independently checked and source/refs/index/current backups retained. Original canonical ledger remains in collector evidence. The configured 2,400MiB resume bound is unchanged; use RAM staging and verify source/canonical/manifests/extras before retention. Keep current command-hud and preceding challenge-banners snapshots/restores; older title-options cleanup needs new recovery and independent patch proof first. Preserve original/current/preceding, unmatched variants and historical recipes/research gzip. No old states or forced RAM.",
+  "latest_encrypted_backup": "backups/robopon64-title-logo-alpha-61EA20B5.zip.gpg.parts.json",
+  "automated_tests": 205,
+  "next_task": "Continue unclassified raw resource 0x131 file-action use, other image/encoding discovery and contextual language review. Title resources 0x3E7/0x3E8 now show ROBOPON and CARAMEL / OF THE / SEVEN SEAS; original 0x3E9 64 badge stays exact. This is a simple English bitmap redesign, replacing the Japanese mechanical lettering and ribbon art. Only original 65536/36864-byte RGBA16 allocations change; native 64x32 tiling, directory/code/checksum and all prior text/graphics/Latin/Book remain exact. Current graphics has 31 caption lines in 13 resources. Native scope is local/title-logo-evidence/coverage.json; animation/versus/attract branches are not fully tested. Command/challenge native panels, other book views, credits/ending/official names, Collector sales, Latin-name persistence, hardware/GB and full-game QA remain. Saved names are data, and discovery counts are not untranslated totals. Run python -m tools.restore_git_cache FIRST on Cloud resume; unchanged 28-object ledger and 2400MiB bound. Keep current title-logo and preceding command-hud snapshots/restores; superseded challenge-banners cleanup requires source/canonical/manifests/extras verification, clean new restore and independent BPS reproduction. Preserve original/current/preceding ROMs, unmatched variants, five historical recipes/research gzip; use RAM staging. No old states or forced RAM.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/command-hud-alpha",
+  "checkpoint_ref": "refs/tags/title-logo-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "2FB9C219",
+    "rom_md5_prefix": "61EA20B5",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -75,11 +75,12 @@
     "historical_power_caption": "Exact ROM MD5 09A725AA551CC56BE812AD2B7C6A29B9 cold-boots from an isolated native\nEEPROM copy. FILE A/B remain intact; File A retains day 2, 500G, saved player name\nグリアああ and Merlin with HP22/EP22/ATK29/DEF30/SPD20/CPU1, Charm and Fire v1.\nNative Store navigation and Yes open the bot detail panel with the new POWER\nbadge on its white plate. All 49,152 bytes of the decoded resource 0x5A4 cache\nmatch the generated image exactly. Right selects empty storage with dashes;\nLeft restores Merlin and POWER. B returns to Store. No deposit or withdrawal\nis confirmed. Normal exit leaves reference, default working and isolated runtime\nEEPROMs unchanged. No in-game save, savestate, old-ROM state or forced RAM write\nis used. Only the Store path is natively confirmed for the new badge; Collector,\nsimulator and other copies/reuse remain unobserved. Existing saved names remain\ndata. Prior language/ending/hardware/full-game QA limits remain.",
     "historical_title_options": "Exact ROM CD21BFE0B568A4A05E2A31EAB59606FD cold-boots from an isolated native\nEEPROM. The title menu displays highlighted STORY GAME and STEREO. Z switches\nthe audio caption to MONO, retaining its sound icon; another Z restores STEREO.\nBoth complete native CI4 caches (mode 4096 and audio 2048 bytes) match the generated\natlases exactly. A enters the unchanged FILE A/B screen. Native File A retains\nday 2 / 500G, saved player name グリアああ and Merlin's original stats, Charm and\nFire v1. The dim Story row and both VS Game rows are not observed being drawn;\nfull cache equality is not per-state gameplay coverage. Dummy audio is used, so\nactual sound-output quality is not evaluated. No versus match, game progress,\nitem/name change, in-game save, savestate, old-ROM state or forced RAM write is\nused. Normal exit leaves reference/default/runtime EEPROMs identical. Saved\nJapanese names remain data. An earlier exploratory same-ROM boot reached an\nattract demo; it was closed with its isolated EEPROM unchanged. Final captures\nand log belong to this fresh cold boot, without loading that demo or any state.\nPrior ending/language/hardware/full-game QA limits remain.",
     "historical_challenge_banners": "Exact ROM 1711D02BCD470ECC0E807C303E37B22F cold-boots from an isolated native\nEEPROM. File A retains day 2 / 500G, saved player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Existing status\ncaptions remain intact. Returning to ship reaches Bed; the floor/navigation menu\nand bedroom arcade object are inspected. Neither task-column controls in the\npreceding baseline nor the final arcade interaction reaches a challenge. The\nnew banner resources are absent from the final native cache; none of the four\nnew captions is claimed as observed. They remain build/crop-validated, with\nchallenge playback/scoring/animation and branch QA outstanding. No task assignment,\ntraining charge, match, gameplay progress, item/name change, in-game save,\nsavestate, old-ROM state or forced RAM write occurs. Normal exit leaves reference,\ndefault working and isolated runtime EEPROMs identical. Existing saved names\nremain data. Earlier full-game/ending/hardware/language limits remain.",
-    "command_hud": "Exact ROM 2FB9C21990D43C6F08AE5CDE5902DA13 cold-boots from an isolated native\nEEPROM. File A retains day 2 / 500G, saved player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Existing status\nheadings stay intact. Native ship navigation reaches 3F/Deck; L and B are checked\nthere. The preceding baseline also checks L/C buttons in the bedroom. None of\nthese actions opens the command/menu panels. Neither new resource is in the\nfinal cache, so all four new captions remain build/reader-validated. No visible\nHUD/menu/assignment branch is claimed. No task assignment, training charge,\nmatch, gameplay progress, item/name change, in-game save, savestate, old-ROM\nstate or forced RAM write occurs. Normal exit leaves reference/default/runtime\nEEPROMs identical. Saved Japanese names remain data. Earlier challenge,\nfull-game/ending/hardware/language QA limits remain."
+    "historical_command_hud": "Exact ROM 2FB9C21990D43C6F08AE5CDE5902DA13 cold-boots from an isolated native\nEEPROM. File A retains day 2 / 500G, saved player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Existing status\nheadings stay intact. Native ship navigation reaches 3F/Deck; L and B are checked\nthere. The preceding baseline also checks L/C buttons in the bedroom. None of\nthese actions opens the command/menu panels. Neither new resource is in the\nfinal cache, so all four new captions remain build/reader-validated. No visible\nHUD/menu/assignment branch is claimed. No task assignment, training charge,\nmatch, gameplay progress, item/name change, in-game save, savestate, old-ROM\nstate or forced RAM write occurs. Normal exit leaves reference/default/runtime\nEEPROMs identical. Saved Japanese names remain data. Earlier challenge,\nfull-game/ending/hardware/language QA limits remain.",
+    "title_logo": "Exact ROM 61EA20B5F8CDAA2AC3A70825C484B78E cold-boots from an isolated native\nEEPROM. The final title visibly reads ROBOPON and CARAMEL / OF THE / SEVEN SEAS,\nwith every line to the left of the original 64 badge. Both complete title caches\n(65536/36864 bytes) and the unchanged badge cache (24576 bytes) equal their final\nROM allocations exactly. The static title is observed; wider animation, attract,\nVS and ending branches are not claimed. An exploratory earlier iteration with\ntwo subtitle lines overlapped the badge; the final three-line version corrects it.\nNative File A retains day 2 / 500G, saved player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Existing saved Japanese\nnames remain data. No new name/item, gameplay progress, in-game save, savestate,\nold-ROM state or forced RAM write is used. Both exploratory and final runs exit\nnormally with reference/default/runtime EEPROMs unchanged. Earlier command/HUD,\nchallenge, ending/credit, language and hardware/full-game QA limits remain."
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 2049,
+  "backup_payload_files_verified": 2099,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -88,8 +89,8 @@
       "/*",
       "!/backups/*",
       "/backups/README.md",
-      "/backups/robopon64-challenge-banners-alpha-*",
-      "/backups/robopon64-command-hud-alpha-*"
+      "/backups/robopon64-command-hud-alpha-*",
+      "/backups/robopon64-title-logo-alpha-*"
     ],
     "older_backups": "Historical source/patches/refs remain local; older ciphertext blobs are fetched from canonical GitHub on demand through Git promisor partial-clone storage. Current/preceding parts stay present. Update sparse patterns before staging new parts."
   },

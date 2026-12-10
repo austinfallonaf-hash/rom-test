@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "2FB9C21990D43C6F08AE5CDE5902DA13",
+  "audited_current_rom_md5": "61EA20B5F8CDAA2AC3A70825C484B78E",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 27,
-    "translated_resources": 11,
-    "known_remaining_example": "title-logo artwork; other image/copy discovery incomplete",
+    "translated_captions": 31,
+    "translated_resources": 13,
+    "known_remaining_example": "resource0x131 file-action use unclassified; other image/copy discovery incomplete",
     "inventory_complete": false,
     "other_remaining_examples": [
       "opening-book other views unverified; sampled cover blank/decorative"
@@ -120,13 +120,7 @@
   ],
   "interface_copy_build_only_count": 30,
   "interface_copy_native_limits": "Stars heading observed on current ROM; achievement cards blank in reference save. Twelve achievement rows, GB result and versus labels/centering remain build-only.",
-  "known_additional_visible_japanese": [
-    {
-      "context": "main title logo",
-      "text": "Japanese game-name/subtitle artwork",
-      "classification": "unchanged artwork; mode/audio option captions are now translated"
-    }
-  ],
+  "known_additional_visible_japanese": [],
   "completed_battle_cry_slots": 165,
   "completed_battle_cry_sets": 55,
   "novel_ui_scan": {
@@ -548,5 +542,16 @@
   "completed_command_hud_resources": [
     817,
     818
-  ]
+  ],
+  "completed_title_artwork": {
+    "resources": [
+      999,
+      1000
+    ],
+    "caption_lines": 4,
+    "main_title": "ROBOPON",
+    "subtitle": "CARAMEL OF THE SEVEN SEAS",
+    "unchanged_64_badge": 1001,
+    "design": "simple English bitmap lettering replaces original Japanese mechanical logo/ribbon"
+  }
 }

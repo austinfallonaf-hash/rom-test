@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 27 bitmap captions in eleven
-resources. This batch translates four bot-command HUD/menu captions.
+Separate catalogs cover 1,489 UI entries, 299 choices and 31 bitmap caption lines in thirteen
+resources. This batch translates the main title and subtitle.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -24,18 +24,21 @@ Existing saved names remain data.
   The earlier longer exact-copy queue was empty because it excluded novel/short
   text; neither scan establishes a whole-game remaining count.
 - **Title menu:** mode/audio labels and both mode states are now translated.
-  Native scope is in local/title-options-evidence/coverage.json. The Japanese
-  logo/title artwork remains part of the image backlog.
-- **Text embedded in images:** the inventory is incomplete. Known Japanese
-  examples include title-logo artwork. Raw HUD resources 0x331/332 now have English
+  Native scope is in local/title-options-evidence/coverage.json. The main title and subtitle now use English bitmap lettering; the separate
+  64 badge remains unchanged. Native coverage is in local/title-logo-evidence/coverage.json.
+- **Text embedded in images:** the inventory is incomplete. The title logo and subtitle now have English
+  lettering. Raw HUD resources 0x331/332 now have English
   captions; resource 0x333 is a caption-free gauge. The earlier opening-book cover claim is uncorroborated by
   sampled blank/decorative views; other views remain unverified. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 27 captions
-  across eleven bitmap resources have been replaced.
+  reads POWER; other panel copies/reuse need separate confirmation. Only 31 caption lines
+  across thirteen bitmap resources have been replaced.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Title-logo native coverage is recorded in local/title-logo-evidence/coverage.json.
+The final static title is observed; wider animation/attract/versus branches remain QA.
 
 Command HUD native scope is recorded in local/command-hud-evidence/coverage.json.
 Source/pixel/reader proof does not establish visible command-menu branches.

@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `command-hud-alpha.bps`: current cumulative partial draft; Actions/Hunger/Stress
+- `title-logo-alpha.bps`: current cumulative partial draft; ROBOPON title and
+  Caramel of the Seven Seas subtitle, thirty-one bitmap lines in thirteen resources.
+  See docs/title-logo-alpha.md for native coverage and recovery proof.
+
+- `command-hud-alpha.bps`: earlier cumulative partial draft; Actions/Hunger/Stress
   and Today's Menu plates, twenty-seven captions in eleven resources. See
   docs/command-hud-alpha.md for precise native coverage and recovery proof.
 

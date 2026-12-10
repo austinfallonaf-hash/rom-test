@@ -10,9 +10,9 @@ DISPATCHER = bytes.fromhex("948800002409524115090004000000008c8600100801efb02484
 
 def validate_loader(output, entries=()):
     from tools.sprite_program import EXEC_DISPATCHER
-    if entries and all(e.get("format") == "ci4" for e in entries):
+    if entries and all(e.get("format") in ("ci4", "rgba16") for e in entries):
         return
-    entries = [e for e in entries if e.get("format") != "ci4"]
+    entries = [e for e in entries if e.get("format") not in ("ci4", "rgba16")]
     use_program=any(e.get("program") for e in entries)
     if use_program and any(e.get("program") not in ("copy", "hvq_patch", "hvq_palette") for e in entries):
         raise ValueError("Program and legacy RAW2 sprites cannot share a dispatcher")
@@ -46,7 +46,7 @@ def caption_image(source, width, height, captions):
         sample = row['sample_x']
         text = row['translation']
         scale = row.get('scale', 1)
-        if (type(scale) is not int or scale not in (1, 2) or
+        if (type(scale) is not int or scale not in (1, 2, 5) or
                 not text or any(c not in FONT for c in text) or
                 not 0 <= x0 < x1 <= width or not 0 <= y0 < y1 <= height or
                 not 0 <= sample < width or x0 <= sample < x1 or
@@ -78,6 +78,9 @@ def caption_image(source, width, height, captions):
 
 
 def replacement(original, entry, image, entries=()):
+    if entry.get('format') == 'rgba16':
+        from tools.raw_graphics import replacement as replace_raw
+        return replace_raw(original, entry, image)
     if entry.get('format') == 'ci4':
         from tools.indexed_graphics import replacement as replace_indexed
         return replace_indexed(original, entry, image)
