@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 45 bitmap captions in eighteen
-resources. This batch translates an impact sound and the Clear Mirror / Still Water idiom.
+Separate catalogs cover 1,489 UI entries, 299 choices and 48 bitmap captions in nineteen
+resources. This batch translates three raw file-action artwork labels.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -30,8 +30,8 @@ Existing saved names remain data.
   lettering. Raw HUD resources 0x331/332 now have English
   captions; resource 0x333 is a caption-free gauge. The closed opening-book title is now observed natively; both model variants
   and other views remain unverified. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 45 captions
-  across eighteen bitmap resources have been replaced.
+  reads POWER; other panel copies/reuse need separate confirmation. Only 48 captions
+  across nineteen bitmap resources have been replaced.
 - **CI8 image discovery:** 601 atlases are indexed, including sprites and unused
   material. Resources 0x300/301 now have English book labels (Legend of the Seven Seas);
   model/texture bindings are guarded, with native scope recorded separately. Resource 0x314 now reads CRACK; 0x101 reads Clear Mirror / Still Water, from
@@ -42,6 +42,9 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+File-action artwork scope is local/file-action-art-evidence/coverage.json.
+The three labels are build-validated; live resource use remains unclassified.
 
 Impact/sign native scope is local/impact-signs-evidence/coverage.json.
 Source popup/lifetime proof and sign-atlas bounds do not establish all live uses.
@@ -61,7 +64,8 @@ Source/pixel/reader proof does not establish visible command-menu branches.
 Shared challenge-banner native scope is recorded in local/challenge-banners-evidence/coverage.json.
 Source crop/overlay proof does not establish observed challenge gameplay. The CI4
 inventory covers 249 original atlases, including sprites, icons and unused data;
-it is not an untranslated count. Resource 0x131 needs use/context classification.
+it is not an untranslated count. Resource 0x131 now has three English file-action labels; its live use/context
+remains unclassified.
 
 Title mode/audio native coverage is recorded in local/title-options-evidence/coverage.json.
 A full atlas cache match does not establish every mode, highlight or gameplay branch.

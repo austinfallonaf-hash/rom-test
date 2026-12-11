@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `impact-signs-alpha.bps`: current cumulative partial draft; CRACK and the Clear
+- `file-action-art-alpha.bps`: current cumulative partial draft; START GAME,
+  COPY DATA and DATA LOTTO in a separate raw bitmap, 48 caption lines in nineteen
+  resources. Live use remains unclassified; see docs/file-action-art-alpha.md.
+
+- `impact-signs-alpha.bps`: earlier cumulative partial draft; CRACK and the Clear
   Mirror / Still Water idiom, forty-five bitmap lines in eighteen resources. See
   docs/impact-signs-alpha.md for native coverage and recovery proof.
 

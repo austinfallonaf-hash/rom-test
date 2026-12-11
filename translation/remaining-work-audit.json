@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "530F92DBFE4ED7D41E598B40C69DE040",
+  "audited_current_rom_md5": "B58BB62F48C8EB4FE26B763DE93089D6",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,9 +87,9 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 45,
-    "translated_resources": 18,
-    "known_remaining_example": "raw 0x131 use and other image/encoding discovery unclassified",
+    "translated_captions": 48,
+    "translated_resources": 19,
+    "known_remaining_example": "other raw kind 4/image formats and unclassified native uses",
     "inventory_complete": false,
     "other_remaining_examples": [
       "raw kind 4 atlas reading/context inventory incomplete",
@@ -516,7 +516,7 @@
     "candidate_resources": [
       {
         "id": 305,
-        "classification": "unclassified file-action bitmap; no direct a0-create reference found"
+        "classification": "three file-action lines translated; live use unclassified, no direct a0-create reference"
       }
     ],
     "new_challenge_banner_resources": [
@@ -623,5 +623,16 @@
     "signs": "CLEAR MIRROR / STILL WATER",
     "sign_reading": "traditional right-to-left 鏡明 / 水止 gives 明鏡止水",
     "coverage": "local/impact-signs-evidence/coverage.json"
+  },
+  "completed_file_action_artwork": {
+    "resource_id": 305,
+    "caption_lines": 3,
+    "labels": [
+      "START GAME",
+      "COPY DATA",
+      "DATA LOTTO"
+    ],
+    "live_use_classified": false,
+    "coverage": "local/file-action-art-evidence/coverage.json"
   }
 }

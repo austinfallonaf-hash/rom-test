@@ -144,6 +144,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.part001": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "a221af1c748edc2bc465ff65870a73ba4bd0c85a",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.part002": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "623fed2bc9d368de1df473019162ad1f87a0e5b5",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.part003": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "896bb78862a925adf041bc7ef94664d4be38708b",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.parts.json": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "73215a1a8d916e0df465fc51c708cc64d295dbf7",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.parts.sha256": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "1c922d9fb83cac5c10b7cda1d4cd0b19e55842ad",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.gpg.sha256": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "3b84a58a40de0374886824a9657954fac5dfaa48",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
+    "backups/robopon64-book-labels-alpha-C4F20FCE.zip.sha256": {
+      "commit": "994a1f38d611db9c17f2cecdb7a8a1300b8b0c24",
+      "git_blob": "52be1aa7440fc4e90bff62d35b14c61b352f042c",
+      "tag": "impact-signs-alpha",
+      "tag_object": "9dab0accccdbb75260821e13ec1fa022812a4438"
+    },
     "backups/robopon64-bot-book-alpha-6AB9FC59.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "4176a90e4efff9a3ed51acdf7661ec2c86280802",
