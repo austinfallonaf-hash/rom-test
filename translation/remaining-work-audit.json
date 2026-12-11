@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "C4F20FCE0EDC5DB734F4A0A647BDF4F2",
+  "audited_current_rom_md5": "530F92DBFE4ED7D41E598B40C69DE040",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -87,13 +87,13 @@
     "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
   },
   "known_image_text": {
-    "translated_captions": 40,
-    "translated_resources": 16,
-    "known_remaining_example": "CI8 impact graphic0x314 and environment signs0x101; use/context review incomplete",
+    "translated_captions": 45,
+    "translated_resources": 18,
+    "known_remaining_example": "raw 0x131 use and other image/encoding discovery unclassified",
     "inventory_complete": false,
     "other_remaining_examples": [
-      "CI8 impact graphic0x314; environment signs0x101 need review",
-      "other image/copy/encoding discovery incomplete"
+      "raw kind 4 atlas reading/context inventory incomplete",
+      "other model/gameplay variants and context review remain"
     ]
   },
   "untranslated_ui_copy_candidates": [],
@@ -581,11 +581,11 @@
       {
         "id": 788,
         "literal": "グキッ",
-        "classification": "impact sound-effect artwork; context unverified"
+        "classification": "translated CRACK; original effect initializer/lifetime guarded; native scope separate"
       },
       {
         "id": 257,
-        "classification": "environment sign lettering requires reading and context"
+        "classification": "translated Clear Mirror / Still Water idiom; exact mesh/UV context unclassified"
       }
     ]
   },
@@ -610,5 +610,18 @@
     "coverage": "local/book-labels-evidence/coverage.json",
     "native_closed_cover_title_observed": true,
     "both_model_variants_verified": false
+  },
+  "completed_impact_sign_artwork": {
+    "resources": [
+      257,
+      788
+    ],
+    "semantic_groups": 2,
+    "caption_lines": 5,
+    "impact": "CRACK",
+    "source_sound_effect": "グキッ",
+    "signs": "CLEAR MIRROR / STILL WATER",
+    "sign_reading": "traditional right-to-left 鏡明 / 水止 gives 明鏡止水",
+    "coverage": "local/impact-signs-evidence/coverage.json"
   }
 }

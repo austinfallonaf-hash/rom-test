@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **book-labels-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus forty bitmap caption lines. This is a partial English draft. See `docs/book-labels-alpha.md` for precise runtime coverage.
+Current milestone: **impact-signs-alpha**: 4,049 native records, 1,489 UI strings, 299 native choice blocks, plus forty-five bitmap captions. This is a partial English draft. See `docs/impact-signs-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -22,16 +22,16 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 python -m tools.build_story local/original.z64 \
   --menu translation/ending-rewards-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/ending-rewards-layout.json \
-  --graphics translation/book-labels-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/book-labels-alpha.z64 --patch local/book-labels-alpha.bps
+  --graphics translation/impact-signs-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/impact-signs-alpha.z64 --patch local/impact-signs-alpha.bps
 ```
 
-Apply `releases/book-labels-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `C4F20FCE`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/impact-signs-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `530F92DB`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-C4F20FCE.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-530F92DB.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -39,7 +39,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/book-labels-alpha.z64" \
+ROM_PATH="$PWD/local/impact-signs-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -75,60 +75,55 @@ from these generated test copies.
 
 ## Next work
 
-Book-label CI8 textures 0x300/301 now read LEGEND / OF THE / SEVEN / SEAS. This is
-one semantic title duplicated across two original atlases, rendered as eight lines.
-Only four rectangles on each plate change. A source-row sampler preserves their
-horizontal gradient; screws and every outside pixel stay exact. The original
-model/texture pairs 0x14A/0x300 and 0x14B/0x301, their branch mapping and all UV/code
-bytes stay unchanged. The CI8 patcher now guards the verified 32/128-row formats;
-opaque palettes work only with sampled backgrounds. Earlier Ready/title/text work
-and Book allocations remain exact.
+CI8 resource 0x314 now reads CRACK for the sound effect グキッ. Its original popup
+create, 4x scale, position 300/200/100, 80-tick state and conditional 50-tick hide remain
+exact, with overlay joins guarded. Atlas 0x101 now reads CLEAR / MIRROR and STILL /
+WATER. The source signs use traditional right-to-left 鏡明 / 水止, giving 明鏡止水
+(clear mirror/still water, a calmness idiom). Their exact live mesh/UV use remains unclassified; immediate 0x101 constants found
+in code were flags/values, not established texture readers. Only the original
+32768/2048-byte CI8 pixel allocations change. Background columns preserve the sign
+plates; frames and all outside pixels/palettes/directories and earlier work stay
+exact. No new renderer/code/storage is used.
 
-Two exact-ROM C4F20FCE0EDC5DB734F4A0A647BDF4F2 cold boots use separate native
-EEPROM copies. The File A regression retains day2/500G, saved player name グリアああ
-and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. The Bot
-Book console/list and entry transition are inspected; that interface does not
-load the new model-binding code or these textures in its inspected sprite cache.
-A separate unsaved File B Start reaches the opening camera, closed book, open
-pages and ship narration. The closed cover visibly reads LEGEND / OF THE on the
-left and SEVEN / SEAS on the right. This confirms the English title in the native
-opening. No per-resource 300/301 identity or both-model label visibility is inferred
-from identical text. The opening binding code is present at normalized RDRAM 0xBD01C,
-matching the guarded overlay delta. The 100-slot sprite cache does not identify
-these model textures, and neither full raw pixel buffer is found contiguously in
-the later RDRAM snapshot; no complete native-cache equality is claimed.
-Both runs quit normally. Reference/default and both runtime EEPROMs remain
-identical. No name registration, item change, in-game save, savestate, old-ROM
-state or forced RAM write occurs. Saved Japanese names remain data. Other model/
-opening views, command/challenge branches, language/ending/hardware and full-game
-QA remain.
+Exact ROM 530F92DBFE4ED7D41E598B40C69DE040 cold-boots from an isolated native
+EEPROM. File A retains day 2/500G, saved player name グリアああ and Merlin's
+HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. Native return to the
+bedroom displays the 3F Bed/Pots/Deck navigation submenu. A further navigation
+attempt does not visibly reach Deck; captures named deck-* are attempts, not
+proof of that destination. Z/C-down/C-left attempts capture black scene frames;
+Start subsequently displays the responsive pause menu. A later B capture is a
+partial scene transition. This check does not classify those transition views.
+Neither 0x101 nor 0x314 appears in the inspected final 100-slot sprite cache.
+All five new caption lines remain build-validated; their live appearance and
+exact sign room/mesh/UV use are unconfirmed. No new caption is claimed observed.
+Normal emulator exit leaves reference/default/runtime EEPROMs identical. No
+assignment, training charge, match, gameplay progress, item/name change, in-game
+save, savestate, older-ROM state or forced RAM write is used. Saved Japanese names
+remain data. Earlier model/command/challenge/ending/credit/Collector/Latin-name,
+language, hardware and full-game QA limits remain.
 
-All 214 tests pass in source and fresh recovery. Four new cases cover sampled-row
-gradients and conflicts, 128-row opaque CI8 atlases, and archival index changes/
-remote-tag/unpublished-file guards. Actual-ROM proof permits only the two original
-32768-byte allocations, preserves every outside pixel/palette/directory/code byte,
-reproduces prior ROM/BPS and independently applies the new patch through Flips.
+All 214 tests pass in source and fresh recovery. Existing CI8 alpha/alias/dimension/
+stream/raster guards apply unchanged. The actual-ROM proof reproduces prior Book
+ROM/BPS, permits only the two raw pixel allocations, verifies all outside pixels,
+original impact create/scale/position/lifetime/joins and independent Flips/checksum.
 
-Continue impact graphic 0x314, signs in 0x101 and raw 0x131 use; other image/encoding
-and contextual-language discovery remain incomplete. Credits/ending/names, native
-command/challenge branches, Collector sales, Latin-name persistence and hardware/GB/
-full-game QA remain. Saved Japanese names stay data. Atlas counts are not remaining
-translation counts. Earlier blank/decorative book views do not establish every label.
+Continue unclassified file-action 0x131 use, raw kind 4/other image formats, novel or
+short UI/developer-text classification and contextual language editing. Other
+model/opening label variants, command/challenge gameplay, ending/credits/names,
+Collector sales, Latin-name persistence and hardware/GB/full-game QA remain.
+Saved Japanese names are data. Atlas/candidate counts are not untranslated totals.
 
-Workspace storage: HEAD now keeps only current/preceding ciphertext snapshots.
-Older paths remain under published release history, with immutable blob/tag/commit
-identities in backups/HISTORY.json. No history or tags are rewritten. The verified
-ciphertext-only local cache removal freed 2356837304 persistent bytes and 2511301009
-RAM bytes; every current source/recovery blob stayed present. The new RAM ledger is
-empty. Run python -m tools.restore_git_cache first to recreate the standard alternate
-without eager historical downloads. Older blobs lazy-fetch from canonical GitHub
-only when explicitly requested. Use tools.archive_backups --ref PUBLISHED_TAG with
-two --keep filename prefixes (dry-run default; --apply index only) to retire snapshot
-paths after verifying the published tag. Never delete canonical historical archives.
+HEAD retains only current/preceding ciphertext snapshots. Older files stay under
+published release history with immutable blob/tag/commit identities in
+backups/HISTORY.json. No history or tag is rewritten. Run restore_git_cache first
+to recreate the standard empty alternate; there are zero eager historical downloads.
+Historical blobs lazy-fetch only when explicitly requested. Use archive_backups
+--ref PUBLISHED_TAG with two --keep filename prefixes before retiring snapshot
+paths (dry-run default; --apply index/catalog only). Never delete canonical archives.
 
-Keep current book-labels and preceding ready-banner snapshots/restores. Superseded
-title-logo cleanup requires source/canonical/manifests/extras checks, new recovery
-and independent BPS reproduction. Preserve original/current/preceding ROMs, unmatched
-variants and historical recipes/research gzip. RAM-stage archives/fresh recovery,
-copy persistent and recheck before redundant staging cleanup. No old-ROM states or
-forced gameplay RAM. Project desktop automation uses PYTHONPATH=local/python.
+Keep current impact-signs and preceding book-labels snapshots/restores. Superseded
+Ready cleanup requires source/canonical/manifests/extras checks, new clean recovery
+and independent BPS reproduction. Preserve original/current/preceding ROMs,
+unmatched variants and historical recipes/research gzip. RAM-stage archives/fresh
+recovery, persist/recheck and then clean redundant copies. Native desktop helpers
+use PYTHONPATH=local/python. Never use old-ROM states or force gameplay RAM.

@@ -1242,6 +1242,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.part001": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "b5b42a9466c49b8fc08700fb51fa0c015950fcbe",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.part002": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "08c7b89e4a6e26b4bfedafb5b6d66e33a3f085e8",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.part003": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "c488481f2ae85f22c9c236a84544a94c90e9e4a4",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.parts.json": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "4d903ecacff4e44517baee4a79bfc50ad6ea8535",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.parts.sha256": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "5da35629cf6807417efb7e620c8303b5e11ec33f",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.gpg.sha256": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "519b0aa14defeb17d45981ef058003f0a5a82a88",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
+    "backups/robopon64-ready-banner-alpha-D15F6940.zip.sha256": {
+      "commit": "30629ad3ba9d249b104d7081a1ec96336baa3c6c",
+      "git_blob": "7e410d160f961338e91b0f6248b37b160fa1c1a3",
+      "tag": "book-labels-alpha",
+      "tag_object": "614ec8e6e8927ac686740df1698c79b1e7f8dcc3"
+    },
     "backups/robopon64-recall-rename-alpha-220E75A3.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "ce9a21d49c33d1568f0530725fedd3599dd80062",

@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,489 UI entries, 299 choices and 40 bitmap caption lines in sixteen
-resources. This batch translates one book title across two texture variants.
+Separate catalogs cover 1,489 UI entries, 299 choices and 45 bitmap captions in eighteen
+resources. This batch translates an impact sound and the Clear Mirror / Still Water idiom.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -28,19 +28,23 @@ Existing saved names remain data.
   64 badge remains unchanged. Native coverage is in local/title-logo-evidence/coverage.json.
 - **Text embedded in images:** the inventory is incomplete. The title logo and subtitle now have English
   lettering. Raw HUD resources 0x331/332 now have English
-  captions; resource 0x333 is a caption-free gauge. The earlier opening-book cover claim is uncorroborated by
-  sampled blank/decorative views; other views remain unverified. The shared bot-detail resource 0x5A4 now
-  reads POWER; other panel copies/reuse need separate confirmation. Only 40 caption lines
-  across sixteen bitmap resources have been replaced.
+  captions; resource 0x333 is a caption-free gauge. The closed opening-book title is now observed natively; both model variants
+  and other views remain unverified. The shared bot-detail resource 0x5A4 now
+  reads POWER; other panel copies/reuse need separate confirmation. Only 45 captions
+  across eighteen bitmap resources have been replaced.
 - **CI8 image discovery:** 601 atlases are indexed, including sprites and unused
   material. Resources 0x300/301 now have English book labels (Legend of the Seven Seas);
-  model/texture bindings are guarded, with native scope recorded separately. Resource 0x314 has グキッ impact
-  lettering; 0x101 has environment signs requiring review. These counts are not
+  model/texture bindings are guarded, with native scope recorded separately. Resource 0x314 now reads CRACK; 0x101 reads Clear Mirror / Still Water, from
+  the traditional right-to-left idiom 明鏡止水. Exact live sign use/UV coverage
+  remains unclassified. Raw kind 4/other formats still need inventory. These counts are not
   remaining translation totals.
 - **Language review:** terminology, transliterations and compressed wording need
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Impact/sign native scope is local/impact-signs-evidence/coverage.json.
+Source popup/lifetime proof and sign-atlas bounds do not establish all live uses.
 
 Book-label native scope is local/book-labels-evidence/coverage.json.
 Source bindings and complete-cache identity do not establish all visible model variants.
