@@ -1,0 +1,510 @@
+{
+  "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
+  "audited_current_rom_md5": "34B0B97DA61196C3ED26F0E5C785431C",
+  "native_table": {
+    "records": 4115,
+    "english_drafts": 4049,
+    "cut_placeholders_intentionally_untouched": [
+      647,
+      648,
+      650,
+      651,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      667,
+      669,
+      964,
+      1149,
+      1177,
+      1178,
+      1196,
+      1197,
+      1223,
+      1224,
+      1269,
+      1328,
+      1329,
+      1726,
+      1727,
+      1728,
+      1736,
+      1738,
+      1747,
+      1748,
+      1749,
+      1750,
+      1757,
+      2455,
+      2457,
+      2458,
+      2459,
+      2460,
+      2461,
+      2471,
+      2603,
+      2604,
+      2605,
+      2606,
+      2607,
+      2617
+    ],
+    "portrait_only_intentionally_untouched": [
+      1099,
+      1379,
+      1407,
+      1408,
+      1426,
+      1427,
+      1453,
+      1454,
+      1499,
+      1898,
+      1899,
+      1900,
+      1926,
+      1928,
+      1937,
+      1938,
+      1945,
+      2601
+    ],
+    "remaining_text_bearing_records": 0
+  },
+  "catalogued_choice_blocks": 299,
+  "catalogued_ui_entries": 1526,
+  "latin_keyboard": {
+    "rows": 5,
+    "columns": 16,
+    "katakana_retained": true,
+    "native_testing": "Two isolated cold boots use final ROM B5F92D35BA4F1453AC6D127060877C10,\nwith no older-ROM states or savestates. New File B opens the Latin grid with\nPalm, accepts a fifth Latin letter, automatically selects OK, and displays\nPalmA in the native password confirmation and registration flow. The existing\nFile A still loads day 2, 500G, player name グリアああ and Merlin's original stats,\nCharm and Fire v1. Its Doctor/Rename editor switches Kana to the unchanged\nKatakana grid and shows ABC to switch back. Native checks enter/remove a space\nand &, clear the old nickname with B, enter Ab3zQ, and use Del to remove Q.\nThe five-slot field automatically selects OK when filled. The bot rename is\nnot committed. No sixth-character rejection is claimed: the next A at full\nlength activates OK. Both runs quit normally; reference/default and both\nruntime EEPROMs remain identical. No in-game save is performed. A newly entered\nLatin name's save/quit/cold-reload round trip remains untested. File A's Guria\ndefault and the resident reset paths are build-validated, not observed here.\n",
+    "new_name_persistence_tested": false,
+    "native_testing_checkpoint": "latin-name-entry-alpha; historical B5F92D35 test, byte-preserved by this build"
+  },
+  "known_image_text": {
+    "translated_captions": 48,
+    "translated_resources": 19,
+    "known_remaining_example": "other raw kind 4/image formats and unclassified native uses",
+    "inventory_complete": false,
+    "other_remaining_examples": [
+      "other model/gameplay variants and context review",
+      "other compressed formats/copies and reader classification"
+    ]
+  },
+  "untranslated_ui_copy_candidates": [],
+  "candidate_count": 0,
+  "default_name_duplicates": {
+    "translated_core_defaults": [
+      "0x893a8",
+      "0x893b4"
+    ],
+    "translated_file_module_defaults": [
+      "0x2213b4",
+      "0x2213c0"
+    ],
+    "names": [
+      "Guria",
+      "Palm"
+    ],
+    "native_status": "File B Palm observed on preceding Latin ROM; both default pairs byte-preserved in current ROM. File A Guria/core reset paths remain build-validated."
+  },
+  "limits": "Exact-copy candidates are not a total remaining-text count: false contexts, embedded suffixes and unused copies may occur. Remaining images/novel strings need an inventory. English drafts and source checks do not establish language polish or full-game runtime coverage. No overall completion percentage asserted.",
+  "completed_inventory_overlay_slots": 72,
+  "completed_interface_copy_slots": 31,
+  "interface_copy_native_observed_offsets": [
+    "0x99c20"
+  ],
+  "interface_copy_build_only_count": 30,
+  "interface_copy_native_limits": "Stars heading observed on current ROM; achievement cards blank in reference save. Twelve achievement rows, GB result and versus labels/centering remain build-only.",
+  "known_additional_visible_japanese": [],
+  "completed_battle_cry_slots": 165,
+  "completed_battle_cry_sets": 55,
+  "novel_ui_scan": {
+    "scope": "original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged target bytes, no catalog overlap",
+    "classification": "unverified discovery, includes debug text/false positives and omits shorter/half-width/other encodings; not an untranslated count",
+    "candidate_count": 32,
+    "candidates": [
+      {
+        "offset": "0x00095AA0",
+        "byte_length": 22,
+        "source": "キャラクタ（ＤＡＴＡ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095AE8",
+        "byte_length": 22,
+        "source": "くみあわせ（ＤＡＴＡ）",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B00",
+        "byte_length": 8,
+        "source": "へんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B0C",
+        "byte_length": 16,
+        "source": "キャラのへんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B20",
+        "byte_length": 10,
+        "source": "キャラげき",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B2C",
+        "byte_length": 20,
+        "source": "ロボステータスをみる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095B6C",
+        "byte_length": 22,
+        "source": "パーツデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095C44",
+        "byte_length": 26,
+        "source": "くみあわせデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00095D4C",
+        "byte_length": 22,
+        "source": "ソフトデータのチェック",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096074",
+        "byte_length": 30,
+        "source": "キャラクタのステータスへんこう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096178",
+        "byte_length": 14,
+        "source": "オープニング１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096188",
+        "byte_length": 14,
+        "source": "オープニング２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096198",
+        "byte_length": 14,
+        "source": "オープニング３",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961A8",
+        "byte_length": 14,
+        "source": "オープニング４",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961B8",
+        "byte_length": 14,
+        "source": "オープニング５",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961C8",
+        "byte_length": 16,
+        "source": "ミカチとうじょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961DC",
+        "byte_length": 16,
+        "source": "キャムとうじょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x000961F0",
+        "byte_length": 16,
+        "source": "カメのえんしゅつ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096204",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009621C",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096234",
+        "byte_length": 20,
+        "source": "７めんのえんしゅつ３",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009624C",
+        "byte_length": 8,
+        "source": "ゆうれい",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096258",
+        "byte_length": 16,
+        "source": "Ｄｒ０のかいわ１",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0009626C",
+        "byte_length": 16,
+        "source": "Ｄｒ０のかいわ２",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x00096280",
+        "byte_length": 18,
+        "source": "ランナーせいちょう",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x0010DA0C",
+        "byte_length": 8,
+        "source": "バケまる",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED084",
+        "byte_length": 12,
+        "source": "ステージ :%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED094",
+        "byte_length": 13,
+        "source": "キャラクタ:%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0A4",
+        "byte_length": 13,
+        "source": "モーション:%d",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0C4",
+        "byte_length": 8,
+        "source": "こうげき",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0D0",
+        "byte_length": 8,
+        "source": "ぼうぎょ",
+        "status": "unverified_candidate"
+      },
+      {
+        "offset": "0x001ED0DC",
+        "byte_length": 8,
+        "source": "すばやさ",
+        "status": "unverified_candidate"
+      }
+    ]
+  },
+  "completed_minigame_hud_entries": 22,
+  "completed_gb_error_rows": 34,
+  "completed_gb_error_panels": 12,
+  "completed_gb_operation_entries": 60,
+  "completed_collector_interface_entries": 25,
+  "completed_detail_panel_entries": 19,
+  "completed_credit_fields": 83,
+  "completed_ending_reward_fields": 2,
+  "completed_title_option_captions": 6,
+  "completed_title_option_resources": [
+    307,
+    1003
+  ],
+  "ci4_inventory": {
+    "resource_count": 249,
+    "classification": "original atlas discovery, includes sprites/icons/unused data; not untranslated count",
+    "candidate_resources": [
+      {
+        "id": 305,
+        "classification": "three file-action lines translated; live use unclassified, no direct a0-create reference"
+      }
+    ],
+    "new_challenge_banner_resources": [
+      457,
+      458
+    ],
+    "new_challenge_caption_count": 4,
+    "corrected_resource_classification": [
+      {
+        "id": 817,
+        "classification": "Actions/Hunger/Stress plates, now translated"
+      },
+      {
+        "id": 818,
+        "classification": "Today's Menu plate, now translated; earlier battle-meter guess corrected"
+      },
+      {
+        "id": 819,
+        "classification": "gauge without a Japanese caption, unchanged"
+      }
+    ]
+  },
+  "completed_command_hud_captions": 4,
+  "completed_command_hud_resources": [
+    817,
+    818
+  ],
+  "completed_title_artwork": {
+    "resources": [
+      999,
+      1000
+    ],
+    "caption_lines": 4,
+    "main_title": "ROBOPON",
+    "subtitle": "CARAMEL OF THE SEVEN SEAS",
+    "unchanged_64_badge": 1001,
+    "design": "simple English bitmap lettering replaces original Japanese mechanical logo/ribbon"
+  },
+  "completed_ready_banner": {
+    "resource_id": 456,
+    "caption": "READY",
+    "original": "よーい",
+    "original_init_copies": 6,
+    "live_context": "see local/ready-banner-evidence/coverage.json"
+  },
+  "ci8_inventory": {
+    "resource_count": 601,
+    "classification": "original atlas discovery including sprites/icons/unused material; not an untranslated count",
+    "evidence": "local/ready-banner-evidence/ci8-inventory.json",
+    "rendering_limit": "derived logical height from byte count; native tile/UV/context validation incomplete outside patched32-row banner",
+    "candidates": [
+      {
+        "id": 768,
+        "literal": "7つ海 / の伝説",
+        "classification": "translated book-label texture; see current native coverage"
+      },
+      {
+        "id": 769,
+        "literal": "7つ海 / の伝説",
+        "classification": "translated book-label texture; see current native coverage"
+      },
+      {
+        "id": 788,
+        "literal": "グキッ",
+        "classification": "translated CRACK; original effect initializer/lifetime guarded; native scope separate"
+      },
+      {
+        "id": 257,
+        "classification": "translated Clear Mirror / Still Water idiom; exact mesh/UV context unclassified"
+      }
+    ]
+  },
+  "completed_book_label_artwork": {
+    "resources": [
+      768,
+      769
+    ],
+    "semantic_fields": 1,
+    "caption_lines": 8,
+    "translation": "Legend of the Seven Seas",
+    "model_texture_pairs": [
+      [
+        330,
+        768
+      ],
+      [
+        331,
+        769
+      ]
+    ],
+    "coverage": "local/book-labels-evidence/coverage.json",
+    "native_closed_cover_title_observed": true,
+    "both_model_variants_verified": false
+  },
+  "completed_impact_sign_artwork": {
+    "resources": [
+      257,
+      788
+    ],
+    "semantic_groups": 2,
+    "caption_lines": 5,
+    "impact": "CRACK",
+    "source_sound_effect": "グキッ",
+    "signs": "CLEAR MIRROR / STILL WATER",
+    "sign_reading": "traditional right-to-left 鏡明 / 水止 gives 明鏡止水",
+    "coverage": "local/impact-signs-evidence/coverage.json"
+  },
+  "completed_file_action_artwork": {
+    "resource_id": 305,
+    "caption_lines": 3,
+    "labels": [
+      "START GAME",
+      "COPY DATA",
+      "DATA LOTTO"
+    ],
+    "live_use_classified": false,
+    "coverage": "local/file-action-art-evidence/coverage.json"
+  },
+  "completed_developer_menu": {
+    "fields": 18,
+    "direct_label_readers": 14,
+    "indexed_start_resume_modes": 4,
+    "catalog": "translation/developer-menu.json",
+    "coverage": "local/developer-menu-evidence/coverage.json",
+    "compact_move_label": "MV before numeric fields at x48",
+    "developer_access_or_behavior_modified": false
+  },
+  "raw_kind4_review": {
+    "resources": 148,
+    "interpretation": "IA16 tiled64x32, source-hashed atlas/contact review; no reader-format verification claimed",
+    "clear_japanese_captions_identified": [],
+    "inventory_is_untranslated_count": false,
+    "evidence": "local/developer-menu-evidence/ia16-inventory.json"
+  },
+  "completed_developer_status": {
+    "fields": 19,
+    "printf_fields": 8,
+    "format_cells_each": 11,
+    "catalog": "translation/developer-status-menu.json",
+    "coverage": "local/developer-status-evidence/coverage.json",
+    "developer_access_or_behavior_modified": false
+  },
+  "half_width_developer_candidates": [
+    {
+      "offset": "0x96124",
+      "source": " ｽﾄﾚｽ   : %d",
+      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+    },
+    {
+      "offset": "0x96134",
+      "source": " ｸｳﾌｸ   : %d",
+      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+    },
+    {
+      "offset": "0x96144",
+      "source": " ｴﾈﾀﾞﾏ  : %d",
+      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+    },
+    {
+      "offset": "0x96154",
+      "source": " ｵﾃﾂﾀﾞｲ : %d",
+      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+    }
+  ]
+}

@@ -1,38 +1,64 @@
-# Project backup
+# Encrypted recovery snapshots
 
-Latest snapshot: **shop alpha**, created November 05, 2026 at 01:52 PM PST.
-Coverage: 220 native records, 185 UI strings and 299 native choice blocks.
-All 71 automated tests pass. See `docs/shop-alpha.md` for runtime coverage.
+Latest: **developer-status-alpha**, nineteen original developer configuration/
+status fields. Coverage: 4,049 drafts, 1,526 UI entries, 299 choices and 48 bitmap
+lines in nineteen resources. All 214 tests pass. Native tool access is unconfirmed;
+no developer behavior/access is enabled. See docs/developer-status-alpha.md.
 
-`robopon64-progress-2026-11-05_135201-PST.zip.gpg` is a full restore snapshot, including original/current ROMs,
-the supplied emulator, current catalogs/tools/tests/docs/patches, documented
-screenshots, historical checkpoints and the verified native day-2 save.
-Git metadata, credentials, dependency caches and duplicate intermediate ROMs
-are omitted. Source and patch files are also available directly in the repo.
+Recovery index: robopon64-developer-status-alpha-34B0B97D.zip.gpg.parts.json.
+The encrypted archive verifies **2409 payload files**, plus manifest,
+including original ROM, emulator, native EEPROMs, source/patches, recovered
+inputs and evidence. Git metadata, credentials and the existing passphrase are
+excluded. The passphrase remains outside Git and the archive.
 
-The archive uses the same recovery passphrase supplied separately for the
-previous backup. The passphrase is not stored in this repository.
+The index records ordered AES256 parts of at most 96MiB, part/whole-cipher/
+plaintext SHA256 and sizes, and exact source revision. Verify hashes, stream
+ordered parts through GPG, then verify/extract with tools/verify_backup.py and
+tools/restore_backup.py. See RESTORE.md. Executable modes/safe relative symlinks
+are preserved. Fresh recovery repeats 214 tests, ROM/BPS/evidence/save/profile
+and historical recipe checks, then is persisted and reverified.
 
-## Restore
+Preceding robopon64-developer-menu-alpha-D8D54040.zip.gpg.parts.json retains its
+2,373-file manifest, three local ciphertext parts and verified restore. Older
+File Action restoration (2,330 files) is source/canonical/hash checked, with 52
+extras preserved before generated cleanup after new recovery; its ROM is
+independently reproduced through original+committed BPS before removal.
 
-Download the encrypted archive and both adjacent checksum files. Run:
+## Historical backups
+
+HEAD keeps only current and preceding snapshots. HISTORY.json records 303 retired
+paths with immutable blob/tag/commit identities: 275 ready-banner-alpha, seven
+book-labels-alpha, seven impact-signs-alpha, seven file-action-art-alpha and seven
+developer-menu-alpha anchors. All historical snapshots remain recoverable.
+No history/tag is rewritten or canonical archive deleted. Retrieve an archived
+file using its catalog commit:
 
 ```sh
-sha256sum -c robopon64-progress-2026-11-05_135201-PST.zip.gpg.sha256
-gpg --output robopon64-progress-2026-11-05_135201-PST.zip --decrypt robopon64-progress-2026-11-05_135201-PST.zip.gpg
-sha256sum -c robopon64-progress-2026-11-05_135201-PST.zip.sha256
+git show COMMIT:backups/FILENAME > /path/to/FILENAME
 ```
 
-Enter the existing recovery passphrase when prompted. Extract the ZIP and follow
-`rom-test/RESTORE.md`. `BACKUP_MANIFEST.json` lists per-file hashes. The ZIP was
-checked for corruption and every manifest entry verified. Independent patch
-application and a rebuild from the archived source/catalogs reproduce the
-included current ROM. Decrypting the encrypted copy reproduces the ZIP exactly.
+Missing blobs lazy-fetch from canonical GitHub. Sidecars/indexes stay in that
+archived tree. Use tools.archive_backups --ref PUBLISHED_TAG with two --keep
+filename prefixes when advancing snapshots. It verifies canonical annotated
+tags and retired blob identities. Dry-run is default; --apply changes only the
+index/catalog. One prefix may identify the pending snapshot.
 
-The included current ROM has MD5 prefix `EE13E958`. Its native EEPROM loads
-file A at day 2, 500G, with the entered player name and Merlin. A same-build
-checkpoint, if included, is for that exact ROM only; new patches require cold
-boots for verification.
+## Workspace checkout
 
-The earlier bed/save snapshot `robopon64-progress-2026-11-05_012741-PST.zip.gpg`
-is retained as a historical backup. It is not required to restore this snapshot.
+Exact sparse patterns:
+
+```text
+/*
+!/backups/*
+/backups/README.md
+/backups/HISTORY.json
+/backups/robopon64-developer-menu-alpha-*
+/backups/robopon64-developer-status-alpha-*
+```
+
+Run python -m tools.restore_git_cache first. The inherited empty ledger
+local/book-labels-evidence/git-ram-cache.json recreates the standard alternate
+with zero eager historical downloads. Source/history/refs, private assets and
+current recovery stay persistent. RAM-stage archive/encryption/fresh recovery,
+persist/recheck, then verified redundant cleanup. Preserve original/current/
+preceding ROMs, unmatched research and historical recipes.
