@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "B58BB62F48C8EB4FE26B763DE93089D6",
+  "audited_current_rom_md5": "D8D54040C23E70B2B37C162F71C242AD",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1489,
+  "catalogued_ui_entries": 1507,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -92,8 +92,8 @@
     "known_remaining_example": "other raw kind 4/image formats and unclassified native uses",
     "inventory_complete": false,
     "other_remaining_examples": [
-      "raw kind 4 atlas reading/context inventory incomplete",
-      "other model/gameplay variants and context review remain"
+      "other model/gameplay variants and context review",
+      "other compressed formats/copies and reader classification"
     ]
   },
   "untranslated_ui_copy_candidates": [],
@@ -125,9 +125,9 @@
   "completed_battle_cry_slots": 165,
   "completed_battle_cry_sets": 55,
   "novel_ui_scan": {
-    "scope": "uncompressed candidate text in original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
-    "classification": "unverified discovery queue; includes debug text and false positives, omits other storage/encodings/images and shorter text; not a remaining translation count",
-    "candidate_count": 61,
+    "scope": "uncompressed original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged current bytes and no catalog overlap",
+    "classification": "unverified discovery queue, including developer text and false positives; omits shorter/other encodings/images; not a remaining translation count",
+    "candidate_count": 47,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -376,90 +376,6 @@
         "status": "unverified_candidate"
       },
       {
-        "offset": "0x00144C7C",
-        "byte_length": 12,
-        "source": "オープニング",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144C8C",
-        "byte_length": 10,
-        "source": "ふねのなか",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144C98",
-        "byte_length": 9,
-        "source": "1さいしょ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CA4",
-        "byte_length": 8,
-        "source": "1つづき ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CB0",
-        "byte_length": 9,
-        "source": "2さいしょ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CBC",
-        "byte_length": 8,
-        "source": "2つづき ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CD8",
-        "byte_length": 6,
-        "source": "バトル",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CE0",
-        "byte_length": 12,
-        "source": "ずかんモード",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144CF0",
-        "byte_length": 12,
-        "source": "Progじっこう",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144D50",
-        "byte_length": 6,
-        "source": "セリフ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144D5C",
-        "byte_length": 14,
-        "source": "サウンドテスト",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144D6C",
-        "byte_length": 12,
-        "source": "GBコンバート",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144D7C",
-        "byte_length": 6,
-        "source": "おみせ",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00144D8C",
-        "byte_length": 6,
-        "source": "フラグ",
-        "status": "unverified_candidate"
-      },
-      {
         "offset": "0x001ED084",
         "byte_length": 12,
         "source": "ステージ :%d",
@@ -634,5 +550,21 @@
     ],
     "live_use_classified": false,
     "coverage": "local/file-action-art-evidence/coverage.json"
+  },
+  "completed_developer_menu": {
+    "fields": 18,
+    "direct_label_readers": 14,
+    "indexed_start_resume_modes": 4,
+    "catalog": "translation/developer-menu.json",
+    "coverage": "local/developer-menu-evidence/coverage.json",
+    "compact_move_label": "MV before numeric fields at x48",
+    "developer_access_or_behavior_modified": false
+  },
+  "raw_kind4_review": {
+    "resources": 148,
+    "interpretation": "IA16 tiled64x32, source-hashed atlas/contact review; no reader-format verification claimed",
+    "clear_japanese_captions_identified": [],
+    "inventory_is_untranslated_count": false,
+    "evidence": "local/developer-menu-evidence/ia16-inventory.json"
   }
 }

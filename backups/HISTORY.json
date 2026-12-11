@@ -846,6 +846,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.part001": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "4b8ee1d6677d6ad79a23a1d138e860d8daba0326",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.part002": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "f8fb68acbf4b95d9af9e847acf1a5eb616931d8b",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.part003": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "5ba1aec661cf98595abbd79ac3af6a4129508dcc",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.parts.json": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "78cf056d6ee0edcfc68841121ff1ed676f114ad2",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.parts.sha256": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "71b6bbd01f53e414ad415cdc98f35a75694a645a",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.gpg.sha256": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "af8898ed84ef72e21ec0abb9d968b798b5463d9b",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
+    "backups/robopon64-impact-signs-alpha-530F92DB.zip.sha256": {
+      "commit": "79b9fa7be23b1fd5f193942e2d8fa0c174be0e7f",
+      "git_blob": "a044b6a2d95aadb943d6862892fc3096f7715653",
+      "tag": "file-action-art-alpha",
+      "tag_object": "d063e4354f471a34e8f3cdeb908dd72b4f74ac16"
+    },
     "backups/robopon64-interface-copies-alpha-09975ECB.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "2ebf5333263c49821701e2b35d40f850d36a3c57",
