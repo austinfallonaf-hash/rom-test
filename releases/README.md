@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `developer-menu-alpha.bps`: current cumulative partial draft with eighteen
+- `developer-status-alpha.bps`: current cumulative partial draft with nineteen
+  developer configuration/status fields, 1,526 UI entries and unchanged graphics.
+  See docs/developer-status-alpha.md for source/native/recovery scope.
+
+- `developer-menu-alpha.bps`: earlier cumulative partial draft with eighteen
   original developer launch/tool labels, 1,507 UI entries and unchanged graphics.
   See docs/developer-menu-alpha.md for source/native/recovery scope.
 

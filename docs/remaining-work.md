@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,507 UI entries, 299 choices and 48 bitmap captions in nineteen
-resources. This batch translates eighteen developer launch/tool labels; graphics stay exact.
+Separate catalogs cover 1,526 UI entries, 299 choices and 48 bitmap captions in nineteen
+resources. This batch translates nineteen developer configuration/status fields; graphics stay exact.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -16,7 +16,9 @@ Existing saved names remain data.
   The main GB simple and colored status/error, operation-guide, loading/save
   tables and three operation labels are now translated. Other module copies
   still need tracing. Additional unverified candidates include
-  other module/developer text, including status banks near 0x95AA0 and 0x1ED084.
+  other module/developer text, including data/scene banks near 0x95AA0 and the viewer near 0x1ED084.
+  The configuration/status bank at 0x962F8..0x964EC is now translated.
+  Four half-width kana fields at 0x96124..0x96154 remain outside the earlier scan.
   The eighteen launch/tool labels near 0x144C7C are now translated. The ending reward banner and Caramela heading
   are now drafted. The credit fields are
   now drafted; names and ending context still need review. The six minigame pause/counter/time banks
@@ -45,6 +47,9 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Developer-status scope is local/developer-status-evidence/coverage.json.
+Nineteen fields/eight printf arguments are build/reader-validated; native tool access remains unconfirmed.
 
 Developer-menu scope is local/developer-menu-evidence/coverage.json.
 All eighteen labels are build/reader-validated; native developer access is unconfirmed.
