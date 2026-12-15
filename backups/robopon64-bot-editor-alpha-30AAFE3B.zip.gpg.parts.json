@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "99085de8d151efc2370c2baf0d2728f74dbf05e4",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-bot-editor-alpha-30AAFE3B.zip.gpg",
+    "bytes": 267137722,
+    "sha256": "f117ed1c794f7d5de2ffc43770fc17189721a82a869a3394097a2cbefa283a5f"
+  },
+  "plaintext": {
+    "filename": "robopon64-bot-editor-alpha-30AAFE3B.zip",
+    "bytes": 267137610,
+    "sha256": "33713877469033056b5251c19f166e530be65fc11c05a70e65eba87900e6e825"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "3caa389b35dda9e5320fd5b10200647ade3d616e6036b2ed691eb97001d5eacb"
+    },
+    {
+      "filename": "robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "6e7ea4396e11427fbfba661eda81da35d10912b15a2add0a1e4c2450696259a2"
+    },
+    {
+      "filename": "robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part003",
+      "bytes": 65811130,
+      "sha256": "5fefa086f31b6d098e591480bd460b7bda848afa383be9b11bcc5282ad1bdb46"
+    }
+  ]
+}
