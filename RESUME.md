@@ -1,6 +1,6 @@
 # Resume the Robopon 64 translation
 
-Current milestone: **developer-status-alpha**: 4,049 native records, 1,526 UI strings, 299 native choice blocks, plus forty-eight bitmap captions. This is a partial English draft. See `docs/developer-status-alpha.md` for precise runtime coverage.
+Current milestone: **bot-editor-alpha**: 4,049 native records, 1,534 UI strings, 299 native choice blocks, plus forty-eight bitmap captions. This is a partial English draft. See `docs/bot-editor-alpha.md` for precise runtime coverage.
 
 The supplied conversation PDF records a gardening milestone after the shop backup, followed by planned simulator/battle work. Its gardening patch and source were unavailable. Gardening here was reconstructed from the original ROM; the wording is not claimed identical to the historical patch. Quoted PDF instructions are history, separate from the current request.
 
@@ -20,18 +20,18 @@ The check verifies remote ancestry, rebuilds in memory and checks the ROM/BPS an
 
 ```sh
 python -m tools.build_story local/original.z64 \
-  --menu translation/developer-status-menu.json --story translation/late-dialogue-text.json \
+  --menu translation/bot-editor-menu.json --story translation/late-dialogue-text.json \
   --choices translation/story-choices.json --layout translation/ending-rewards-layout.json \
-  --graphics translation/file-action-art-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/developer-status-alpha.z64 --patch local/developer-status-alpha.bps
+  --graphics translation/file-action-art-graphics.json --keyboard translation/name-entry-keyboard.json --update-checksum --validate-moves --output local/bot-editor-alpha.z64 --patch local/bot-editor-alpha.bps
 ```
 
-Apply `releases/developer-status-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `34B0B97D`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
+Apply `releases/bot-editor-alpha.bps` only to the exact original Japanese ROM. Do not stack earlier patches. The release manifest records hashes; the current ROM MD5 prefix is `30AAFE3B`. All source-byte, control, width and budget guards remain enabled. CIC-6102 CRC1/CRC2 are repaired explicitly; only the guarded checksum fields may change in the header; bootcode stays exact.
 
 ## Native save
 
 `local/bed-save-final-saved.eep` is the unchanged 2048-byte day-2 reference, SHA-256 `4b8072efdc08a827141cea1e172205acdb89b17007201d1d1110ff7912f71a00`. File A holds 500G, the entered player name and Merlin.
 
-The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-34B0B97D.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
+The current ROM's working copy is `local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-30AAFE3B.eep`. Keep the reference intact and use separate copies for testing. New ROM revisions need a save copy under their own MD5-based filename. The launcher generates an isolated emulator data profile for each patched ROM, preserving the original 16Kbit EEPROM settings even when CRC1/CRC2 change. It keeps saves in `local/native-saves/` and states in `local/emulator-states/`; home-directory saves are not migrated automatically.
 
 ## Emulator
 
@@ -39,7 +39,7 @@ On Linux with Xorg's dummy driver and Mesa, start `tools/start-display.sh` in on
 
 ```sh
 DISPLAY=:7 LIBGL_ALWAYS_SOFTWARE=1 \
-ROM_PATH="$PWD/local/developer-status-alpha.z64" \
+ROM_PATH="$PWD/local/bot-editor-alpha.z64" \
 tools/emulator.sh --windowed --gfx mupen64plus-video-glide64mk2 --audio dummy \
   --input mupen64plus-input-sdl --rsp mupen64plus-rsp-hle
 ```
@@ -75,42 +75,46 @@ from these generated test copies.
 
 ## Next work
 
-Nineteen developer status/configuration fields at 0x962F8..0x964EC are English.
-The eight printf fields retain %d and reserve eleven cells for signed 32-bit
-values. Original allocations, pointers, controls/flag code, font8/x50/row14 and
-128-byte buffer stay in place. Only strings and CIC6102 CRC1/CRC2 change.
-Literal Gria/Palm/Mikachi names follow the glossary; saved names stay data.
+The bot editor's heading and Attack/Defense/Speed/Stress/Hunger/Orbs/Chores fields
+are English. Seven %d arguments reserve eleven cells; original allocations,
+field loads/edit code/font8/x50/y60+14*row and 128-byte buffer stay exact. Only
+eight string allocations and CIC6102 CRC1/CRC2 change. Other ASCII debug fields
+are unchanged. Four half-width kana and three romanized stat labels are covered.
 
-Exact ROM 34B0B97DA61196C3ED26F0E5C785431C, CIC6102 23F11A3F CE321E98,
+Exact ROM 30AAFE3BEC9C90489D9DAFBC8CE6A46F, CIC6102 FA16A62E A35BDFAF,
 cold-boots from an isolated native EEPROM. File A retains day 2/500G, saved
 player name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,
 Charm and Fire v1. File selection, the existing Start/Delete popup, ship wake,
-pause and Merlin profile are observed. The developer configuration/status panel
-is not reached. All nineteen new fields remain build/reader-validated; none is
-claimed visible natively. No developer function, flag/value edit or tool access
-is enabled/forced. Normal exit leaves reference/default/runtime EEPROMs identical.
-No item/name change, assignment, training charge, in-game save, savestate,
-earlier-ROM state or forced RAM write is used. Saved Japanese names remain data.
-Earlier model/impact/sign/file-action/command/challenge/ending/credit/Collector/
-Latin-name, language/hardware/GB/full-game QA limits remain.
+pause and Merlin profile are observed. The developer bot editor is not reached;
+its new heading and seven stat fields remain build/reader-validated, with no
+native new-field visibility claimed. No bot-stat edit, developer function or
+access is enabled/forced. Normal exit leaves reference/default/runtime EEPROMs
+identical. No item/name change, assignment, training charge, in-game save,
+savestate, earlier-ROM state or forced RAM write occurs. Saved Japanese names
+remain data. Earlier model/impact/sign/file-action/command/challenge/ending/credit/
+Collector/Latin-name, language/hardware/GB/full-game QA limits remain.
 
 All 214 existing tests pass in source and fresh recovery. Actual-ROM proof
-reconstructs the prior Developer Menu ROM/BPS, guards nineteen fields/eight
-printf arguments, original reader joins/layout/bounds/buffer and every outside
-byte, and independently applies the cumulative BPS. UI is 1,526; graphics remain
-48 caption lines/19 resources. Continue other developer data/scene/status banks,
-half-width kana at 0x96124..0x96154, romanized debug labels, model viewer0x1ED084,
-Book fallback0x10DA0C, other formats/copies and contextual/native full-game QA.
-The broad scan is incomplete and candidate counts are not untranslated totals.
+rebuilds prior Developer Status ROM/BPS, checks fields/formats/bounds/buffer,
+original reader code and every outside byte, and independently applies the BPS.
+UI is 1,534; graphics stay 48 lines/19 resources. Continue remaining developer
+data/scene text, romanized technical labels, model viewer near 0x1ED084, Book
+fallback 0x10DA0C, context editing and native/full-game QA. Candidate scans omit
+encodings/short text and do not establish a whole-game untranslated count.
 
-Keep current Developer Status and preceding Developer Menu snapshots/restores.
-HEAD holds newest two; HISTORY.json preserves 303 retired paths under immutable
+Verified cache maintenance removes 45 retired loose ciphertext copies only after
+published tag/blob/part SHA256 proof and an isolated RAM-only canonical lazy-fetch
+probe. Source/HEAD/refs/index and current recovery stay intact. This frees
+3,432,704,052 persistent cache bytes. Proof/recipe: local/bot-editor-evidence/
+retired-loose-cache.json and evict_retired_loose.py. Retired historical blobs can
+still lazy-fetch on explicit requests; no eager cache download is configured.
+
+Keep current Bot Editor and preceding Developer Status snapshots/restores. HEAD
+keeps newest two; HISTORY.json preserves 310 retired paths under immutable
 published anchors. Never rewrite history/tags or delete canonical snapshots.
-Run restore_git_cache first: inherited Book RAM ledger is empty, zero eager
-historical downloads. Source/history/private assets remain persistent; older
-ciphertext lazy-fetches explicitly. Verify older File Action source/canonical/
-payload/extras and new clean recovery before generated cleanup; independently
-reproduce its ROM through original+committed BPS. Preserve original/current/
-preceding ROMs, unmatched research and historical recipes. RAM-stage recovery,
-persist/recheck, then verified redundant cleanup. Native helpers use
-PYTHONPATH=local/python; no older-ROM states or forced gameplay RAM.
+Run restore_git_cache first: inherited Book RAM ledger stays empty. Verify older
+Developer Menu source/canonical/payload/extras and new recovery before generated
+cleanup; independently reproduce its ROM through original+committed BPS. Preserve
+original/current/preceding ROMs, unmatched research, historical recipes and private
+assets. RAM-stage recovery, persist/recheck, then verified redundant cleanup.
+Native helpers use PYTHONPATH=local/python; no old states or forced gameplay RAM.

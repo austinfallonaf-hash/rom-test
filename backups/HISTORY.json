@@ -540,6 +540,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.part001": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "5525df89a0d87de1e341eb3355d871174cf29f2d",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.part002": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "bc5d5701b3332affaddeaa3470dfc499fe12d599",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.part003": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "055861d3e50c54090a79ebf3c8f64b9186bf5e2f",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.parts.json": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "1be51b983a7c88595c1c7f53727918888e653c0d",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.parts.sha256": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "eef4eb7ac02cf002310241b8629c7e3dfa86e2f5",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.gpg.sha256": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "008799f5f28ae9425512adfda9c131727233b71b",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
+    "backups/robopon64-developer-menu-alpha-D8D54040.zip.sha256": {
+      "commit": "8b1b811ef9f7edf633b46ea5d3ab09cefbf5b0aa",
+      "git_blob": "8af4015def2a185405cea709a5f1ff2257d4d1a2",
+      "tag": "developer-status-alpha",
+      "tag_object": "5e21444c584cd096ac87a2e3b5446a23f59277db"
+    },
     "backups/robopon64-ending-rewards-alpha-F11CB4DD.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "fb47980c9310daa0de579cce40b18e0bf852933e",

@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "34B0B97DA61196C3ED26F0E5C785431C",
+  "audited_current_rom_md5": "30AAFE3BEC9C90489D9DAFBC8CE6A46F",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1526,
+  "catalogued_ui_entries": 1534,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -125,9 +125,9 @@
   "completed_battle_cry_slots": 165,
   "completed_battle_cry_sets": 55,
   "novel_ui_scan": {
-    "scope": "original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 characters, no backslash commands, unchanged target bytes, no catalog overlap",
-    "classification": "unverified discovery, includes debug text/false positives and omits shorter/half-width/other encodings; not an untranslated count",
-    "candidate_count": 32,
+    "scope": "original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 chars, no backslash commands, unchanged target bytes, no catalog overlap",
+    "classification": "unverified discovery, includes debug text/false positives; omits shorter/half-width/romanized/other encodings; not an untranslated total",
+    "candidate_count": 31,
     "candidates": [
       {
         "offset": "0x00095AA0",
@@ -181,12 +181,6 @@
         "offset": "0x00095D4C",
         "byte_length": 22,
         "source": "ソフトデータのチェック",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00096074",
-        "byte_length": 30,
-        "source": "キャラクタのステータスへんこう",
         "status": "unverified_candidate"
       },
       {
@@ -485,26 +479,35 @@
     "coverage": "local/developer-status-evidence/coverage.json",
     "developer_access_or_behavior_modified": false
   },
-  "half_width_developer_candidates": [
+  "completed_bot_editor": {
+    "fields": 8,
+    "printf_fields": 7,
+    "half_width_kana_fields": 4,
+    "romanized_stat_fields": 3,
+    "catalog": "translation/bot-editor-menu.json",
+    "coverage": "local/bot-editor-evidence/coverage.json",
+    "native_access_or_actions_modified": false
+  },
+  "completed_half_width_developer_fields": [
     {
       "offset": "0x96124",
       "source": " ｽﾄﾚｽ   : %d",
-      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+      "classification": "translated in bot-editor-menu; native access pending"
     },
     {
       "offset": "0x96134",
       "source": " ｸｳﾌｸ   : %d",
-      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+      "classification": "translated in bot-editor-menu; native access pending"
     },
     {
       "offset": "0x96144",
       "source": " ｴﾈﾀﾞﾏ  : %d",
-      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+      "classification": "translated in bot-editor-menu; native access pending"
     },
     {
       "offset": "0x96154",
       "source": " ｵﾃﾂﾀﾞｲ : %d",
-      "classification": "untranslated developer status field; reader/context traced preliminarily, outside earlier kana scan"
+      "classification": "translated in bot-editor-menu; native access pending"
     }
   ]
 }
