@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `scene-selector-alpha.bps`: current cumulative partial draft with fifteen
+- `data-menu-alpha.bps`: current cumulative partial draft with eight developer
+  menu entries and three data-check headings, 1,560 UI entries and unchanged
+  graphics/actions. See docs/data-menu-alpha.md.
+
+- `scene-selector-alpha.bps`: earlier cumulative partial draft with fifteen
   developer scene labels, 1,549 UI entries and unchanged graphics. Event IDs and
   playback controls remain intact; see docs/scene-selector-alpha.md.
 

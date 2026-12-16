@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "scene-selector-alpha",
+  "milestone": "data-menu-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,11 +9,11 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/scene-selector-alpha-manifest.json",
-  "release_patch": "releases/scene-selector-alpha.bps",
-  "playable_rom": "local/scene-selector-alpha.z64",
+  "release_manifest": "releases/data-menu-alpha-manifest.json",
+  "release_patch": "releases/data-menu-alpha.bps",
+  "playable_rom": "local/data-menu-alpha.z64",
   "catalogs": {
-    "menu": "translation/scene-selector-menu.json",
+    "menu": "translation/data-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
     "layout": "translation/ending-rewards-layout.json",
@@ -22,7 +22,7 @@
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1549,
+    "ui_strings": 1560,
     "native_choice_blocks": 299,
     "graphic_captions": 48,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "0032E8A1",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-0032E8A1.eep",
+    "rom_md5_prefix": "CF7E9C70",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-CF7E9C70.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-scene-selector-alpha-0032E8A1.zip.gpg.parts.json",
+  "latest_encrypted_backup": "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.parts.json",
   "automated_tests": 214,
-  "next_task": "Continue developer data/menu labels near 0x95AA0..0x95D4C, romanized technical/debug terms, model viewer near 0x1ED084 and Book fallback 0x10DA0C; classify reader/context before editing. Fifteen scene-selector labels 0x96178..0x96280 are English. Original fifteen text pointers and event IDs, index 0..14, 60-byte pointer copy, %d:%s formatting, x50/y60/font8/scale1, controls/dispatch/epilogue and every other ROM byte remain exact except CIC6102 CRC1/CRC2. Maximum selected event-code/English-label output is 20 characters/21 bytes including NUL, ending at x210 within 128-byte buffer and 320-pixel screen. No scene playback/developer access is enabled. Names follow provisional glossary; Runner Growth labels gardening runner growth without adding story context. UI 1549/layout 196, graphics 48/19. Native scope local/scene-selector-evidence/coverage.json. Full-game/native/model/impact/sign/file-action/command/challenge/ending/credit/Collector/Latin-name/language/hardware/GB QA remains. Saved Japanese names stay data. Keep current Scene Selector and preceding Bot Editor snapshots/restores; older Developer Status generated cleanup needs source/canonical/payload/extras proof, new verified recovery and independent original+committed-BPS ROM reproduction. HEAD keeps newest two; HISTORY preserves 317 retired paths under published immutable anchors. Never rewrite history/tags or delete canonical snapshots. Run restore_git_cache first: inherited Book RAM ledger is empty with zero eager downloads. Previous Bot Editor cache proof/recipe for 45 retired loose ciphertexts remains in local/bot-editor-evidence; canonical SHA256/remote lazy-fetch proof preserves source/history/current recovery. Preserve original/current/preceding ROMs, unmatched research, recipes and private assets. RAM-stage recovery, persist/recheck, then verified redundant cleanup. Cold-boot exact ROMs using isolated native EEPROMs; no old states or forced gameplay RAM.",
+  "next_task": "Continue model-viewer labels near 0x1ED084, classify Book fallback 0x10DA0C, romanized technical/debug terms and other encodings/copies/images; trace reader/context before editing. Eleven data-menu/header fields at 0x95AA0..0x95D4C are now English. Eight original text/action pointers, 32-byte copy to fp+0x38, index 0..7, font8/scale1/x30/y30+14*index and complete menu/joins at 0x89D78..0x8A294 stay exact. Third draw argument 40 remains unchanged without claiming its meaning. Menu labels max 10 cells, at most original 11 glyphs, right edge 110. Three header readers retain x20/y30+13*index/font8/scale1, max 16 cells/right 148. Slot 6 still dispatches original scene selector 0x8F654. Only eleven text allocations and CIC6102 CRC1/2 differ from prior Scene Selector. No developer access/actions/layout changes. UI 1560/layout 196/graphics 48 in 19 resources. Native scope local/data-menu-evidence/coverage.json; all new fields build/reader-only. Whole-game translation total remains unknown; language/context/native/hardware QA remains. Saved Japanese names remain data. Keep current Data Menu and preceding Scene Selector snapshots/restores; older Bot Editor generated cleanup requires source/canonical/payload/extras proof, new verified restore and independent original+committed-BPS ROM reproduction. HEAD keeps newest two, HISTORY 324 retired paths under immutable published anchors. Never rewrite history/tags or delete canonical snapshots. Inherited Book RAM ledger stays empty; restore_git_cache downloads zero historical blobs eagerly. Prior Bot Editor cache proof/recipe for 45 retired loose ciphertexts remains at local/bot-editor-evidence; preserve source/history/current recovery. Preserve original/current/preceding ROMs, unmatched research, historical recipes and private assets. RAM-stage recovery, persist/recheck, then verified redundant cleanup. Exact-ROM cold boots use isolated EEPROMs; no old states or forced RAM.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/scene-selector-alpha",
+  "checkpoint_ref": "refs/tags/data-menu-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "0032E8A1",
+    "rom_md5_prefix": "CF7E9C70",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -84,11 +84,12 @@
     "historical_developer_menu": "Exact ROM D8D54040C23E70B2B37C162F71C242AD cold-boots from an isolated native\nEEPROM. File A retains day 2/500G, saved player name グリアああ and Merlin's\nHP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200, Charm and Fire v1. File selection,\nthe existing Start/Delete popup, ship wake, pause and Merlin profile are observed.\nThe developer launch/tool menu is not reached. Its eighteen new fields remain\nbuild/reader-validated; no native developer access or visible new label is claimed.\nNo developer function, flag edit, tool action or gameplay state is enabled/forced.\nNormal exit leaves reference/default/runtime EEPROMs identical. No item/name\nchange, assignment, training charge, in-game save, savestate, earlier-ROM state\nor forced RAM write is used. Saved Japanese names remain data. Earlier model/\nimpact/sign/file-action/command/challenge/ending/credit/Collector/Latin-name,\nlanguage/hardware/GB/full-game QA limits remain.",
     "historical_developer_status": "Exact ROM 34B0B97DA61196C3ED26F0E5C785431C, CIC6102 23F11A3F CE321E98,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer configuration/status panel\nis not reached. All nineteen new fields remain build/reader-validated; none is\nclaimed visible natively. No developer function, flag/value edit or tool access\nis enabled/forced. Normal exit leaves reference/default/runtime EEPROMs identical.\nNo item/name change, assignment, training charge, in-game save, savestate,\nearlier-ROM state or forced RAM write is used. Saved Japanese names remain data.\nEarlier model/impact/sign/file-action/command/challenge/ending/credit/Collector/\nLatin-name, language/hardware/GB/full-game QA limits remain.",
     "historical_bot_editor": "Exact ROM 30AAFE3BEC9C90489D9DAFBC8CE6A46F, CIC6102 FA16A62E A35BDFAF,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer bot editor is not reached;\nits new heading and seven stat fields remain build/reader-validated, with no\nnative new-field visibility claimed. No bot-stat edit, developer function or\naccess is enabled/forced. Normal exit leaves reference/default/runtime EEPROMs\nidentical. No item/name change, assignment, training charge, in-game save,\nsavestate, earlier-ROM state or forced RAM write occurs. Saved Japanese names\nremain data. Earlier model/impact/sign/file-action/command/challenge/ending/credit/\nCollector/Latin-name, language/hardware/GB/full-game QA limits remain.",
-    "scene_selector": "Exact ROM 0032E8A1E8BBF07C213813CFAFEF0606, CIC6102 6101414E B5E31C69,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer scene selector is not\nreached; all fifteen new labels remain build/reader-validated, with no new-label\nvisibility or scene playback claimed. No developer access, selected scene/event,\nflag or gameplay state is enabled/forced. Normal exit leaves reference/default/\nruntime EEPROMs identical. No item/name change, assignment, training charge,\nin-game save, savestate, earlier-ROM state or forced RAM write occurs. Saved\nJapanese names remain data. Earlier model/impact/sign/file-action/command/\nchallenge/ending/credit/Collector/Latin-name, language/hardware/GB/full-game\nQA limits remain."
+    "historical_scene_selector": "Exact ROM 0032E8A1E8BBF07C213813CFAFEF0606, CIC6102 6101414E B5E31C69,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer scene selector is not\nreached; all fifteen new labels remain build/reader-validated, with no new-label\nvisibility or scene playback claimed. No developer access, selected scene/event,\nflag or gameplay state is enabled/forced. Normal exit leaves reference/default/\nruntime EEPROMs identical. No item/name change, assignment, training charge,\nin-game save, savestate, earlier-ROM state or forced RAM write occurs. Saved\nJapanese names remain data. Earlier model/impact/sign/file-action/command/\nchallenge/ending/credit/Collector/Latin-name, language/hardware/GB/full-game\nQA limits remain.",
+    "data_menu": "Exact ROM CF7E9C70E957750FD8980F713389410F, CIC6102 EA932246 2097987A,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer data menu and check\nscreens are not reached; all eleven new fields remain build/reader-validated,\nwith no new-label visibility or action playback claimed. No developer access,\naction, flag or gameplay state is enabled/forced. Normal exit leaves reference/\ndefault/runtime EEPROMs identical. No item/name change, assignment, training\ncharge, in-game save, savestate, earlier-ROM state or forced RAM write occurs.\nSaved Japanese names remain data. Earlier model/impact/sign/file-action/command/\nchallenge/ending/credit/Collector/Latin-name, language/hardware/GB/full-game\nQA limits remain."
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 2484,
+  "backup_payload_files_verified": 2520,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -98,8 +99,8 @@
       "!/backups/*",
       "/backups/README.md",
       "/backups/HISTORY.json",
-      "/backups/robopon64-bot-editor-alpha-*",
-      "/backups/robopon64-scene-selector-alpha-*"
+      "/backups/robopon64-scene-selector-alpha-*",
+      "/backups/robopon64-data-menu-alpha-*"
     ],
     "older_backups": "Historical source/patches/refs remain local; older ciphertext blobs are fetched from canonical GitHub on demand through Git promisor partial-clone storage. Current/preceding parts stay present. Update sparse patterns before staging new parts."
   },

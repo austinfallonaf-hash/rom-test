@@ -1,6 +1,6 @@
 {
   "source_rom_sha256": "02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881",
-  "audited_current_rom_md5": "0032E8A1E8BBF07C213813CFAFEF0606",
+  "audited_current_rom_md5": "CF7E9C70E957750FD8980F713389410F",
   "native_table": {
     "records": 4115,
     "english_drafts": 4049,
@@ -77,7 +77,7 @@
     "remaining_text_bearing_records": 0
   },
   "catalogued_choice_blocks": 299,
-  "catalogued_ui_entries": 1549,
+  "catalogued_ui_entries": 1560,
   "latin_keyboard": {
     "rows": 5,
     "columns": 16,
@@ -127,62 +127,8 @@
   "novel_ui_scan": {
     "scope": "original first0x300000 bytes; tools.rom_text.candidates with >=2 kana, <=75 chars, no backslash commands, unchanged target bytes, no catalog overlap",
     "classification": "unverified discovery, includes debug text/false positives and omits short/half-width/romanized/other encodings; not an untranslated total",
-    "candidate_count": 16,
+    "candidate_count": 7,
     "candidates": [
-      {
-        "offset": "0x00095AA0",
-        "byte_length": 22,
-        "source": "キャラクタ（ＤＡＴＡ）",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095AE8",
-        "byte_length": 22,
-        "source": "くみあわせ（ＤＡＴＡ）",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095B00",
-        "byte_length": 8,
-        "source": "へんこう",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095B0C",
-        "byte_length": 16,
-        "source": "キャラのへんこう",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095B20",
-        "byte_length": 10,
-        "source": "キャラげき",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095B2C",
-        "byte_length": 20,
-        "source": "ロボステータスをみる",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095B6C",
-        "byte_length": 22,
-        "source": "パーツデータのチェック",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095C44",
-        "byte_length": 26,
-        "source": "くみあわせデータのチェック",
-        "status": "unverified_candidate"
-      },
-      {
-        "offset": "0x00095D4C",
-        "byte_length": 22,
-        "source": "ソフトデータのチェック",
-        "status": "unverified_candidate"
-      },
       {
         "offset": "0x0010DA0C",
         "byte_length": 8,
@@ -428,5 +374,16 @@
     "catalog": "translation/scene-selector-menu.json",
     "coverage": "local/scene-selector-evidence/coverage.json",
     "native_access_or_scene_actions_modified": false
+  },
+  "completed_data_menu": {
+    "fields": 11,
+    "indexed_entries": 8,
+    "direct_headers": 3,
+    "text_pointer_table": "0x95b44",
+    "action_table": "0x95a30",
+    "actions_unchanged": true,
+    "catalog": "translation/data-menu.json",
+    "coverage": "local/data-menu-evidence/coverage.json",
+    "native_access_or_actions_modified": false
   }
 }

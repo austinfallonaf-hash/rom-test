@@ -222,6 +222,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part001": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "fdfc76535594390b31a8b8e7e14d7a9364d66ba1",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part002": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "e12307cc336021785be2e27840a2181ffe8f00bb",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.part003": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "3b987fef5b3d4bdb82d542ececbb1d48b55d0181",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.parts.json": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "40c24ae085f1119ae55d160ba2732a66de6e4ea3",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.parts.sha256": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "e84693f28ea2b4b067c23b6889bde13e322f1d45",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.gpg.sha256": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "c425df3cc5dbe0f5bcc09b6c3ccd51c6a648979d",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
+    "backups/robopon64-bot-editor-alpha-30AAFE3B.zip.sha256": {
+      "commit": "ebea569e646668f3bcfd0c86bc635f55c7ce257a",
+      "git_blob": "fcb4adaacbf6c64caf550973c633b2b7cf18aff5",
+      "tag": "scene-selector-alpha",
+      "tag_object": "b1de95ea1ec37e7b5cd63ed0973cc17178ea3424"
+    },
     "backups/robopon64-bot-food-alpha-DE539AAB.zip.gpg": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "c90b7f1a070c095c3b2ee7110e3c55d94547b65f",
