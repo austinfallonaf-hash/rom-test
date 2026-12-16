@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "408feef6b0996de61fc13b409177bfdbb976a517",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-data-menu-alpha-CF7E9C70.zip.gpg",
+    "bytes": 271795561,
+    "sha256": "392e310324ad47bb753bfa200a11438507bb5125c68614e32038a06307372e27"
+  },
+  "plaintext": {
+    "filename": "robopon64-data-menu-alpha-CF7E9C70.zip",
+    "bytes": 271795450,
+    "sha256": "18a5acd0499b2a28434133b971d947ef8dfc7436107c723698edf3ee3710e974"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "aee185dae7f1e2d16f2e42d57716c0422ef33a26d0617f2597fbc530f10ee972"
+    },
+    {
+      "filename": "robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "cbf7e2b8989cbaafe41d842e107ec18f5428d420ca6fb9756617fecf1ba378d6"
+    },
+    {
+      "filename": "robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part003",
+      "bytes": 70468969,
+      "sha256": "69b5a332704b3bd378aa0da16699e02b0c03bd38ce033ce3fda582f419c7d7cb"
+    }
+  ]
+}
