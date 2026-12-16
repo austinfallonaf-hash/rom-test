@@ -6,11 +6,17 @@ import json
 import re
 from pathlib import Path
 from tools.rom_text import EXPECTED_SHA256
+from tools.n64_checksum import repair6102
 
 
-FORMAT = re.compile(r'%[-+0-9.]*[dsxXf]')
+FORMAT = re.compile(r'%[-+0-9.]*(?:l?d|[sxXf])')
 COLOR = re.compile(re.escape(chr(92)) + r'C[0-9]{3}')
 PAGE_COLOR = re.compile(re.escape(chr(92)) + r'(?:C[0-9]{3}|L)')
+# The UI parser consumes O plus three decimal digits as command 2009 and an
+# argument; the handler advances without drawing a glyph (see training notes).
+O_CONTROL = re.compile(re.escape(chr(92)) + r'O[0-9]{3}')
+PLAYER_NAME = re.compile(re.escape(chr(92)) + r'H000')
+SEMANTIC = re.compile(re.escape(chr(92)) + r'(?:C[0-9]{3}|O[0-9]{3}|H000|L)')
 
 
 def validate_text(entry):
@@ -23,12 +29,14 @@ def validate_text(entry):
         raise ValueError('Color controls must be preserved in order')
     if PAGE_COLOR.findall(source) != PAGE_COLOR.findall(target):
         raise ValueError('Page controls and their color context must be preserved')
-    if chr(92) in COLOR.sub('', source).replace(newline, '').replace(page, ''):
+    if SEMANTIC.findall(source) != SEMANTIC.findall(target):
+        raise ValueError('Player-name and O controls and their color/page context must be preserved')
+    if chr(92) in O_CONTROL.sub('', PLAYER_NAME.sub('', COLOR.sub('', source))).replace(newline, '').replace(page, ''):
         raise ValueError('Unsupported source control sequence')
     for text in (source, target):
         if '%' in FORMAT.sub('', text).replace('%%', ''):
             raise ValueError('Unsupported printf specifier')
-    plain = COLOR.sub('', target).replace(newline, '').replace(page, '')
+    plain = O_CONTROL.sub('', PLAYER_NAME.sub('', COLOR.sub('', target))).replace(newline, '').replace(page, '')
     if chr(92) in plain:
         raise ValueError('Unsupported or malformed control sequence')
     if FORMAT.findall(source) != FORMAT.findall(target):
@@ -44,7 +52,10 @@ def validate_text(entry):
         widths = []
         for spec in formats:
             digits = re.search(r'[1-9][0-9]*', spec)
-            widths.append(16 if spec[-1] == 's' else max(6, int(digits[0]) if digits else 0))
+            # N64 long is signed 32-bit; decimal output can include eleven
+            # cells. Narrow observed fields must supply their own bound.
+            minimum = 11 if 'l' in spec else 6
+            widths.append(16 if spec[-1] == 's' else max(minimum, int(digits[0]) if digits else 0))
     widths = [max(n, int(m[0]) if (m := re.search(r'[1-9][0-9]*', spec)) else 0)
               for n, spec in zip(widths, formats)]
     index = 0
@@ -53,7 +64,8 @@ def validate_text(entry):
         text = 'X' * widths[index]
         index += 1
         return text
-    visible = FORMAT.sub(reserve, COLOR.sub('', target))
+    # H000 is the observed five-glyph player-name insertion in harvest messages.
+    visible = FORMAT.sub(reserve, O_CONTROL.sub('', PLAYER_NAME.sub('X' * 5, COLOR.sub('', target))))
     limit = entry.get('max_cells', 16)
     if any(len(line) > limit for screen in visible.split(page) for line in screen.split(newline)):
         raise ValueError(f'English line exceeds the save-menu {limit}-cell limit')
@@ -65,7 +77,16 @@ def validate_text(entry):
             raise ValueError(f'English page exceeds {max_lines} lines')
 
 
-def build(original, entries):
+def allocation_size(entry):
+    """Use explicit, zero-padded fixed fields only when the catalog names them."""
+    minimum = len(entry['source'].encode('shift_jis')) + 1
+    size = entry.get('allocation_bytes', minimum)
+    if type(size) is not int or not minimum <= size <= 65535:
+        raise ValueError('Invalid UI allocation byte budget')
+    return size
+
+
+def build(original, entries, *, update_checksum=False):
     if hashlib.sha256(original).hexdigest() != EXPECTED_SHA256:
         raise ValueError('ROM SHA-256 differs from the supplied Japanese original')
     output = bytearray(original)
@@ -74,10 +95,12 @@ def build(original, entries):
     for entry in entries:
         validate_text(entry)
         offset = int(entry['offset'], 0)
-        source = entry['source'].encode('shift_jis') + b'\0'
+        source = (entry['source'].encode('shift_jis') + b'\0').ljust(allocation_size(entry), b'\0')
         target = entry['translation'].encode('ascii') + b'\0'
         end = offset + len(source)
-        if offset < 0x101000:
+        if offset < 0x1000:
+            raise ValueError('Header and bootcode edits are not permitted')
+        if offset < 0x101000 and not update_checksum:
             raise ValueError('This prototype does not handle N64 checksum-region changes')
         if end > len(original) or original[offset:end] != source:
             raise ValueError(f'Original bytes do not match at {offset:#x}')
@@ -91,6 +114,10 @@ def build(original, entries):
         target = target.ljust(len(source), b'\0')
         output[offset:end] = target
         patch.extend(offset.to_bytes(3, 'big') + len(target).to_bytes(2, 'big') + target)
+    if update_checksum:
+        output = bytearray(repair6102(output))
+        if output[0x10:0x18] != original[0x10:0x18]:
+            patch.extend(bytes.fromhex('0000100008') + output[0x10:0x18])
     patch.extend(b'EOF')
     return bytes(output), bytes(patch)
 
