@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `bot-editor-alpha.bps`: current cumulative partial draft with the developer bot
+- `scene-selector-alpha.bps`: current cumulative partial draft with fifteen
+  developer scene labels, 1,549 UI entries and unchanged graphics. Event IDs and
+  playback controls remain intact; see docs/scene-selector-alpha.md.
+
+- `bot-editor-alpha.bps`: earlier cumulative partial draft with the developer bot
   editor heading/seven status fields, 1,534 UI entries and unchanged graphics.
   See docs/bot-editor-alpha.md for source/native/recovery/cache-maintenance proof.
 

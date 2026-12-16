@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,534 UI entries, 299 choices and 48 bitmap captions in nineteen
-resources. This batch translates the bot-editor heading and seven status labels; graphics stay exact.
+Separate catalogs cover 1,549 UI entries, 299 choices and 48 bitmap captions in nineteen
+resources. This batch translates fifteen developer scene-selector labels; graphics stay exact.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -16,7 +16,9 @@ Existing saved names remain data.
   The main GB simple and colored status/error, operation-guide, loading/save
   tables and three operation labels are now translated. Other module copies
   still need tracing. Additional unverified candidates include
-  other module/developer text, including data/scene banks near 0x95AA0 and the viewer near 0x1ED084.
+  other module/developer text, including data/menu banks near 0x95AA0 and the viewer near 0x1ED084.
+  The fifteen scene-selector labels at 0x96178..0x96280 are now translated;
+  their event IDs and playback controls stay exact.
   The configuration/status bank at 0x962F8..0x964EC is now translated.
   The four half-width kana fields at 0x96124..0x96154 and three romanized
   stat fields are now translated with the bot-editor heading. Other romanized debug
@@ -49,6 +51,9 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Scene-selector scope is local/scene-selector-evidence/coverage.json.
+Fifteen labels and their reader/event table are build-validated; native access/playback remains unconfirmed.
 
 Bot-editor scope is local/bot-editor-evidence/coverage.json.
 Eight fields/seven printf arguments are build/reader-validated; native editor access remains unconfirmed.
