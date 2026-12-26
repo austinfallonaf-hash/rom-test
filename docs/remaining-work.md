@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,560 UI entries, 299 choices and 48 bitmap captions in nineteen
-resources. This batch translates eight developer menu entries and three data-check headings; graphics stay exact.
+Separate catalogs cover 1,572 UI entries, 299 choices and 48 bitmap captions in nineteen
+resources. This batch translates twelve viewer/stat/punctuation fields; graphics stay exact.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -16,7 +16,9 @@ Existing saved names remain data.
   The main GB simple and colored status/error, operation-guide, loading/save
   tables and three operation labels are now translated. Other module copies
   still need tracing. Additional unverified candidates include
-  other module/developer text, including model-viewer labels near 0x1ED084.
+  other module/developer text and romanized technical terminology.
+  Twelve viewer/stat/punctuation fields at 0x1ED084..0x1ED10C are now English/ASCII;
+  their complete reader functions and original formatting arguments stay exact.
   Eleven data-menu/header fields at 0x95AA0..0x95D4C are now translated;
   original text/action tables and readers stay exact.
   The fifteen scene-selector labels at 0x96178..0x96280 are now translated;
@@ -53,6 +55,9 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Viewer/stat-panel scope is local/model-viewer-evidence/coverage.json.
+Twelve fields are build/reader-validated. Native visibility, absolute placement and all call-site reuse remain unconfirmed.
 
 Data-menu scope is local/data-menu-evidence/coverage.json.
 Eight menu entries/three headings are build/reader-validated; native access remains unconfirmed.
