@@ -1,0 +1,4 @@
+# Encrypted backup blobs have no useful text diff. Avoid content reads by diff
+# statistics in partial clones; indexes and checksum sidecars remain reviewable.
+backups/*.zip.gpg -diff
+backups/*.zip.gpg.part[0-9][0-9][0-9] -diff

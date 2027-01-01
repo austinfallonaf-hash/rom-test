@@ -1,0 +1,402 @@
+{
+  "description": "Cumulative guarded bitmaps plus native in-place CI4 title mode states and Stereo/Mono labels; palettes/icons/descriptors unchanged",
+  "entries": [
+    {
+      "resource_id": 1460,
+      "source_blob_sha256": "3812fc5118877867f8cbe8365e61672553dc12038cf1f15a442b76b21d01e2db",
+      "image_path": "translation/assets/equipment-base.rgba16.zlib",
+      "image_sha256": "d9a3e0e89490c968b3d21a2851ee685010a5877078f93e30630d99da64e43274",
+      "dimensions": [
+        320,
+        256
+      ],
+      "destination": "0x1fd5360",
+      "captions": [
+        {
+          "source": "そうびソフト",
+          "translation": "EQUIPPED",
+          "rect": [
+            38,
+            71,
+            120,
+            82
+          ],
+          "sample_x": 37
+        },
+        {
+          "source": "もちものソフト",
+          "translation": "SPARE APPS",
+          "rect": [
+            178,
+            21,
+            266,
+            33
+          ],
+          "sample_x": 177
+        },
+        {
+          "source": "つかえる わざ",
+          "translation": "MOVES",
+          "rect": [
+            118,
+            142,
+            206,
+            154
+          ],
+          "sample_x": 117
+        }
+      ],
+      "image_encoding": "zlib",
+      "program": "copy"
+    },
+    {
+      "resource_id": 1450,
+      "source_blob_sha256": "7659a160f97a48abbd5f7684b4d0be1bfde01a67bd0462d6b7d9e87d9df209fc",
+      "image_path": "translation/assets/status-base.rgba16.zlib",
+      "image_sha256": "cde14909a5fa959b67a18b929742a023bada87c16793156d7e6362b80e639943",
+      "dimensions": [
+        320,
+        256
+      ],
+      "destination": "0x1b477d8",
+      "image_encoding": "zlib",
+      "program": "hvq_patch",
+      "reclaim_resource_id": 1460,
+      "captions": [
+        {
+          "source": "くうふく",
+          "translation": "HUNGER",
+          "rect": [
+            204,
+            21,
+            257,
+            33
+          ],
+          "sample_x": 203,
+          "ink_hex": "0441",
+          "shadow_hex": "fffe"
+        },
+        {
+          "source": "ストレス",
+          "translation": "STRESS",
+          "rect": [
+            204,
+            53,
+            257,
+            65
+          ],
+          "sample_x": 203,
+          "ink_hex": "0031",
+          "shadow_hex": "fffe"
+        },
+        {
+          "source": "そうごうせいかく",
+          "translation": "TRAITS",
+          "rect": [
+            64,
+            53,
+            118,
+            63
+          ],
+          "sample_x": 63,
+          "ink_hex": "084f",
+          "shadow_hex": "fffe"
+        },
+        {
+          "source": "パーツ",
+          "translation": "PARTS",
+          "rect": [
+            174,
+            92,
+            211,
+            104
+          ],
+          "sample_x": 173,
+          "ink_hex": "084f",
+          "shadow_hex": "fffe"
+        },
+        {
+          "source": "ソフト",
+          "translation": "APPS",
+          "rect": [
+            174,
+            134,
+            211,
+            146
+          ],
+          "sample_x": 173,
+          "ink_hex": "084f",
+          "shadow_hex": "fffe"
+        }
+      ]
+    },
+    {
+      "resource_id": 1461,
+      "source_blob_sha256": "84ae7a8cad9ba99bcef849564e26844a4b4e278fca9a9733792b5e4f3bcf19a3",
+      "image_path": "translation/assets/save-file-base.rgba16.zlib",
+      "image_sha256": "ccd2b49252034f42ef6628acd780860c3d38b7c5d09721c37bfc282d47e764a0",
+      "dimensions": [
+        320,
+        256
+      ],
+      "destination": "0x1b4281c",
+      "image_encoding": "zlib",
+      "program": "hvq_patch",
+      "reclaim_resource_id": 1459,
+      "captions": [
+        {
+          "source": "セーブデータ A",
+          "translation": "FILE A",
+          "rect": [
+            52,
+            28,
+            126,
+            45
+          ],
+          "sample_x": 50,
+          "ink_hex": "0001",
+          "shadow_hex": "fffe",
+          "scale": 2
+        },
+        {
+          "source": "セーブデータ B",
+          "translation": "FILE B",
+          "rect": [
+            196,
+            28,
+            270,
+            45
+          ],
+          "sample_x": 194,
+          "ink_hex": "0001",
+          "shadow_hex": "fffe",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "resource_id": 1459,
+      "source_blob_sha256": "25a9347a77b9a0b738450b0adaf7555fbd9a0771420d7c74b2cc92613099e8d0",
+      "image_path": "translation/assets/parts-base.rgba16.zlib",
+      "image_sha256": "36f3d8edb3991e993fcee76e0e3fd9ff46ee53e1c8b7e4b30ab8b9f6b6d22da1",
+      "dimensions": [
+        320,
+        256
+      ],
+      "destination": "0x1b22138",
+      "image_encoding": "zlib",
+      "program": "hvq_palette",
+      "reclaim_resource_id": 1450,
+      "captions": [
+        {
+          "source": "そうびパーツ",
+          "translation": "EQUIPPED",
+          "rect": [
+            40,
+            79,
+            110,
+            92
+          ],
+          "sample_x": 39
+        },
+        {
+          "source": "もちものパーツ",
+          "translation": "SPARE PARTS",
+          "rect": [
+            178,
+            20,
+            255,
+            32
+          ],
+          "sample_x": 255
+        }
+      ]
+    },
+    {
+      "resource_id": 1444,
+      "source_blob_sha256": "60c0d3ee942b209f707563ca8664ed6e10cdf0107b6f83b08ceb2251024efceb",
+      "image_path": "translation/assets/detail-power-base.rgba16.zlib",
+      "image_sha256": "e82f3c791747b7bcaf133333948dca8c6e011fe9a07eb87fe80b4b7e8fb65e17",
+      "dimensions": [
+        128,
+        192
+      ],
+      "destination": "0x1b4df94",
+      "image_encoding": "zlib",
+      "program": "hvq_patch",
+      "reclaim_resource_id": 1461,
+      "captions": [
+        {
+          "source": "そうごうりょく",
+          "translation": "POWER",
+          "rect": [
+            31,
+            38,
+            77,
+            47
+          ],
+          "sample_x": 80,
+          "background_hex": "ffff",
+          "ink_hex": "e581",
+          "shadow_hex": "0001"
+        }
+      ]
+    },
+    {
+      "format": "ci4",
+      "resource_id": 307,
+      "source_descriptor_hex": "0003008000200020003fd36000001000",
+      "source_blob_sha256": "386601fefa623010e0ec0378b3aa6836d43cb50a776f16ea9647a69f9cdb60a2",
+      "image_path": "translation/assets/title-133-base.ci4.zlib",
+      "image_sha256": "348c28e3fc8963e7adc89f285e09d54218d66d3249f792952f747803915ff694",
+      "dimensions": [
+        128,
+        64
+      ],
+      "image_encoding": "zlib",
+      "captions": [
+        {
+          "source": "シナリオゲーム",
+          "translation": "STORY GAME",
+          "rect": [
+            0,
+            0,
+            128,
+            16
+          ],
+          "ink_rows": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "shadow_index": 6,
+          "scale": 2
+        },
+        {
+          "source": "VSゲーム",
+          "translation": "VS GAME",
+          "rect": [
+            0,
+            16,
+            128,
+            32
+          ],
+          "ink_rows": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "shadow_index": 2,
+          "scale": 2
+        },
+        {
+          "source": "シナリオゲーム",
+          "translation": "STORY GAME",
+          "rect": [
+            0,
+            32,
+            128,
+            48
+          ],
+          "ink_rows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "shadow_index": 6,
+          "scale": 2
+        },
+        {
+          "source": "VSゲーム",
+          "translation": "VS GAME",
+          "rect": [
+            0,
+            48,
+            128,
+            64
+          ],
+          "ink_rows": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "shadow_index": 11,
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "format": "ci4",
+      "resource_id": 1003,
+      "source_descriptor_hex": "000300400020002000a148a000000800",
+      "source_blob_sha256": "477270f980229030cfa8f46a9486814cc96066d0b7a89751f17eb2ddf37d335d",
+      "image_path": "translation/assets/title-3eb-base.ci4.zlib",
+      "image_sha256": "4fc9ee6f83815e0e6fc5006bd70a51feb84554757fe2343d9f9ded73ee275ae9",
+      "dimensions": [
+        64,
+        64
+      ],
+      "image_encoding": "zlib",
+      "captions": [
+        {
+          "source": "ステレオ",
+          "translation": "STEREO",
+          "rect": [
+            0,
+            0,
+            64,
+            16
+          ],
+          "ink_rows": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "shadow_index": 15,
+          "scale": 1
+        },
+        {
+          "source": "モノラル",
+          "translation": "MONO",
+          "rect": [
+            0,
+            32,
+            64,
+            48
+          ],
+          "ink_rows": [
+            14,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9
+          ],
+          "shadow_index": 15,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}
