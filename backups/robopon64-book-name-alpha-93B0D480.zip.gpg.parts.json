@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "format": "gpg-aes256-split",
+  "source_revision": "8295277b012f0fa43614a5169b919b1a3a9ef7f8",
+  "cipher": "AES256",
+  "chunk_bytes": 100663296,
+  "ciphertext": {
+    "filename": "robopon64-book-name-alpha-93B0D480.zip.gpg",
+    "bytes": 279439164,
+    "sha256": "0acb3f48d245b8a38974698c1b436c3b96571ec9573e7b43f610055fd462158d"
+  },
+  "plaintext": {
+    "filename": "robopon64-book-name-alpha-93B0D480.zip",
+    "bytes": 279439053,
+    "sha256": "c8e2513e36d82bb59db6185c2e5d2659e401ea1c906f2620b6b5c622d97d7397"
+  },
+  "parts": [
+    {
+      "filename": "robopon64-book-name-alpha-93B0D480.zip.gpg.part001",
+      "bytes": 100663296,
+      "sha256": "3ea3f01b3bb186f2b50172f7348876e1dfaca626caaceb66e596866931b7bba2"
+    },
+    {
+      "filename": "robopon64-book-name-alpha-93B0D480.zip.gpg.part002",
+      "bytes": 100663296,
+      "sha256": "c5ba20e8dd7251a7a5449e1165fe34a0ef151fb22c8dd794640efd56fc01061e"
+    },
+    {
+      "filename": "robopon64-book-name-alpha-93B0D480.zip.gpg.part003",
+      "bytes": 78112572,
+      "sha256": "ef65bcb014ab56a05acef015bc41d7f65b757d115a23da1d0bb0db9ac7525877"
+    }
+  ]
+}
