@@ -1,6 +1,6 @@
 import struct
 import unittest
-from tools.ui_layout import (FACILITY_SOURCE, FACILITY_START, FACILITY_TARGET,
+from tools.ui_layout import (BOOK_NAME_WORDS, FACILITY_SOURCE, FACILITY_START, FACILITY_TARGET,
                              HEIGHT_WEIGHT, TITLE_WORDS, TITLE_COPY_STARTS, TITLE_COPY_WORDS, require_layout, required_words)
 from tools.build_story import build_story
 
@@ -90,7 +90,7 @@ class BookUiLayoutTests(unittest.TestCase):
 
     def test_exact_layout_required_for_each_ui_path(self):
         layout=[{'offset':hex(p),'source_hex':a,'target_hex':b} for p,(a,b) in required_words().items()]
-        menu=[{'offset':hex(p)} for p in [0xfb84e,0x10d9f8,0x10da7c,0x10da8c,*TITLE_COPY_STARTS]]
+        menu=[{'offset':hex(p)} for p in [0xfb84e,0x10d9f8,0x10da0c,0x10da7c,0x10da8c,*TITLE_COPY_STARTS]]
         menu.append({'offset':'0x1b3d82','allocation_bytes':40})
         require_layout(menu,layout)
         for omitted in range(len(layout)):
@@ -138,5 +138,59 @@ class BookUiLayoutTests(unittest.TestCase):
         # The UI guard runs before the source ROM check, including iterators.
         with self.assertRaisesRegex(ValueError,'exact caption'):
             build_story(b'',iter([{'offset':'0xfb84e'}]),[],layout=iter([]))
+
+    def book_name(self, raw, target):
+        start = 0x109b0c
+        code = bytearray(bytes.fromhex(
+            '27c200380c01bf080040202100401821000310420040202100041840'
+            '006218210003104000401821240400440083102300021c0000031403'))
+        if target:
+            for p, (_, word) in BOOK_NAME_WORDS.items():
+                if start <= p < start+len(code):
+                    code[p-start:p-start+4] = bytes.fromhex(word)
+        fp = 0x2000
+        memory = {fp+0x38+i: b for i, b in enumerate(raw+b'\0')}
+        regs = execute(code[:4], start, {30:fp,29:0x1800,31:0x1234}, memory)
+        regs = execute(code[8:12], start+8, regs, memory)
+        self.assertEqual(regs[4],fp+0x38)
+        # Verified strlen uses v0/v1 and preserves a0/t0 and saved registers.
+        regs[2] = len(raw); regs[3] = fp+0x38+len(raw)
+        regs = execute(code[12:], start+12, regs, memory)
+        self.assertEqual((regs[29],regs[30],regs[31]),(0x1800,fp,0x1234))
+        return regs[2]
+
+    def test_book_name_reader_centers_ascii_and_preserves_shift_jis(self):
+        self.assertEqual(self.book_name(b'Bakemaru',True),20)
+        self.assertEqual(self.book_name(b'Bakemaru',False),44)
+        for n in range(17):
+            self.assertEqual(self.book_name(b'X'*n,True),(68-6*n)&0xffffffff)
+        for text in ['バケまる','メルリン','モチモッチ','Ｍｅｒｌｉｎ','？？？？？？？？']:
+            raw=text.encode('shift_jis')
+            self.assertEqual(self.book_name(raw,True),self.book_name(raw,False))
+
+    def test_book_literal_requires_all_name_layout_words(self):
+        menu=[{'offset':'0x10da0c'}]
+        layout=[{'offset':hex(p),'source_hex':a,'target_hex':b}
+                for p,(a,b) in BOOK_NAME_WORDS.items()]
+        require_layout(menu,layout)
+        for missing in range(len(layout)):
+            with self.assertRaisesRegex(ValueError,'exact caption'):
+                require_layout(menu,layout[:missing]+layout[missing+1:])
+        for index in range(len(layout)):
+            bad=[dict(x) for x in layout];bad[index]['target_hex']=bad[index]['source_hex']
+            with self.assertRaises(ValueError):require_layout(menu,bad)
+        with self.assertRaisesRegex(ValueError,'exact caption'):
+            build_story(b'',iter(menu),[],layout=iter([]))
+
+    def test_current_english_book_rows_fit_the_list_panel(self):
+        import json
+        from pathlib import Path
+        records=json.loads((Path(__file__).resolve().parents[1]/'translation/late-dialogue-text.json').read_text())['records']
+        names=[r['translation'] for r in records if 2808<=r['id']<=2856]+['Bakemaru']
+        self.assertEqual(len(names),50)
+        scale=struct.unpack('>f',bytes.fromhex(BOOK_NAME_WORDS[0x10818C][1][4:]+'0000'))[0]
+        for index,name in enumerate(names,1):
+            with self.subTest(name=name):
+                self.assertLessEqual(len(f'{index:02d}:{name}')*12*scale,112)
 
 if __name__=='__main__':unittest.main()

@@ -5,8 +5,8 @@ records out of 4,115 total**. The other 48 are cut-message placeholders and 18 a
 portrait-only commands. They are intentionally untouched. This is a count for
 one table, not a whole-game completion percentage.
 
-Separate catalogs cover 1,572 UI entries, 299 choices and 48 bitmap captions in nineteen
-resources. This batch translates twelve viewer/stat/punctuation fields; graphics stay exact.
+Separate catalogs cover 1,573 UI entries, 299 choices and 48 bitmap captions in nineteen
+resources. This batch translates Bakemaru and fits English Book names; graphics stay exact.
 The 80-cell Latin keyboard and both default-name pairs remain.
 Existing saved names remain data.
 
@@ -55,6 +55,13 @@ Existing saved names remain data.
   editing in context. Native-table draft coverage does not mean final prose.
 
 ## Validation backlog
+
+Book-name scope is local/book-name-evidence/coverage.json.
+Bakemaru and nine layout words are build/reader-validated. Native Book-list
+readability and exact observed paths are recorded separately; special-name
+visibility, longest-name use and additional Book states still need native review.
+The broad kana queue is now empty. It excludes other encodings/copies/images
+and does not establish whole-game completion.
 
 Viewer/stat-panel scope is local/model-viewer-evidence/coverage.json.
 Twelve fields are build/reader-validated. Native visibility, absolute placement and all call-site reuse remain unconfirmed.
@@ -106,8 +113,9 @@ Shared resource identity does not establish every panel branch.
 
 The ending reward banner needs actual ending playback. Caramela title coverage
 is recorded in local/ending-rewards-evidence/coverage.json; the compact Gems menu
-alias remains intentional. The Book バケまる literal needs developer/fallback
-classification before editing. Native saved names remain unchanged data.
+alias remains intentional. The Book species-ID50 literal now reads Bakemaru;
+all three readers and ID/lookup logic remain intact. Native special-name
+visibility remains unconfirmed. Native saved names remain unchanged data.
 
 All 83 new credit fields remain build/reader-validated until actual ending playback
 is observed. Review kana-based name romanizations, font fit and card animations.

@@ -540,6 +540,48 @@
       "tag": "ready-banner-alpha",
       "tag_object": "dd3c2327963b4afaaa12c1fc1889d24dbef911b2"
     },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part001": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "f6e6d863ffb0ffa7126562f7ee7896217fb860aa",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part002": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "d8caaabc181c84a227ae54f76716bcc0c786ae83",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.part003": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "44c7e292f77983305c259ebf4d36b3c6af1b1261",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.parts.json": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "48cbeab893d2ef40d8d4510c88ca762407d4e46d",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.parts.sha256": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "0364a84704c0d2f7adbd27a4dae34c2b3e5845a1",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.gpg.sha256": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "f9baf0e578878dfac99cca2d6ff636ee3431ba3c",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
+    "backups/robopon64-data-menu-alpha-CF7E9C70.zip.sha256": {
+      "commit": "fd949cf800356dc33d27d4742882b0c5568bce2e",
+      "git_blob": "dc4976b835147c5d1ad5174b9c51debe1fcb9a6e",
+      "tag": "model-viewer-alpha",
+      "tag_object": "403716f850f2ca92d8f5c07df83958fa57980944"
+    },
     "backups/robopon64-detail-panels-alpha-308B6A7D.zip.gpg.part001": {
       "commit": "eb01507252434439e16c959f715f5b91f7d52a44",
       "git_blob": "b4e1ee1a1e1c38fbc9c88177b763ff86cf1c03fe",

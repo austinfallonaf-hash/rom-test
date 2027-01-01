@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "Robopon 64 English translation",
-  "milestone": "model-viewer-alpha",
+  "milestone": "book-name-alpha",
   "recovered_on": "2026-11-05",
   "timezone": "America/Los_Angeles",
   "upstream": {
@@ -9,20 +9,20 @@
     "branch": "codex/verified-workspace-recovery",
     "recovered_commit": "b6b220228bdb6074758017c25e83539e12a5ca2d"
   },
-  "release_manifest": "releases/model-viewer-alpha-manifest.json",
-  "release_patch": "releases/model-viewer-alpha.bps",
-  "playable_rom": "local/model-viewer-alpha.z64",
+  "release_manifest": "releases/book-name-alpha-manifest.json",
+  "release_patch": "releases/book-name-alpha.bps",
+  "playable_rom": "local/book-name-alpha.z64",
   "catalogs": {
-    "menu": "translation/model-viewer-menu.json",
+    "menu": "translation/book-name-menu.json",
     "story": "translation/late-dialogue-text.json",
     "choices": "translation/story-choices.json",
-    "layout": "translation/ending-rewards-layout.json",
+    "layout": "translation/book-name-layout.json",
     "graphics": "translation/file-action-art-graphics.json",
     "keyboard": "translation/name-entry-keyboard.json"
   },
   "coverage": {
     "native_records": 4049,
-    "ui_strings": 1572,
+    "ui_strings": 1573,
     "native_choice_blocks": 299,
     "graphic_captions": 48,
     "latin_keyboard_cells": 80,
@@ -37,22 +37,22 @@
     "day": 2,
     "gold": 500,
     "party_member": "Merlin",
-    "rom_md5_prefix": "E681921B",
-    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-E681921B.eep",
+    "rom_md5_prefix": "93B0D480",
+    "working_path": "local/native-saves/Robot Ponkottsu 64 - 7tsu no Umi-93B0D480.eep",
     "player_name": "グリアああ",
     "player_name_offset": "0x3F"
   },
-  "latest_encrypted_backup": "backups/robopon64-model-viewer-alpha-E681921B.zip.gpg.parts.json",
-  "automated_tests": 214,
-  "next_task": "Classify Book fallback バケまる at 0x10DA0C before editing; continue romanized technical/debug terms, short/full-width/other encodings, copies/images and contextual/native/full-game/hardware QA. Twelve viewer/stat/punctuation fields at 0x1ED084..0x1ED10C are English/ASCII. Stage/Char/Anim retain %d, bounds 0..11/49/12, fp+0x40..0xC0 buffer 128, original relative x18/y6,19,32/font8/scale1; max 8 rendered cells, no width growth. Six stat labels HP/EP/ATK/DEF/SPD/CPU retain xbase+14, row 86+12*index and numeric column xbase+54; labels end by xbase+38. Value punctuation retains %3d/%2d and original spacing widths; int32 extremes fit 15 bytes including NUL inside 64-byte buffer fp+0x38..0x78. Complete viewer 0x1E7EDC..0x1E8564 and stat panel 0x1EA88C..0x1EB528, pointer readers/arguments/control/joins stay exact. Overlay delta 0x7FED2C00. Only twelve original string allocations change; outside bytes/header/CIC6102 remain exact. UI 1572/layout 196/graphics 48 in 19 resources. Native scope local/model-viewer-evidence/coverage.json; no new field visibility or all call-site coverage claimed. Broad kana queue 1 is not a whole-game untranslated count. Saved Japanese names stay data. Keep current Model Viewer and preceding Data Menu snapshots/restores. Older Scene Selector generated cleanup requires source/canonical/payload/extras proof, new verified restore and original+committed-BPS ROM reproduction. HEAD keeps newest two; HISTORY 331 retired paths under immutable published anchors. Never rewrite history/tags or delete canonical snapshots. Inherited Book RAM ledger stays empty; restore_git_cache has zero eager downloads. Bot Editor 45-ciphertext cache proof/recipe stays under local/bot-editor-evidence. Preserve original/current/preceding ROMs, unmatched research, historical recipes and private assets. RAM-stage recovery, persist/recheck, then verified redundant cleanup. Exact-ROM cold boots use isolated EEPROMs; no old states or forced gameplay RAM.",
+  "latest_encrypted_backup": "backups/robopon64-book-name-alpha-93B0D480.zip.gpg.parts.json",
+  "automated_tests": 217,
+  "next_task": "Trace romanized data-check/debug terms near 0x95B80..0x95EBC before editing; continue short/half-width/full-width/other encodings, copies/images and contextual/native/full-game/ending/hardware QA. The broad uncompressed kana queue is now empty, not a whole-game completion claim. Book literal 0x10DA0C is Bakemaru, provisional romanization for special species ID 50, with three original readers and no species/lookup/saved-name changes. It is not native record 2857 Gria. Nine new layout words: six ASCII-aware name-centering words at 0x109B0C..0x109B24 (preserves Japanese positions), two Book list horizontal scales 0.625 and fixed special-name scale 0.75. Fifty English names, including eleven-letter Mochimocchi, form rows at most 14 cells/105 pixels within 112; empty/populated indexes align. Bakemaru center x68 gives x20..116; fixed heading 72 pixels. UI 1573/layout 205/graphics 48 in 19 resources. Native scope local/book-name-evidence/coverage.json. Special name visibility remains unverified. Full-width question-mark class placeholder 0x10DB1C intentionally unchanged. Header/CIC6102 and all outside one 9-byte field/nine words remain exact. Three new layout/fit tests; suite 217. Keep current Book Name and preceding Model Viewer snapshots/restores. Older Data Menu generated cleanup needs source/canonical/payload/extras proof, new verified recovery and original+committed-BPS ROM reproduction. HEAD keeps newest two; HISTORY 338 retired paths under immutable published anchors. Never rewrite history/tags or delete canonical snapshots. Inherited Book RAM ledger stays empty; restore_git_cache downloads zero historical blobs eagerly. Bot Editor 45-ciphertext cache proof/recipe stays under local/bot-editor-evidence. Preserve original/current/preceding ROMs, unmatched research, historical recipes and private assets. RAM-stage recovery, persist/recheck, then verified redundant cleanup. Cold-boot exact ROMs with isolated EEPROMs; no old states or forced gameplay RAM. The supplementary short/half-width probe local/book-name-evidence/probe_short.py has no newly verified text; its binary-pattern matches must not be treated as strings without reader/context proof.",
   "history_recovery": {
     "source": "user-supplied 16-page conversation PDF",
     "historical_gardening_artifact": "unavailable",
     "gardening_status": "reconstructed from the original ROM; wording is not claimed identical to the historical patch"
   },
-  "checkpoint_ref": "refs/tags/model-viewer-alpha",
+  "checkpoint_ref": "refs/tags/book-name-alpha",
   "runtime_validation": {
-    "rom_md5_prefix": "E681921B",
+    "rom_md5_prefix": "93B0D480",
     "initial_save": "native day 2",
     "reference_eeprom_unchanged": true,
     "gold": 500,
@@ -86,11 +86,12 @@
     "historical_bot_editor": "Exact ROM 30AAFE3BEC9C90489D9DAFBC8CE6A46F, CIC6102 FA16A62E A35BDFAF,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer bot editor is not reached;\nits new heading and seven stat fields remain build/reader-validated, with no\nnative new-field visibility claimed. No bot-stat edit, developer function or\naccess is enabled/forced. Normal exit leaves reference/default/runtime EEPROMs\nidentical. No item/name change, assignment, training charge, in-game save,\nsavestate, earlier-ROM state or forced RAM write occurs. Saved Japanese names\nremain data. Earlier model/impact/sign/file-action/command/challenge/ending/credit/\nCollector/Latin-name, language/hardware/GB/full-game QA limits remain.",
     "historical_scene_selector": "Exact ROM 0032E8A1E8BBF07C213813CFAFEF0606, CIC6102 6101414E B5E31C69,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer scene selector is not\nreached; all fifteen new labels remain build/reader-validated, with no new-label\nvisibility or scene playback claimed. No developer access, selected scene/event,\nflag or gameplay state is enabled/forced. Normal exit leaves reference/default/\nruntime EEPROMs identical. No item/name change, assignment, training charge,\nin-game save, savestate, earlier-ROM state or forced RAM write occurs. Saved\nJapanese names remain data. Earlier model/impact/sign/file-action/command/\nchallenge/ending/credit/Collector/Latin-name, language/hardware/GB/full-game\nQA limits remain.",
     "historical_data_menu": "Exact ROM CF7E9C70E957750FD8980F713389410F, CIC6102 EA932246 2097987A,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The developer data menu and check\nscreens are not reached; all eleven new fields remain build/reader-validated,\nwith no new-label visibility or action playback claimed. No developer access,\naction, flag or gameplay state is enabled/forced. Normal exit leaves reference/\ndefault/runtime EEPROMs identical. No item/name change, assignment, training\ncharge, in-game save, savestate, earlier-ROM state or forced RAM write occurs.\nSaved Japanese names remain data. Earlier model/impact/sign/file-action/command/\nchallenge/ending/credit/Collector/Latin-name, language/hardware/GB/full-game\nQA limits remain.",
-    "model_viewer": "Exact ROM E681921B4E35D44A6A81D09C80D79884, CIC6102 EA932246 2097987A,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The new viewer controls and associated\nstat-panel fields are not identified in these screens. All twelve new fields\nremain build/reader-validated; no new-field visibility, exact source-copy use,\nabsolute placement or all call-site coverage is claimed. No viewer/developer\naccess, action, flag or gameplay state is enabled/forced. Normal exit leaves\nreference/default/runtime EEPROMs identical. No item/name change, assignment,\ntraining charge, in-game save, savestate, earlier-ROM state or forced RAM write\noccurs. Saved Japanese names remain data. Earlier model/impact/sign/file-action/\ncommand/challenge/ending/credit/Collector/Latin-name, language/hardware/GB/\nfull-game QA limits remain."
+    "historical_model_viewer": "Exact ROM E681921B4E35D44A6A81D09C80D79884, CIC6102 EA932246 2097987A,\ncold-boots from an isolated native EEPROM. File A retains day 2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, the existing Start/Delete popup, ship wake,\npause and Merlin profile are observed. The new viewer controls and associated\nstat-panel fields are not identified in these screens. All twelve new fields\nremain build/reader-validated; no new-field visibility, exact source-copy use,\nabsolute placement or all call-site coverage is claimed. No viewer/developer\naccess, action, flag or gameplay state is enabled/forced. Normal exit leaves\nreference/default/runtime EEPROMs identical. No item/name change, assignment,\ntraining charge, in-game save, savestate, earlier-ROM state or forced RAM write\noccurs. Saved Japanese names remain data. Earlier model/impact/sign/file-action/\ncommand/challenge/ending/credit/Collector/Latin-name, language/hardware/GB/\nfull-game QA limits remain.",
+    "book_name": "Two exact-ROM 93B0D48054AC8434C79D70AC2B89A7C0 cold boots use separate native EEPROM\ncopies, with CIC6102 EA932246 2097987A. File A retains day2/500G, saved\nplayer name グリアああ and Merlin's HP22/EP22/ATK29/DEF30/SPD20/CPU1/Orbs200,\nCharm and Fire v1. File selection, Start/Delete, ship wake, pause and profile\nare observed. Native navigation reaches the Bot Book console/list. Empty rows\nand the populated 38:Merlin row use the new horizontal scale, remain readable,\nalign their indexes and fit the left pane. Merlin's right data panel retains\n64 No./038, GB No./161, Caster/Water, 120cm/130kg and Logged1. Its biography page\nand name plate are observed. The first pass stopped on unregistered row37;\nits captures are labeled empty, not Merlin. The second pass reaches row38.\nBakemaru itself, its fixed-position heading and the new ASCII centering branch\nremain build/reader-validated. No special species, registration flag or gameplay\nstate is enabled/forced. Mochimocchi's maximum-width row is bounded in source,\nnot observed natively. Normal exits leave reference/default/both runtime EEPROMs\nidentical. No item/name change, assignment, training charge, in-game save,\nsavestate, earlier-ROM state or forced RAM write occurs. Saved Japanese names\nremain data. Earlier language/ending/hardware/GB/full-game QA limits remain."
   },
   "update_checksum": true,
   "validate_move_names": true,
-  "backup_payload_files_verified": 2556,
+  "backup_payload_files_verified": 2612,
   "backup_format": "gpg-aes256-split",
   "native_coverage_audit": "translation/native-coverage.json",
   "workspace_backup_checkout": {
@@ -100,8 +101,8 @@
       "!/backups/*",
       "/backups/README.md",
       "/backups/HISTORY.json",
-      "/backups/robopon64-data-menu-alpha-*",
-      "/backups/robopon64-model-viewer-alpha-*"
+      "/backups/robopon64-model-viewer-alpha-*",
+      "/backups/robopon64-book-name-alpha-*"
     ],
     "older_backups": "Historical source/patches/refs remain local; older ciphertext blobs are fetched from canonical GitHub on demand through Git promisor partial-clone storage. Current/preceding parts stay present. Update sparse patterns before staging new parts."
   },

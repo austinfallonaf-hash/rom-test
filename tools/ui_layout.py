@@ -26,6 +26,23 @@ TITLE_WORDS = {
     0x10CE54: ('00601021', '00621021'),
 }
 
+# The special Book name uses a copied name reader with the same byte-count
+# assumption. Give ASCII one cell per byte; preserve original Shift-JIS names.
+BOOK_NAME_WORDS = {
+    0x109B0C: ('27c20038', '27c40038'),
+    0x109B14: ('00402021', '90880000'),
+    0x109B18: ('00401821', '2d030080'),
+    0x109B1C: ('00031042', '00621004'),
+    0x109B20: ('00402021', '00021042'),
+    0x109B24: ('00041840', '00021840'),
+    # All list rows share a scale, so populated and empty indexes stay aligned.
+    # Longest English row: 14 cells * 12 pixels * .625 = 105 pixels.
+    0x10818C: ('3c013f80', '3c013f20'),
+    0x108238: ('3c013f80', '3c013f20'),
+    # The separate fixed-position special name fits its right-hand panel.
+    0x108C0C: ('3c013f80', '3c013f40'),
+}
+
 
 # These linked modules use the same title reader and strlen implementation.
 # Each address is guarded against the original ROM before any word is changed.
@@ -45,6 +62,7 @@ def required_words():
         if source != target:
             words[FACILITY_START+i] = (source.hex(), target.hex())
     words.update(TITLE_WORDS)
+    words.update(BOOK_NAME_WORDS)
     for group in TITLE_COPY_WORDS.values():
         words.update(group)
     words.update(CREDIT_WORDS)
@@ -58,6 +76,8 @@ def require_layout(menu, layout):
         needed.update(p for p in required_words() if FACILITY_START <= p < FACILITY_START+40)
     if 0x10D9F8 in menu:
         needed.update(TITLE_WORDS)
+    if 0x10DA0C in menu:
+        needed.update(BOOK_NAME_WORDS)
     for title, group in TITLE_COPY_WORDS.items():
         if title in menu:
             needed.update(group)

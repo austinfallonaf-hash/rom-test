@@ -4,7 +4,11 @@ Apply one patch to the original big-endian Japanese ROM with SHA-256
 `02cda6221c10cba0705f351227e2d6c77e071bdb4f7aa8b5cd3c7c047a2b1881`.
 Do not stack patches. Keep a backup of your ROM and saves.
 
-- `model-viewer-alpha.bps`: current cumulative partial draft with twelve viewer/
+- `book-name-alpha.bps`: current cumulative partial draft with Bakemaru and
+  nine guarded Book-name layout words, 1,573 UI entries and 205 layout words.
+  See docs/book-name-alpha.md.
+
+- `model-viewer-alpha.bps`: earlier cumulative partial draft with twelve viewer/
   stat/punctuation fields, 1,572 UI entries and unchanged readers/layout/actions.
   See docs/model-viewer-alpha.md.
 
